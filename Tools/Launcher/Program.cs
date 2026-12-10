@@ -8,7 +8,10 @@ static class Program
         // helper mode: the launcher runs its bundled BgadTool in a child process of itself
         if (args.Length > 0 && args[0] == "--bgad") return BgadRunner.RunInProcess(args[1..]);
 
-        L.En = Settings.Load().UiLanguage == "en";
+        // --ui de|en: language chosen in the installer (launcher UI and, on a fresh install, game text)
+        int ui = Array.IndexOf(args, "--ui");
+        if (ui >= 0 && ui + 1 < args.Length) { uiArg = args[ui + 1] == "de" ? "de" : "en"; args = args.Where((_, i) => i != ui && i != ui + 1).ToArray(); }
+        L.En = uiArg != null ? uiArg == "en" : Settings.Load().UiLanguage == "en";
         ApplicationConfiguration.Initialize();
         if (args.Contains("--uninstall")) { AppInstall.Uninstall(); return 0; }
         // silent install: --install <folder> <game files> [<japanese version>]
@@ -49,8 +52,11 @@ static class Program
         return 0;
     }
 
+    static string uiArg;
+
     static int BuildWithProgress(string gameDir, string jpDir)
     {
+        bool fresh = !File.Exists(Path.Combine(AppContext.BaseDirectory, "launcher.json"));
         var ww = Installer.Find(gameDir, Paths.Package, out var p1);
         Installer.GameFiles jp = null; string p2 = null;
         if (ww == null || (jpDir.Length > 0 && (jp = Installer.Find(jpDir, Installer.JpPackage, out p2)) == null))
@@ -73,7 +79,8 @@ static class Program
                     await Task.Run(() => Installer.Run(ww, jp, s => w.Step(s), s => { lock (lw) lw.WriteLine(s); }, CancellationToken.None));
                 var s = Settings.Load();
                 s.GameDir = gameDir; s.JpDir = jpDir;
-                if (!Paths.HasLanguage(s.Language)) s.Language = "de";
+                if (fresh && uiArg != null) { s.UiLanguage = uiArg; s.Language = uiArg; }
+                if (!Paths.HasLanguage(s.Language)) s.Language = "en";
                 s.Save();
                 code = 0;
             }

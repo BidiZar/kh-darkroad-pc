@@ -1,4 +1,4 @@
-﻿using System.Diagnostics;
+using System.Diagnostics;
 using System.Runtime.InteropServices;
 using System.Text.Json;
 
@@ -157,7 +157,7 @@ static class Paths
 
 class Settings
 {
-    public string Language { get; set; } = "de";
+    public string Language { get; set; } = System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "de" ? "de" : "en";
     public string Quality { get; set; } = "1080";        // 720 / 900 / 1080 / 1440
     public bool Fullscreen { get; set; } = false;
     public int WindowWidth { get; set; } = 1280;
