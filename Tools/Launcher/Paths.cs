@@ -11,7 +11,7 @@ static class Paths
     public const string ApkName = "KHUx";                 // fixed name: win.apk keys the data folder on it
     public static readonly string[] Languages = { "de", "en", "jp" };
 
-    public static string Root { get; } = FindRoot();
+    public static string Root { get; set; } = FindRoot();
     public static string Game => Path.Combine(Root, "game");
     public static string Build => Path.Combine(Root, "build");
     public static string Data => Path.Combine(Root, "data");
@@ -24,16 +24,39 @@ static class Paths
     public static string PatchObbName => $"patch.87.{Package}.obb";
     public static string LangPatchObb(string lang) => Path.Combine(Build, lang, PatchObbName);
     public static string AppData => Path.Combine(Data, "android", "data", "data", ApkName);
-    public static string Runtime => Path.GetFullPath(Path.Combine(Root, "..", "Tools", "winapk", "app", "Win.apk", "bin", "winapk-runtime.exe"));
+    public static string MainObbName => $"main.76.{Package}.obb";
+    public static string WinApkDir => Path.Combine(Root, "winapk");
+    static string LegacyRuntime => Path.GetFullPath(Path.Combine(Root, "..", "Tools", "winapk", "app", "Win.apk", "bin", "winapk-runtime.exe"));
+    public static string Runtime
+    {
+        get
+        {
+            var own = Path.Combine(WinApkDir, "Win.apk", "bin", "winapk-runtime.exe");
+            return File.Exists(own) || !File.Exists(LegacyRuntime) ? own : LegacyRuntime;
+        }
+    }
+    /// <summary>Unmodified game files (APK assets + OBBs) the language builds are made from.</summary>
+    public static string BaseDir => Directory.Exists(Path.Combine(Build, "base-de")) ? Path.Combine(Build, "base-de") : Path.Combine(Build, "base");
+    public static string MainObb => Path.Combine(BaseDir, MainObbName);
+    public static string OriginalApk => Path.Combine(Game, "original.apk");
+    /// <summary>Marker of an installed copy (written by the installer next to the launcher).</summary>
+    public static string InstallMarker => Path.Combine(AppContext.BaseDirectory, "install.json");
+    public static bool IsInstalledCopy => File.Exists(InstallMarker);
+
+    public static bool HasLanguage(string lang) => File.Exists(LangApk(lang)) && File.Exists(LangPatchObb(lang));
+    /// <summary>True once the first-start setup has built at least the English and German game.</summary>
+    public static bool IsInstalled => File.Exists(Runtime) && HasLanguage("en") && HasLanguage("de") && File.Exists(MainObb);
 
     static string FindRoot()
     {
-        for (var d = new DirectoryInfo(AppContext.BaseDirectory); d != null; d = d.Parent)
-        {
-            if (File.Exists(Path.Combine(d.FullName, "game", "KHUx-de.apk"))) return d.FullName;
-            if (File.Exists(Path.Combine(d.FullName, "Native", "game", "KHUx-de.apk"))) return Path.Combine(d.FullName, "Native");
-        }
-        return AppContext.BaseDirectory;
+        var exeDir = Path.GetFullPath(AppContext.BaseDirectory).TrimEnd('\\');
+        // installed copy, or a fresh setup exe: everything lives next to the launcher
+        if (File.Exists(Path.Combine(exeDir, "install.json")) || File.Exists(Path.Combine(exeDir, "launcher.json"))) return exeDir;
+        // development layout: <Native>\launcher\KH DarkRoad.exe
+        var parent = Path.GetDirectoryName(exeDir);
+        if (parent != null && Path.GetFileName(exeDir).Equals("launcher", StringComparison.OrdinalIgnoreCase)
+            && File.Exists(Path.Combine(parent, "game", "KHUx-de.apk"))) return parent;
+        return exeDir;
     }
 
     [DllImport("kernel32.dll", CharSet = CharSet.Unicode, SetLastError = true)]
@@ -51,6 +74,19 @@ static class Paths
         }
         if (!CreateHardLink(link, target, IntPtr.Zero))
             throw new IOException($"Verknüpfung fehlgeschlagen ({Marshal.GetLastWin32Error()}): {link}");
+    }
+
+    /// <summary>Hard link when both files are on the same drive, otherwise a copy.</summary>
+    public static void LinkOrCopy(string link, string target, Action<string> status = null)
+    {
+        try { HardLink(link, target); }
+        catch (IOException) when (File.Exists(target))
+        {
+            status?.Invoke(L.T("Kopiere ", "Copying ") + Path.GetFileName(target) + " …");
+            if (File.Exists(link)) File.Delete(link);
+            File.Copy(target, link + ".part", true);
+            File.Move(link + ".part", link);
+        }
     }
 
     [StructLayout(LayoutKind.Sequential)]
@@ -137,6 +173,9 @@ class Settings
     // save mods: applied once to the active save when Dark Road is loaded, kept until the game has saved
     public bool UnlockAllPending { get; set; } = false;
     public Dictionary<string, long> PendingValues { get; set; } = new();
+    // the player's own game files (set by the installer, changeable in the launcher)
+    public string GameDir { get; set; } = "";
+    public string JpDir { get; set; } = "";
     static readonly JsonSerializerOptions Opt = new() { WriteIndented = true };
 
     public static Settings Load()

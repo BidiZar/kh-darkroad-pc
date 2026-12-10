@@ -13,3 +13,11 @@ obj/
 *.so
 Native/
 Work/
+
+# our own drawings (installer art, launcher icon)
+!Tools/Launcher/launcher.ico
+!Tools/Installer/assets/*.ico
+
+# build output of make-release.ps1
+dist/
+Tools/Installer/bin/

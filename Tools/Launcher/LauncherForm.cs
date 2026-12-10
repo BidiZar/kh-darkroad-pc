@@ -1,4 +1,4 @@
-﻿namespace KhLauncher;
+namespace KhLauncher;
 
 class LauncherForm : Form
 {
@@ -33,31 +33,52 @@ class LauncherForm : Form
     {
         Text = "Kingdom Hearts Union χ Dark Road – Launcher";
         Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
-        ClientSize = new Size(780, 760);
+        ClientSize = new Size(820, 800);
         MinimumSize = new Size(720, 620);
         StartPosition = FormStartPosition.CenterScreen;
         Font = new Font("Segoe UI", 9.5f);
 
-        var tabs = new TabControl { Dock = DockStyle.Fill, Padding = new Point(14, 6) };
+        // tab pages without their own header row: the game-style button bar below the logo selects them
+        var tabs = new TabControl { Appearance = TabAppearance.FlatButtons, ItemSize = new Size(0, 1), SizeMode = TabSizeMode.Fixed };
+        // the TabControl draws a light frame: let it overhang its host so only the page area is visible
+        var host = new Panel { Dock = DockStyle.Fill, BackColor = Theme.Bg };
+        host.Controls.Add(tabs);
+        host.Resize += (_, _) => tabs.Bounds = new Rectangle(-4, -5, host.Width + 8, host.Height + 9);
         tabs.TabPages.Add(OverviewTab());
         tabs.TabPages.Add(GraphicsTab());
         tabs.TabPages.Add(LanguageTab());
         tabs.TabPages.Add(SavesTab());
         tabs.TabPages.Add(ModsTab());
-        tabs.SelectedIndexChanged += (_, _) => { Store(); RefreshSummary(); RefreshSaves(); };
-        var play = new Button { Text = L.T("▶   SPIELEN", "▶   PLAY"), Dock = DockStyle.Fill, Font = new Font("Segoe UI", 15f, FontStyle.Bold), BackColor = Color.FromArgb(180, 30, 45), ForeColor = Color.White, FlatStyle = FlatStyle.Flat, Cursor = Cursors.Hand };
-        play.FlatAppearance.BorderSize = 0;
+        tabs.TabPages.Add(GameFilesTab());
+        var bar = new FlowLayoutPanel { Dock = DockStyle.Top, Height = 50, Padding = new Padding(10, 8, 10, 4), WrapContents = false, BackColor = Theme.Bg };
+        var tabButtons = new List<GameButton>();
+        int current = 0;
+        for (int i = 0; i < tabs.TabPages.Count; i++)
+        {
+            int idx = i;
+            var b = new GameButton { Text = tabs.TabPages[i].Text, Height = 36, Font = new Font("Segoe UI", 9.5f, FontStyle.Bold), Margin = new Padding(2, 0, 2, 0) };
+            b.Width = TextRenderer.MeasureText(b.Text, b.Font).Width + 34;
+            b.Click += (_, _) => { current = idx; tabs.SelectedIndex = idx; MarkTab(); };
+            tabButtons.Add(b); bar.Controls.Add(b);
+        }
+        void MarkTab() { for (int i = 0; i < tabButtons.Count; i++) { tabButtons[i].Selected = i == current; tabButtons[i].Invalidate(); } }
+        MarkTab();
+        tabs.SelectedIndexChanged += (_, _) => { Store(); RefreshSummary(); RefreshSaves(); MarkTab(); };
+        var play = new GameButton { Text = L.T("▶   SPIELEN", "▶   PLAY"), Dock = DockStyle.Fill, Orange = true, Font = new Font("Segoe UI", 16f, FontStyle.Bold) };
         play.Click += (_, _) => Play();
         AcceptButton = play;
-        var bottom = new Panel { Dock = DockStyle.Bottom, Height = 64, Padding = new Padding(10, 8, 10, 8) };
+        var bottom = new Panel { Dock = DockStyle.Bottom, Height = 70, Padding = new Padding(120, 8, 120, 8) };
         bottom.Controls.Add(play);
-        var banner = new PictureBox { Dock = DockStyle.Top, Height = 220, SizeMode = PictureBoxSizeMode.Zoom, BackColor = Color.Black };
-        using (var st = typeof(LauncherForm).Assembly.GetManifestResourceStream("KhLauncher.banner.jpg")) if (st != null) banner.Image = Image.FromStream(st);
-        Controls.Add(tabs);
-        Controls.Add(banner);
+        var header = new HeaderPanel { Dock = DockStyle.Top };
+        var art = Theme.Art("icon.png");
+        if (art != null) try { Icon = Icon.FromHandle(new Bitmap(art, 64, 64).GetHicon()); } catch { }
+        Controls.Add(host);
+        Controls.Add(bar);
+        Controls.Add(header);
         Controls.Add(bottom);
         Controls.Add(status);
-
+        Theme.Apply(this);
+        status.BackColor = Theme.Panel;
         LoadIntoControls();
         RefreshSaves();
         RefreshSummary();
@@ -96,13 +117,43 @@ class LauncherForm : Form
         return p;
     }
 
+    TabPage GameFilesTab()
+    {
+        var p = new TabPage(L.T("Spieldaten", "Game files"));
+        var f = Flow(p);
+        Label Val(string t) => new() { Text = string.IsNullOrEmpty(t) ? L.T("(nicht gesetzt)", "(not set)") : t, AutoSize = true, MaximumSize = new Size(680, 0), Font = new Font("Segoe UI", 9.5f, FontStyle.Bold), Margin = new Padding(2, 0, 0, 6) };
+        f.Controls.Add(Heading(L.T("Spieldaten 5.0.1 (WW)", "Game files 5.0.1 (WW)")));
+        f.Controls.Add(Val(s.GameDir));
+        f.Controls.Add(Heading(L.T("Japanische Version (optional)", "Japanese version (optional)")));
+        f.Controls.Add(Val(s.JpDir));
+        f.Controls.Add(Heading(L.T("Installiert", "Installed")));
+        f.Controls.Add(Val(Paths.Root));
+        var langsOk = string.Join(", ", Paths.Languages.Where(Paths.HasLanguage).Select(l => l.ToUpperInvariant()));
+        f.Controls.Add(Hint(L.T("Gebaute Sprachen: ", "Built languages: ") + langsOk));
+        f.Controls.Add(Btn(L.T("Spieldaten ändern / neu einrichten …", "Change game files / rebuild …"), () =>
+        {
+            Store();
+            if (Busy()) return;
+            using var d = new SetupForm(false, s.GameDir, s.JpDir);
+            if (d.ShowDialog(this) != DialogResult.OK) return;
+            RestartRequested = true; Close(); // reload everything with the new data
+        }));
+        f.Controls.Add(Hint(L.T("Nötig, wenn du deine Spieldateien verschoben hast oder die japanische Version nachträglich hinzufügen willst.",
+                                "Needed if you moved your game files or want to add the Japanese version later.")));
+        f.Controls.Add(Hint(L.T("Spielstände und Einstellungen bleiben erhalten.", "Save games and settings are kept.")));
+        return p;
+    }
+
     TabPage LanguageTab()
     {
         var p = new TabPage(L.T("Sprache", "Language"));
         var f = Flow(p);
         f.Controls.Add(Heading(L.T("Textsprache im Spiel", "In-game text language")));
         foreach (var r in langs) f.Controls.Add(r);
-        f.Controls.Add(Hint(L.T("Die Sprachausgabe ist immer Japanisch.", "Voice-over is always Japanese.")));
+        f.Controls.Add(Hint(string.IsNullOrEmpty(s.JpDir)
+            ? L.T("Sprachausgabe: Original. Japanische Stimmen und Japanisch als Textsprache gibt es mit der japanischen Version (Reiter „Spieldaten“).",
+                  "Voice-over: original. Japanese voices and Japanese text need the Japanese version (tab “Game files”).")
+            : L.T("Die Sprachausgabe ist immer Japanisch.", "Voice-over is always Japanese.")));
         f.Controls.Add(Hint(L.T("Der Spielstand bleibt beim Sprachwechsel erhalten.", "Your save is kept when switching languages.")));
         f.Controls.Add(Heading(L.T("Sprache des Launchers", "Launcher language")));
         var ui = new FlowLayoutPanel { AutoSize = true, WrapContents = false, Margin = new Padding(0) };
@@ -127,7 +178,7 @@ class LauncherForm : Form
         saveList.Columns.Add(L.T("Zuletzt gespielt", "Last played"), 150);
         saveList.Columns.Add(L.T("Fortschritt", "Progress"), 110);
         saveList.Columns.Add("", 70);
-        var bar = new FlowLayoutPanel { Dock = DockStyle.Bottom, Height = 76, Padding = new Padding(4), WrapContents = true };
+        var bar = new FlowLayoutPanel { Dock = DockStyle.Bottom, Height = 92, Padding = new Padding(4), WrapContents = true };
         bar.Controls.Add(Btn(L.T("Zum Spielen auswählen", "Select for playing"), () => { var n = Selected(); if (n == null) return; s.ActiveSave = n; s.Save(); RefreshSaves(); SetStatus(L.T($"„{n}“ ist jetzt ausgewählt.", $"\"{n}\" is now selected.")); }));
         bar.Controls.Add(Btn(L.T("Neu", "New"), NewSave));
         bar.Controls.Add(Btn(L.T("Umbenennen", "Rename"), RenameSave));
@@ -320,6 +371,8 @@ class LauncherForm : Form
         }
         winSize.SelectedIndex = wi;
         winSize.Enabled = modeWindow.Checked;
+        for (int i = 0; i < langs.Length; i++) langs[i].Enabled = Paths.HasLanguage(Paths.Languages[i]);
+        if (!Paths.HasLanguage(s.Language)) s.Language = "de";
         langs[Math.Max(0, Array.IndexOf(Paths.Languages, s.Language))].Checked = true;
         startSpeed.SelectedIndex = Math.Max(0, Array.IndexOf(ModsForm.Speeds, s.GameSpeed));
         expMul.SelectedIndex = Math.Max(0, Array.IndexOf(ModBuilder.ExpMultipliers, s.ExpMultiplier));
@@ -367,7 +420,7 @@ class LauncherForm : Form
         var rows = new (string, string)[]
         {
             (L.T("Spielstand", "Save"), s.ActiveSave),
-            (L.T("Sprache", "Language"), lang + L.T("   ·   Sprachausgabe Japanisch", "   ·   Japanese voice-over")),
+            (L.T("Sprache", "Language"), lang + (string.IsNullOrEmpty(s.JpDir) ? "" : L.T("   ·   Sprachausgabe Japanisch", "   ·   Japanese voice-over"))),
             (L.T("Anzeige", "Display"), s.Fullscreen ? L.T("Vollbild (Bildschirmauflösung)", "Fullscreen (screen resolution)") : L.T($"Fenster {s.WindowWidth} × {s.WindowHeight}", $"Window {s.WindowWidth} × {s.WindowHeight}")),
             (L.T("Bildrate", "Frame rate"), "60 FPS"),
             (L.T("Geschwindigkeit", "Game speed"), ModsForm.SpeedLabel(s.GameSpeed) + L.T("   ·   im Spiel: F9", "   ·   in game: F9")),
@@ -380,8 +433,8 @@ class LauncherForm : Form
         for (int r = 0; r < rows.Length; r++)
         {
             summary.RowStyles.Add(new RowStyle(SizeType.Absolute, 30));
-            summary.Controls.Add(new Label { Text = rows[r].Item1, AutoSize = true, ForeColor = SystemColors.GrayText, Font = new Font("Segoe UI", 10.5f), Margin = new Padding(0, 5, 0, 0) }, 0, r);
-            summary.Controls.Add(new Label { Text = rows[r].Item2, AutoSize = true, Font = new Font("Segoe UI", 10.5f, FontStyle.Bold), Margin = new Padding(0, 5, 0, 0) }, 1, r);
+            summary.Controls.Add(new Label { Text = rows[r].Item1, AutoSize = true, ForeColor = Theme.Dim, Font = new Font("Segoe UI", 10.5f), Margin = new Padding(0, 5, 0, 0) }, 0, r);
+            summary.Controls.Add(new Label { Text = rows[r].Item2, AutoSize = true, ForeColor = Theme.Text, Font = new Font("Segoe UI", 10.5f, FontStyle.Bold), Margin = new Padding(0, 5, 0, 0) }, 1, r);
         }
         summary.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
         summary.ResumeLayout();
@@ -396,9 +449,14 @@ class LauncherForm : Form
     }
     static Label Heading(string t) => new() { Text = t, AutoSize = true, Font = new Font("Segoe UI", 10.5f, FontStyle.Bold), Margin = new Padding(0, 12, 0, 4) };
     static Label Hint(string t) => new() { Text = t, AutoSize = true, ForeColor = SystemColors.GrayText, Margin = new Padding(2, 2, 0, 2) };
-    static Button Btn(string t, Action a) { var b = new Button { Text = t, AutoSize = true, Height = 30 }; b.Click += (_, _) => a(); return b; }
+    static Button Btn(string t, Action a)
+    {
+        var b = new GameButton { Text = t, Height = 34, Font = new Font("Segoe UI", 9.5f, FontStyle.Bold), Margin = new Padding(3, 4, 3, 4) };
+        b.Width = TextRenderer.MeasureText(t, b.Font).Width + 34;
+        b.Click += (_, _) => a(); return b;
+    }
 
-    void SetStatus(string t, bool error = false) { status.Text = t; status.ForeColor = error ? Color.Firebrick : SystemColors.ControlText; }
+    void SetStatus(string t, bool error = false) { status.Text = t; status.ForeColor = error ? Theme.Warn : Theme.Dim; }
     void Try(Action a) { try { a(); } catch (Exception ex) { SetStatus(ex.Message, true); MessageBox.Show(this, ex.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning); } }
 
     string Prompt(string title, string label, string value)
@@ -410,6 +468,7 @@ class LauncherForm : Form
         var cancel = new Button { Text = L.T("Abbrechen", "Cancel"), DialogResult = DialogResult.Cancel, Left = 293, Top = 76, Width = 75 };
         f.Controls.AddRange(new Control[] { l, t, ok, cancel });
         f.AcceptButton = ok; f.CancelButton = cancel;
+        Theme.Apply(f);
         return f.ShowDialog(this) == DialogResult.OK ? t.Text.Trim() : null;
     }
 }

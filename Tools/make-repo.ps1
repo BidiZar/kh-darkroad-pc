@@ -1,4 +1,4 @@
-# Builds the publishable repository in ..\Repo from the working project.
+﻿# Builds the publishable repository in ..\Repo from the working project.
 # Contains only our own work: launcher, tools, scripts, patched font (OFL) and the German texts.
 # Leaves out everything that belongs to the game: APK, OBBs, extracted data, the English/Japanese
 # original texts (the "en" fields) and game artwork (launcher banner and icon).
@@ -16,10 +16,13 @@ function Copy-Src($rel, $patterns) {
     New-Item -ItemType Directory -Force $dst | Out-Null
     foreach ($p in $patterns) { Get-ChildItem $src -Filter $p -File | Copy-Item -Destination $dst }
 }
-Copy-Src 'Tools\Launcher' '*.cs', '*.csproj'
+Copy-Src 'Tools\Launcher' '*.cs', '*.csproj', 'launcher.ico'
+Copy-Src 'Tools\Launcher\Data' '*.txt'
+Copy-Src 'Tools\Installer' '*.iss', '*.ps1', '*.txt'
+Copy-Src 'Tools\Installer\assets' '*.bmp', '*.ico'
 Copy-Src 'Tools\BgadTool' '*.cs', '*.csproj'
 Copy-Src 'Tools\ArmDis'   '*.cs', '*.csproj'
-Copy-Src 'Tools'          'make-apk.ps1', 'uxdrama-ascii.ps1', 'make-repo.ps1'
+Copy-Src 'Tools'          'make-apk.ps1', 'uxdrama-ascii.ps1', 'make-repo.ps1', 'make-release.ps1'
 Copy-Src 'Tools\Fonts'    'MPLUSRounded1c-Medium-khmetrics.ttf', 'OFL.txt'
 
 # German texts: keep id + de only

@@ -9,9 +9,8 @@ namespace KhLauncher;
 static class ModBuilder
 {
     public static readonly int[] ExpMultipliers = { 1, 2, 4 };
-    static string BgadTool => Path.GetFullPath(Path.Combine(Paths.Root, "..", "Tools", "BgadTool", "bin", "out", "BgadTool.exe"));
     static string ModDir => Path.Combine(Paths.Game, "mods");
-    static string MainObb => Path.Combine(Paths.Build, "base-de", $"main.76.{Paths.Package}.obb");
+    static string MainObb => Paths.MainObb;
 
     public static bool Active(Settings s) => s.ExpMultiplier > 1 || s.OneHitKill || s.GodMode;
 
@@ -38,7 +37,7 @@ static class ModBuilder
         {
             foreach (var f in Directory.GetFiles(Path.Combine(Paths.Build, s.Language)))
                 Paths.HardLink(Path.Combine(content, Path.GetFileName(f)), f);
-            Paths.HardLink(Path.Combine(content, Path.GetFileName(MainObb)), MainObb);
+            Paths.HardLink(Path.Combine(content, Paths.MainObbName), MainObb);
 
             var tables = Path.Combine(tmp, "tables");
             Run("extract", content, tables, "^extra_mp4/(darkEnemy|enemy|raidEnemy)$");
@@ -91,14 +90,5 @@ static class ModBuilder
             $"\"{key}\":[" + string.Join(",", x.Groups[1].Value.Split(',', StringSplitOptions.RemoveEmptyEntries).Select(v => f(long.Parse(v)))) + "]");
     }
 
-    static void Run(params string[] args)
-    {
-        if (!File.Exists(BgadTool)) throw new FileNotFoundException(L.T("BgadTool fehlt: ", "BgadTool missing: ") + BgadTool, BgadTool);
-        var psi = new ProcessStartInfo(BgadTool) { CreateNoWindow = true, UseShellExecute = false, RedirectStandardError = true, RedirectStandardOutput = true };
-        foreach (var a in args) psi.ArgumentList.Add(a);
-        using var p = Process.Start(psi);
-        var err = p.StandardError.ReadToEndAsync(); p.StandardOutput.ReadToEnd();
-        p.WaitForExit();
-        if (p.ExitCode != 0) throw new IOException($"BgadTool {args[0]} " + L.T("fehlgeschlagen", "failed") + $" ({p.ExitCode}): {err.Result.Trim().Split('\n').LastOrDefault()}");
-    }
+    static void Run(params string[] args) => BgadRunner.Run(null, args);
 }

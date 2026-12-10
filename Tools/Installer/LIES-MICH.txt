@@ -1,0 +1,23 @@
+﻿Kingdom Hearts Union χ Dark Road – PC-Launcher
+===============================================
+
+Fanprojekt. Enthält keine Spieldateien. Du brauchst deine eigenen Dateien von
+KHUX 5.0.1 (WW): die APK und main.76.…khuxww.obb / patch.87.…khuxww.obb.
+
+Was der Installer einrichtet
+  • win.apk 1.1.0 (Open Source, AGPL) – führt das Android-Spiel unter Windows aus
+  • Deutsche Übersetzung (Menüs, Story, Tabellen) mit Umlaut-Schrift (M PLUS Rounded 1c, OFL)
+  • Englisch und – mit der japanischen Version – japanischer Text
+  • Japanische Sprachausgabe (nur mit der japanischen Version)
+
+Im Launcher
+  • Grafik: Fenster (frei verschiebbar) oder Vollbild, Auflösung bis 2560 × 1440
+  • Sprache: Deutsch / English / 日本語, Launcher auf Deutsch oder Englisch
+  • Spielstände: anlegen, auswählen, umbenennen, löschen, exportieren/importieren
+  • Mods: Spielgeschwindigkeit (F9 im Spiel), EXP/BP ×2/×4, 1-Hit-Kill, God-Modus,
+    „Alles freischalten“ (endgültig!) und Spielstand-Werte
+  • Spieldaten: Pfad ändern / neu einrichten, z. B. nach dem Verschieben deiner Dateien
+
+Deinstallieren
+  Über „Apps & Features“. Du wirst gefragt, ob die Spielstände erhalten bleiben.
+  Deine eigenen Spieldateien werden nie verändert oder gelöscht.

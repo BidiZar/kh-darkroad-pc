@@ -7,11 +7,19 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>KH DarkRoad</AssemblyName>
     <RootNamespace>KhLauncher</RootNamespace>
-    <ApplicationIcon Condition="Exists('app.ico')">app.ico</ApplicationIcon>
+    <ApplicationIcon>launcher.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Product>KH Union χ Dark Road Launcher</Product>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
   </PropertyGroup>
-  <!-- banner.jpg / app.ico are game artwork and not part of the repository; the launcher works without them -->
-  <ItemGroup Condition="Exists('banner.jpg')">
-    <EmbeddedResource Include="banner.jpg" LogicalName="KhLauncher.banner.jpg" />
+  <ItemGroup>
+    <ProjectReference Include="..\BgadTool\BgadTool.csproj" />
+  </ItemGroup>
+  <!-- everything the setup needs travels inside the exe: German texts, font, list of JP voice files -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\Translation\**\*.json" LogicalName="tr/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\Fonts\MPLUSRounded1c-Medium-khmetrics.ttf" LogicalName="font.ttf" />
+    <EmbeddedResource Include="..\Fonts\OFL.txt" LogicalName="OFL.txt" Condition="Exists('..\Fonts\OFL.txt')" />
+    <EmbeddedResource Include="Data\jp_voice_names.txt" LogicalName="voices.txt" />
   </ItemGroup>
 </Project>

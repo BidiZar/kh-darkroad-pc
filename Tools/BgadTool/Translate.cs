@@ -156,6 +156,7 @@ static class Tr
     public static List<string> Check(TrEntry e)
     {
         var w = new List<string>();
+        if (e.en == null) return w; // published translation files carry no original text
         var a = Tok.Matches(e.en).Select(m => TokKey(m.Value)).OrderBy(x => x, StringComparer.Ordinal).ToList();
         var b = Tok.Matches(e.de).Select(m => TokKey(m.Value)).OrderBy(x => x, StringComparer.Ordinal).ToList();
         if (!a.SequenceEqual(b)) w.Add($"Platzhalter EN[{string.Join(" ", a)}] DE[{string.Join(" ", b)}]");
