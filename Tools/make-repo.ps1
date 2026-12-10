@@ -9,7 +9,7 @@ New-Item -ItemType Directory -Force $Out | Out-Null
 $Out = Resolve-Path $Out
 
 # clean everything except .git and the hand-written files kept at repo level
-Get-ChildItem $Out -Force | ? { $_.Name -notin '.git', 'README.md', '.gitignore', 'LICENSE' } | Remove-Item -Recurse -Force
+Get-ChildItem $Out -Force | ? { $_.Name -notin '.git', 'README.md', '.gitignore', 'LICENSE', 'NOTICE.md' } | Remove-Item -Recurse -Force
 
 function Copy-Src($rel, $patterns) {
     $src = Join-Path $root $rel; $dst = Join-Path $Out $rel
