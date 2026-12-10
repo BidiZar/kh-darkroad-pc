@@ -2,7 +2,7 @@
 
 **[Deutsch weiter unten](#deutsch)**
 
-Fan project for the offline version **5.0.1 WW** of *Kingdom Hearts Union χ Dark Road*.
+Fan project for the offline version of *Kingdom Hearts Union χ Dark Road*.
 The game runs natively on Windows through [win.apk](https://github.com/israel2176/win.apk) – no emulator, no browser.
 This repository only contains our own parts around it: launcher, installer, tools, mods and a German translation.
 
@@ -76,7 +76,7 @@ The game itself is not part of this repository.
 
 ## Deutsch
 
-Fanprojekt für die Offline-Version **5.0.1 WW** von *Kingdom Hearts Union χ Dark Road*.
+Fanprojekt für die Offline-Version von *Kingdom Hearts Union χ Dark Road*.
 Das Spiel läuft nativ unter Windows über [win.apk](https://github.com/israel2176/win.apk).
 Dieses Repository enthält nur die eigenen Teile: Launcher, Installer, Werkzeuge, Mods und die deutsche Übersetzung.
 
