@@ -1,4 +1,4 @@
-using System.IO.Compression;
+﻿using System.IO.Compression;
 using System.Net.Http;
 using System.Security.Cryptography;
 
@@ -204,6 +204,97 @@ static class Installer
         using var z = ZipFile.OpenRead(apk);
         foreach (var (src, dst) in new[] { ("assets/html/img/logo.png", "logo.png"), ("assets/html/img/bg.png", "bg.png"), ("res/drawable-xxhdpi-v4/icon_main.png", "icon.png") })
             try { z.GetEntry(src)?.ExtractToFile(Path.Combine(Theme.ArtDir, dst), true); } catch { }
+        try { WriteIco(Path.Combine(Theme.ArtDir, "icon.png"), Theme.IconFile); UpdateShortcutIcons(); } catch { }
+    }
+
+    /// <summary>For installs made before the icon existed: build it once from the extracted art.</summary>
+    public static void EnsureIcon()
+    {
+        try
+        {
+            if (File.Exists(Theme.IconFile)) return;
+            var png = Path.Combine(Theme.ArtDir, "icon.png");
+            if (!File.Exists(png))
+            {
+                var apk = File.Exists(Paths.OriginalApk) ? Paths.OriginalApk
+                    : Directory.Exists(Paths.Game) ? Directory.EnumerateFiles(Paths.Game, "*.apk").FirstOrDefault() : null;
+                if (apk != null) ExtractArt(apk);
+                return;
+            }
+            if (File.Exists(png)) { WriteIco(png, Theme.IconFile); UpdateShortcutIcons(); }
+        }
+        catch { }
+    }
+
+    /// <summary>Multi-size .ico (PNG entries) from the APK's app icon.</summary>
+    static void WriteIco(string png, string ico)
+    {
+        if (!File.Exists(png)) return;
+        using var src = Image.FromStream(new MemoryStream(File.ReadAllBytes(png)));
+        var sizes = new[] { 256, 64, 48, 32, 24, 16 };
+        var blobs = new List<byte[]>();
+        foreach (var s in sizes)
+        {
+            using var b = new Bitmap(s, s, System.Drawing.Imaging.PixelFormat.Format32bppArgb);
+            using (var g = Graphics.FromImage(b))
+            {
+                g.InterpolationMode = System.Drawing.Drawing2D.InterpolationMode.HighQualityBicubic;
+                g.PixelOffsetMode = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
+                g.DrawImage(src, 0, 0, s, s);
+            }
+            using var ms = new MemoryStream();
+            if (s == 256) b.Save(ms, System.Drawing.Imaging.ImageFormat.Png);
+            else
+            {
+                // classic 32-bit DIB entry: what Windows Forms (and every shell view) reads reliably
+                var w = new BinaryWriter(ms);
+                w.Write(40); w.Write(s); w.Write(s * 2); w.Write((short)1); w.Write((short)32);
+                w.Write(0); w.Write(0); w.Write(0); w.Write(0); w.Write(0); w.Write(0);
+                for (int y = s - 1; y >= 0; y--)
+                    for (int x = 0; x < s; x++) { var c = b.GetPixel(x, y); w.Write(c.B); w.Write(c.A == 0 ? (byte)0 : c.G); w.Write(c.A == 0 ? (byte)0 : c.R); w.Write(c.A); }
+                int maskRow = ((s + 31) / 32) * 4;
+                w.Write(new byte[maskRow * s]);
+                w.Flush();
+            }
+            blobs.Add(ms.ToArray());
+        }
+        using var o = new BinaryWriter(File.Create(ico));
+        o.Write((short)0); o.Write((short)1); o.Write((short)sizes.Length);
+        int off = 6 + 16 * sizes.Length;
+        for (int i = 0; i < sizes.Length; i++)
+        {
+            o.Write((byte)(sizes[i] % 256)); o.Write((byte)(sizes[i] % 256)); o.Write((byte)0); o.Write((byte)0);
+            o.Write((short)1); o.Write((short)32); o.Write(blobs[i].Length); o.Write(off); off += blobs[i].Length;
+        }
+        foreach (var b in blobs) o.Write(b);
+    }
+
+    [System.Runtime.InteropServices.DllImport("shell32.dll")] static extern void SHChangeNotify(int e, int f, IntPtr a, IntPtr b);
+
+    /// <summary>Points every shortcut to this launcher (desktop, start menu) at the game icon.</summary>
+    public static void UpdateShortcutIcons()
+    {
+        if (!File.Exists(Theme.IconFile)) return;
+        var exe = Path.GetFullPath(Environment.ProcessPath ?? Application.ExecutablePath);
+        var dirs = new[] { Environment.SpecialFolder.DesktopDirectory, Environment.SpecialFolder.CommonDesktopDirectory, Environment.SpecialFolder.Programs, Environment.SpecialFolder.CommonPrograms };
+        dynamic sh = Activator.CreateInstance(Type.GetTypeFromProgID("WScript.Shell"));
+        foreach (var sf in dirs)
+        {
+            var dir = Environment.GetFolderPath(sf);
+            if (string.IsNullOrEmpty(dir) || !Directory.Exists(dir)) continue;
+            IEnumerable<string> links;
+            try { links = Directory.EnumerateFiles(dir, "*.lnk", SearchOption.TopDirectoryOnly).Concat(Directory.EnumerateDirectories(dir).SelectMany(d => { try { return Directory.EnumerateFiles(d, "*.lnk"); } catch { return Enumerable.Empty<string>(); } })).ToList(); }
+            catch { continue; }
+            foreach (var l in links)
+                try
+                {
+                    dynamic s = sh.CreateShortcut(l);
+                    if (!string.Equals(Path.GetFullPath((string)s.TargetPath), exe, StringComparison.OrdinalIgnoreCase)) continue;
+                    s.IconLocation = Theme.IconFile + ",0"; s.Save();
+                }
+                catch { }
+        }
+        SHChangeNotify(0x08000000, 0, IntPtr.Zero, IntPtr.Zero);
     }
 
     static void ExtractAssets(string apk, string dir)

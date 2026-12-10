@@ -1,4 +1,4 @@
-using System.Drawing.Drawing2D;
+﻿using System.Drawing.Drawing2D;
 using System.Runtime.InteropServices;
 
 namespace KhLauncher;
@@ -25,6 +25,14 @@ static class Theme
     {
         try { var p = Path.Combine(ArtDir, name); return File.Exists(p) ? Image.FromStream(new MemoryStream(File.ReadAllBytes(p))) : null; }
         catch { return null; }
+    }
+
+    public static string IconFile => Path.Combine(ArtDir, "icon.ico");
+    /// <summary>The game's own icon (made from the player's APK at setup), else the launcher's.</summary>
+    public static Icon AppIcon()
+    {
+        try { if (File.Exists(IconFile)) return new Icon(new MemoryStream(File.ReadAllBytes(IconFile))); } catch { }
+        try { return Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch { return null; }
     }
 
     [DllImport("dwmapi.dll")] static extern int DwmSetWindowAttribute(IntPtr h, int attr, ref int v, int size);

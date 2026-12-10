@@ -1,4 +1,4 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using System.Runtime.InteropServices;
 
 namespace KhLauncher;
@@ -33,7 +33,7 @@ class GameWindow : Form
     {
         settings = s;
         Text = BaseTitle;
-        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+        Icon = Theme.AppIcon();
         BackColor = Color.Black;
         KeyPreview = true;
         Controls.Add(host);

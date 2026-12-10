@@ -18,7 +18,7 @@ class ModsForm : Form
     {
         trainer = t; settings = s;
         Text = L.T("Spielgeschwindigkeit", "Game speed");
-        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+        Icon = Theme.AppIcon();
         Font = new Font("Segoe UI", 10f);
         FormBorderStyle = FormBorderStyle.FixedToolWindow;
         StartPosition = FormStartPosition.Manual;

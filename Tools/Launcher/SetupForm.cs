@@ -1,4 +1,4 @@
-using System.Text.Json;
+﻿using System.Text.Json;
 
 namespace KhLauncher;
 
@@ -45,7 +45,7 @@ static class AppInstall
             var t = Type.GetTypeFromProgID("WScript.Shell");
             dynamic sh = Activator.CreateInstance(t);
             dynamic s = sh.CreateShortcut(lnk);
-            s.TargetPath = exe; s.WorkingDirectory = Path.GetDirectoryName(exe); s.IconLocation = exe + ",0";
+            s.TargetPath = exe; s.WorkingDirectory = Path.GetDirectoryName(exe); s.IconLocation = (File.Exists(Theme.IconFile) ? Theme.IconFile : exe) + ",0";
             s.Save();
         }
         catch { /* a missing shortcut is not worth failing the setup */ }

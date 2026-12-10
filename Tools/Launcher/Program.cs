@@ -1,4 +1,4 @@
-namespace KhLauncher;
+﻿namespace KhLauncher;
 
 static class Program
 {
@@ -40,6 +40,7 @@ static class Program
             }
         }
 
+        Installer.EnsureIcon();
         bool autoPlay = args.Contains("--play");
         while (true)
         {

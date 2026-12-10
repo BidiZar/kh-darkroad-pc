@@ -1,4 +1,4 @@
-namespace KhLauncher;
+﻿namespace KhLauncher;
 
 class LauncherForm : Form
 {
@@ -32,7 +32,7 @@ class LauncherForm : Form
     public LauncherForm(bool autoPlay = false)
     {
         Text = "Kingdom Hearts Union χ Dark Road – Launcher";
-        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+        Icon = Theme.AppIcon();
         ClientSize = new Size(820, 800);
         MinimumSize = new Size(720, 620);
         StartPosition = FormStartPosition.CenterScreen;
@@ -70,8 +70,7 @@ class LauncherForm : Form
         var bottom = new Panel { Dock = DockStyle.Bottom, Height = 70, Padding = new Padding(120, 8, 120, 8) };
         bottom.Controls.Add(play);
         var header = new HeaderPanel { Dock = DockStyle.Top };
-        var art = Theme.Art("icon.png");
-        if (art != null) try { Icon = Icon.FromHandle(new Bitmap(art, 64, 64).GetHicon()); } catch { }
+
         Controls.Add(host);
         Controls.Add(bar);
         Controls.Add(header);
