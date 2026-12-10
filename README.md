@@ -66,6 +66,12 @@ Publishes the launcher as one self-contained `KH DarkRoad.exe` and builds `dist\
 * In the Union χ cutscenes the game drops umlauts; the German text there uses "ae/oe/ue/ss" (`Tools/uxdrama-ascii.ps1`).
 * Unofficial fan project, not affiliated with Square Enix or Disney.
 
+## License
+
+Our code, installer, artwork and the German translation: [MIT](LICENSE).
+The bundled font is under the [SIL Open Font License 1.1](Tools/Fonts/OFL.txt); win.apk keeps its own license (AGPL-3.0).
+The game itself is not part of this repository.
+
 ---
 
 ## Deutsch
