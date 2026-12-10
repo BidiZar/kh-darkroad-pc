@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/105310006.txt",
+        "de":  "Munny durch Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310007.txt",
+        "de":  "Verkaufte Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310008.txt",
+        "de":  "Munny durch Materialien"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310009.txt",
+        "de":  "Mat. verkauft"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310012.txt",
+        "de":  "Erhaltene Freundespunkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310013.txt",
+        "de":  "Verwendete Freundespunkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310014.txt",
+        "de":  "Gesammelte Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310015.txt",
+        "de":  "Tempo-Medaillen (umgekehrt)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310016.txt",
+        "de":  "Kraft-Medaillen (umgekehrt)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310017.txt",
+        "de":  "Magie-Medaillen (umgekehrt)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310018.txt",
+        "de":  "Tempo-Medaillen (aufrecht)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310019.txt",
+        "de":  "Kraft-Medaillen (aufrecht)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310020.txt",
+        "de":  "Magie-Medaillen (aufrecht)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310021.txt",
+        "de":  "Medaillen gesamt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310022.txt",
+        "de":  "Medaillen-Fusionen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310023.txt",
+        "de":  "„Super“-Fusionen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310024.txt",
+        "de":  "„Wunderbar“-Fusionen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310025.txt",
+        "de":  "Med. entwickelt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310026.txt",
+        "de":  "Schlüsselschwert verbessert"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310027.txt",
+        "de":  "Mat. verwendet"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310029.txt",
+        "de":  "Freundespunkt-Ziehungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310030.txt",
+        "de":  "Mit Juwelen gekaufte Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310031.txt",
+        "de":  "★-Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310032.txt",
+        "de":  "2★-Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310033.txt",
+        "de":  "3★-Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310034.txt",
+        "de":  "4★-Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310035.txt",
+        "de":  "5★-Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310036.txt",
+        "de":  "6★-Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310037.txt",
+        "de":  "7★-Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320001.txt",
+        "de":  "Quests geschafft"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320002.txt",
+        "de":  "Besiegte Gegner"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320003.txt",
+        "de":  "Besiegte Pretender"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320004.txt",
+        "de":  "Besiegte seltene Gegner"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320005.txt",
+        "de":  "Bekämpfte eigene Raid-Bosse"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320006.txt",
+        "de":  "Bekämpfte fremde Raid-Bosse"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320007.txt",
+        "de":  "Besiegte Raid-Bosse"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320008.txt",
+        "de":  "Lux gesamt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320009.txt",
+        "de":  "Max. Lux in einem Raid-Boss-Kampf"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320010.txt",
+        "de":  "Besiegte Raid-Boss-Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320011.txt",
+        "de":  "Höchster Schaden in einer Runde"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320016.txt",
+        "de":  "Geöffnete Truhen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320017.txt",
+        "de":  "Materialien gesamt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105320018.txt",
+        "de":  "Erreichte Ziele"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105330002.txt",
+        "de":  "Vervollständigte Avatar-Tafeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105330003.txt",
+        "de":  "Felder frei"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105340001.txt",
+        "de":  "Beste Wochenplatzierung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105340002.txt",
+        "de":  "Beste Gruppenplatzierung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105340003.txt",
+        "de":  "Beste Monatsplatzierung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105340004.txt",
+        "de":  "Beste Kolosseum-(PVE)-Platzierung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105340005.txt",
+        "de":  "Beste Solo-Platzierung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105340006.txt",
+        "de":  "Beste Kolosseum-(PVP)-Platzierung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105340007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106000001.txt",
+        "de":  "Boni"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106000002.txt",
+        "de":  "Skill-Boni"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106000003.txt",
+        "de":  "Volltreffer-Boni"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106000004.txt",
+        "de":  "Seltene-Gegner-Boni"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106000005.txt",
+        "de":  "Item-Drop-Boni"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106000006.txt",
+        "de":  "Raid-Boss-Boni"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106000007.txt",
+        "de":  "Raid-Boss-Ω-Boni"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106000008.txt",
+        "de":  "Rückgängig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106000101.txt",
+        "de":  "Details"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100101.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100201.txt",
+        "de":  "Fortschritt: %d%%"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100202.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100203.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100301.txt",
+        "de":  "Avatar-\nTafeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100401.txt",
+        "de":  "Schaden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100402.txt",
+        "de":  "Support"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100403.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100404.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100405.txt",
+        "de":  "MVP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100406.txt",
+        "de":  "Schadens-MVP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100407.txt",
+        "de":  "%s Schaden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100408.txt",
+        "de":  "Support-MVP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100409.txt",
+        "de":  "%s im Support"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100410.txt",
+        "de":  "Keine Unterstützung nötig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100500.txt",
+        "de":  "Diese Funktion ist am Tag deines\nGruppenbeitritts nicht verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106100501.txt",
+        "de":  "Die Ranglisten erscheinen zehn Minuten\nnach Beginn der Wertung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110001.txt",
+        "de":  "Bitte melde dich bei Game Center an."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110011.txt",
+        "de":  "Keine"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110012.txt",
+        "de":  "Eigenschaften"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110013.txt",
+        "de":  "SP-Angriffsbonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110021.txt",
+        "de":  "Spielen zum\nMaximieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110022.txt",
+        "de":  "30 Juwelen\nzum Maximieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110023.txt",
+        "de":  "Werbung angesehen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110024.txt",
+        "de":  "Werbung abspielen, um die Spezialangriffs-\nleiste dieses Schlüsselschwerts zu füllen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110025.txt",
+        "de":  "Werbung fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110026.txt",
+        "de":  "Ein Fehler ist aufgetreten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110051.txt",
+        "de":  "Ausrüstung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110052.txt",
+        "de":  "Grenzrang"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110061.txt",
+        "de":  "Mission endet um 3:59 Uhr (PT)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110062.txt",
+        "de":  "„Willkommen zurück“-Belohnung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110063.txt",
+        "de":  "Verpasse nicht die Mission von morgen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110064.txt",
+        "de":  "Erhalte Medaillen für Juwelen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110100.txt",
+        "de":  "Rang %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110101.txt",
+        "de":  "Details"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110102.txt",
+        "de":  "Rang"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110103.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110203.txt",
+        "de":  "Name"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110204.txt",
+        "de":  "Outfits"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110205.txt",
+        "de":  "Ausrüstung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110206.txt",
+        "de":  "Tricks"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110207.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110301.txt",
+        "de":  "Optimieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110304.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110305.txt",
+        "de":  "Geist"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110400.txt",
+        "de":  "Entfernen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110401.txt",
+        "de":  "Kopf"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110402.txt",
+        "de":  "Ohren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110403.txt",
+        "de":  "Körper"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110404.txt",
+        "de":  "Beine"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110405.txt",
+        "de":  "Schwanz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110406.txt",
+        "de":  "Accessoires"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110407.txt",
+        "de":  "Speichern"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110409.txt",
+        "de":  "Keine Geister-Teile vorhanden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110410.txt",
+        "de":  "Stil gespeichert!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110411.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110412.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110413.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110414.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110415.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110416.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110417.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110418.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110419.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110420.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110421.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110422.txt",
+        "de":  "Gestalte das Aussehen deines Geistes. Erstelle und speichere bis zu sechs Varianten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110501.txt",
+        "de":  "Name"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110601.txt",
+        "de":  "Geist"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110602.txt",
+        "de":  "Tauschen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110801.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e Juwelen für\n1 Geister-Teil"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110802.txt",
+        "de":  "${1:%d} Juwelen für\n1 Geister-Teil"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110803.txt",
+        "de":  "Noch \u003cimportant\u003e%d/%d\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110804.txt",
+        "de":  "Noch %d/%d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110805.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#Teil:#Teile}\u003c/important\u003e gratis!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110806.txt",
+        "de":  "${1:%d :#Teil:#Teile} gratis!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110807.txt",
+        "de":  "\u003cimportant\u003e${1:%d} gekaufte\u003c/important\u003e Juwelen\nfür 1 Geister-Teil"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110808.txt",
+        "de":  "${1:%d} gekaufte Juwelen\nfür 1 Geister-Teil"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110809.txt",
+        "de":  "Bonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110811.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e Juwelen für\n${2:%d :#Geister-Teil:#Geister-Teile} ausgeben?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110812.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e gekaufte Juwelen für\n${2:%d :#Geister-Teil:#Geister-Teile} ausgeben?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110901.txt",
+        "de":  "Details"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110902.txt",
+        "de":  "Bedingungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106110903.txt",
+        "de":  "Keine erlernten Tricks."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106111002.txt",
+        "de":  "Dein Geist hilft dir im Kampf!\nRüste ihn mit starken Medaillen aus!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106111012.txt",
+        "de":  "Rüste deinen Geist mit Medaillen aus! Er lernt\nTricks und verstärkt deine Ausrüstung!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106111022.txt",
+        "de":  "Gib deinem Geist einen Namen, zieh\nihn an und mach ihn stärker!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106111024.txt",
+        "de":  "Speichere die Outfits deines Geistes!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120011.txt",
+        "de":  "Wähle ein Schlüsselschwert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120012.txt",
+        "de":  "Nicht änderbar"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120013.txt",
+        "de":  "*Keine geliehenen Medaillen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120014.txt",
+        "de":  "*Keine geliehenen Medaillen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120015.txt",
+        "de":  "*„Fortsetzen“ ist nicht verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120111.txt",
+        "de":  "Challenge"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120112.txt",
+        "de":  "Missionen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120113.txt",
+        "de":  "Abholen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120114.txt",
+        "de":  "Alle abholen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120115.txt",
+        "de":  "Keine Missionen verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120116.txt",
+        "de":  "Die Mission ist nicht verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120117.txt",
+        "de":  "Anfänger"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120118.txt",
+        "de":  "Täglich"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120119.txt",
+        "de":  "Wöchentlich"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120120.txt",
+        "de":  "Befristet"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120121.txt",
+        "de":  "Erfüllte Missionen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120122.txt",
+        "de":  "Alle Belohnungen wurden abgeholt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120123.txt",
+        "de":  "Spezial-Quests sind gesperrt.\nSchließe Story-Quest %d ab,\num sie freizuschalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120124.txt",
+        "de":  "Event-Quests sind gesperrt.\nSchließe Story-Quest %d ab,\num sie freizuschalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120125.txt",
+        "de":  "Union Cross ist gesperrt.\nSchließe Story-Quest %d ab,\num es freizuschalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120126.txt",
+        "de":  "Das Kolosseum ist gesperrt.\nSchließe Story-Quest %d ab,\num es freizuschalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120127.txt",
+        "de":  "Tritt einer Gruppe bei, um\nWochenmissionen anzugehen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120128.txt",
+        "de":  "Du musst in einer Gruppe sein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120129.txt",
+        "de":  "Spezialangriffsboni sind gesperrt.\nSchließe Story-Quest %d ab,\num sie freizuschalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120130.txt",
+        "de":  "Du brauchst %s."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120131.txt",
+        "de":  "Du brauchst einen Geist.\nSchließe Story-Quest %d ab,\num einen Geist zu erhalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120132.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120133.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120134.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120135.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120211.txt",
+        "de":  "Booster"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120212.txt",
+        "de":  "Läuft ab"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120213.txt",
+        "de":  "Keine aktiven Booster."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120214.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120311.txt",
+        "de":  "Booster erhöhen die Werte deiner\nSchlüsselschwerter und Medaillen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106120312.txt",
+        "de":  "Erhalte seltene Items durch tägliche Missionen\noder Wochenmissionen mit deiner Gruppe!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130101.txt",
+        "de":  "Wähle eine Auflösung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130102.txt",
+        "de":  "Hohe Auflösung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130103.txt",
+        "de":  "Empfohlene Einstellung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130104.txt",
+        "de":  "Niedrige Aufl."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130105.txt",
+        "de":  "Empfohlen bei wenig Speicherplatz."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130106.txt",
+        "de":  "Tippe im Titelbildschirm auf „Ressourcen wiederherstellen“, um die Auflösung zu ändern."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130107.txt",
+        "de":  "Das Spiel wird in hoher Auflösung heruntergeladen. Fortfahren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130108.txt",
+        "de":  "Das Spiel wird in niedriger Auflösung heruntergeladen. Fortfahren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130109.txt",
+        "de":  "Das Spiel wird erneut in hoher Auflösung\nheruntergeladen. Fortfahren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130110.txt",
+        "de":  "Das Spiel wird erneut in niedriger Auflösung\nheruntergeladen. Fortfahren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130201.txt",
+        "de":  "Lux-Boost-Benachrichtigung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130301.txt",
+        "de":  "Juwelen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130302.txt",
+        "de":  "Fertig!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130303.txt",
+        "de":  "Fertig!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130304.txt",
+        "de":  "Fertig!"
+    }
+]

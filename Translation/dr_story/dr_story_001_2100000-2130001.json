@@ -1,0 +1,906 @@
+[
+    {
+        "id":  "patch/text/drama/210000001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/drama/210000002.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/drama/210000003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/drama/210000004.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/drama/210000005.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/drama/210000006.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/drama/210000007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/drama/210000008.txt",
+        "de":  "Älterer Schüler 1"
+    },
+    {
+        "id":  "patch/text/drama/210000009.txt",
+        "de":  "Älterer Schüler 2"
+    },
+    {
+        "id":  "patch/text/drama/210000010.txt",
+        "de":  "Älterer Schüler 3"
+    },
+    {
+        "id":  "patch/text/drama/210000011.txt",
+        "de":  "Älterer Schüler 4"
+    },
+    {
+        "id":  "patch/text/drama/210000012.txt",
+        "de":  "Älterer Schüler 5"
+    },
+    {
+        "id":  "patch/text/drama/210000013.txt",
+        "de":  "Älterer Schüler 6"
+    },
+    {
+        "id":  "patch/text/drama/210000014.txt",
+        "de":  "Älterer Schüler 7"
+    },
+    {
+        "id":  "patch/text/drama/210000015.txt",
+        "de":  "Meister Odin"
+    },
+    {
+        "id":  "patch/text/drama/210000016.txt",
+        "de":  "Diedeldum \u0026 Diedeldei"
+    },
+    {
+        "id":  "patch/text/drama/210000017.txt",
+        "de":  "Diedeldei"
+    },
+    {
+        "id":  "patch/text/drama/210000018.txt",
+        "de":  "Diedeldum"
+    },
+    {
+        "id":  "patch/text/drama/210000019.txt",
+        "de":  "Weißes Kaninchen"
+    },
+    {
+        "id":  "patch/text/drama/210000020.txt",
+        "de":  "Hutmacher"
+    },
+    {
+        "id":  "patch/text/drama/210000021.txt",
+        "de":  "Märzhase"
+    },
+    {
+        "id":  "patch/text/drama/210000022.txt",
+        "de":  "Herzkönigin"
+    },
+    {
+        "id":  "patch/text/drama/210000023.txt",
+        "de":  "Grinsekatze"
+    },
+    {
+        "id":  "patch/text/drama/210000024.txt",
+        "de":  "Alle"
+    },
+    {
+        "id":  "patch/text/drama/210000025.txt",
+        "de":  "Hutmacher \u0026 Märzhase"
+    },
+    {
+        "id":  "patch/text/drama/210000026.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/drama/210000027.txt",
+        "de":  "Chef"
+    },
+    {
+        "id":  "patch/text/drama/210000028.txt",
+        "de":  "Brummbär"
+    },
+    {
+        "id":  "patch/text/drama/210000029.txt",
+        "de":  "Happy"
+    },
+    {
+        "id":  "patch/text/drama/210000030.txt",
+        "de":  "Tassilo"
+    },
+    {
+        "id":  "main/text/drama/213000006.txt",
+        "de":  ""
+    },
+    {
+        "id":  "main/text/drama/213000007.txt",
+        "de":  "Wer seid ihr?"
+    },
+    {
+        "id":  "main/text/drama/213000021.txt",
+        "de":  "Warum?"
+    },
+    {
+        "id":  "main/text/drama/213000036.txt",
+        "de":  "Was sollte das denn?"
+    },
+    {
+        "id":  "main/text/drama/213000037.txt",
+        "de":  "Was sollte das denn?"
+    },
+    {
+        "id":  "main/text/drama/213000065.txt",
+        "de":  "Zucker?"
+    },
+    {
+        "id":  "main/text/drama/213000091.txt",
+        "de":  "Äh ..."
+    },
+    {
+        "id":  "patch/text/drama/213000004.txt",
+        "de":  "Wir haben einen Plan, aber er ist gefährlich."
+    },
+    {
+        "id":  "patch/text/drama/213000005.txt",
+        "de":  "Die Sache ist die –"
+    },
+    {
+        "id":  "patch/text/drama/213000008.txt",
+        "de":  "Es gehört sich, zuerst seinen Namen zu nennen. Das sind Manieren!"
+    },
+    {
+        "id":  "patch/text/drama/213000009.txt",
+        "de":  "Stimmt, Verzeihung. Ich bin Eraqus."
+    },
+    {
+        "id":  "patch/text/drama/213000010.txt",
+        "de":  "Xehanort."
+    },
+    {
+        "id":  "patch/text/drama/213000011.txt",
+        "de":  "Ich bin Hermod."
+    },
+    {
+        "id":  "patch/text/drama/213000012.txt",
+        "de":  "Ich bin Bragi."
+    },
+    {
+        "id":  "patch/text/drama/213000013.txt",
+        "de":  "Ich bin Urd."
+    },
+    {
+        "id":  "patch/text/drama/213000014.txt",
+        "de":  "Ich bin Vor."
+    },
+    {
+        "id":  "patch/text/drama/213000015.txt",
+        "de":  "Guten Tag und Hand drauf! Guten Tag und Hand drauf!"
+    },
+    {
+        "id":  "patch/text/drama/213000016.txt",
+        "de":  "Diedeldum und Diedeldei ...?"
+    },
+    {
+        "id":  "patch/text/drama/213000017.txt",
+        "de":  "Guten Tag und Hand drauf! Guten Tag und Hand drauf!"
+    },
+    {
+        "id":  "patch/text/drama/213000018.txt",
+        "de":  "Komm schon, gehen wir."
+    },
+    {
+        "id":  "patch/text/drama/213000019.txt",
+        "de":  "Oh, ihr könnt noch nicht gehen."
+    },
+    {
+        "id":  "patch/text/drama/213000020.txt",
+        "de":  "Aber wir haben es eilig."
+    },
+    {
+        "id":  "patch/text/drama/213000022.txt",
+        "de":  "Wir gehen einer Sache nach."
+    },
+    {
+        "id":  "patch/text/drama/213000023.txt",
+        "de":  "Oh, ihr seid neugierig! Tss! Tss! Tss!"
+    },
+    {
+        "id":  "patch/text/drama/213000024.txt",
+        "de":  "Die Austern waren auch neugierig, nicht wahr?"
+    },
+    {
+        "id":  "patch/text/drama/213000025.txt",
+        "de":  "Jawohl, und du weißt, was mit ihnen geschah ..."
+    },
+    {
+        "id":  "patch/text/drama/213000026.txt",
+        "de":  "Die Armen!"
+    },
+    {
+        "id":  "patch/text/drama/213000027.txt",
+        "de":  "Was ist mit den Austern passiert?"
+    },
+    {
+        "id":  "patch/text/drama/213000028.txt",
+        "de":  "Eraqus, lass das."
+    },
+    {
+        "id":  "patch/text/drama/213000029.txt",
+        "de":  "Oh, das würde euch nicht interessieren."
+    },
+    {
+        "id":  "patch/text/drama/213000030.txt",
+        "de":  "Versucht es doch."
+    },
+    {
+        "id":  "patch/text/drama/213000031.txt",
+        "de":  "Nein, nein. Ihr habt es viel zu eilig."
+    },
+    {
+        "id":  "patch/text/drama/213000032.txt",
+        "de":  "Ein bisschen Zeit habe ich."
+    },
+    {
+        "id":  "patch/text/drama/213000033.txt",
+        "de":  "Wirklich? Nun ..."
+    },
+    {
+        "id":  "patch/text/drama/213000034.txt",
+        "de":  "Eraqus ..."
+    },
+    {
+        "id":  "patch/text/drama/213000035.txt",
+        "de":  "„Das Walross und der Zimmermann“!"
+    },
+    {
+        "id":  "patch/text/drama/213000038.txt",
+        "de":  "Die Moral der Geschichte ist also, dass Neugier in Gefahr führt?"
+    },
+    {
+        "id":  "patch/text/drama/213000039.txt",
+        "de":  "Ziemlich düster."
+    },
+    {
+        "id":  "patch/text/drama/213000040.txt",
+        "de":  "Ziemlich düster."
+    },
+    {
+        "id":  "patch/text/drama/213000041.txt",
+        "de":  "Ja. Schade, dass wir nie erfahren, was mit „Vater William“ passiert ist."
+    },
+    {
+        "id":  "patch/text/drama/213000042.txt",
+        "de":  "Ehrlich gesagt bin ich ganz froh darüber. Dieser Ort ist irgendwie seltsam."
+    },
+    {
+        "id":  "patch/text/drama/213000043.txt",
+        "de":  "Das ist noch untertrieben."
+    },
+    {
+        "id":  "patch/text/drama/213000044.txt",
+        "de":  "Eine Warnung an die Neugierigen, was? Vielleicht wollten sie Eraqus warnen."
+    },
+    {
+        "id":  "patch/text/drama/213000045.txt",
+        "de":  "Mich? Das sagt der Richtige!"
+    },
+    {
+        "id":  "patch/text/drama/213000046.txt",
+        "de":  "Was? Du warst doch der, der unbedingt stehen bleiben und zuhören MUSSTE."
+    },
+    {
+        "id":  "patch/text/drama/213000047.txt",
+        "de":  "Sagt der, der unbedingt von zu Hause weg MUSSTE, um zu sehen, was es da draußen gibt."
+    },
+    {
+        "id":  "patch/text/drama/213000048.txt",
+        "de":  "Ihr seid beide neugierig. Ende der Geschichte."
+    },
+    {
+        "id":  "patch/text/drama/213000049.txt",
+        "de":  "Und was ist daran falsch?\fNeugier kann dir den Mut geben, dich in jede Situation zu stürzen,\fauch wenn du keine Ahnung hast, was passieren wird."
+    },
+    {
+        "id":  "patch/text/drama/213000050.txt",
+        "de":  "Hoffen wir, dass wir uns nicht kopfüber in einen Pfuhl der Dunkelheit stürzen."
+    },
+    {
+        "id":  "patch/text/drama/213000051.txt",
+        "de":  "Oh, meine Uhr ..."
+    },
+    {
+        "id":  "patch/text/drama/213000052.txt",
+        "de":  "Ach ja?"
+    },
+    {
+        "id":  "patch/text/drama/213000053.txt",
+        "de":  "Und sie war auch noch ein Nichtgeburtstagsgeschenk."
+    },
+    {
+        "id":  "patch/text/drama/213000054.txt",
+        "de":  "Na, in dem Fall ..."
+    },
+    {
+        "id":  "patch/text/drama/213000055.txt",
+        "de":  "Na, in dem Fall ..."
+    },
+    {
+        "id":  "patch/text/drama/213000056.txt",
+        "de":  "Wünschen wir dir einen fröhlichen Nichtgeburtstag!"
+    },
+    {
+        "id":  "patch/text/drama/213000057.txt",
+        "de":  "Wünschen wir dir einen fröhlichen Nichtgeburtstag!"
+    },
+    {
+        "id":  "patch/text/drama/213000058.txt",
+        "de":  "Kein Platz, kein Platz, kein Platz!"
+    },
+    {
+        "id":  "patch/text/drama/213000059.txt",
+        "de":  "Tut uns leid, alles besetzt!"
+    },
+    {
+        "id":  "patch/text/drama/213000060.txt",
+        "de":  "Was für ein Tumult! Und das an meinem Nichtgeburtstag."
+    },
+    {
+        "id":  "patch/text/drama/213000061.txt",
+        "de":  "Es ist sehr unhöflich, ohne Einladung irgendwo aufzutauchen!"
+    },
+    {
+        "id":  "patch/text/drama/213000062.txt",
+        "de":  "Unhöflich, allerdings. Sehr, sehr unhöflich sogar!"
+    },
+    {
+        "id":  "patch/text/drama/213000063.txt",
+        "de":  "Oh, aber ihr müsst auf eine Tasse Tee bleiben!"
+    },
+    {
+        "id":  "patch/text/drama/213000064.txt",
+        "de":  "Tee?"
+    },
+    {
+        "id":  "patch/text/drama/213000066.txt",
+        "de":  "Natürlich! Ohne Zucker kann man keinen Tee trinken."
+    },
+    {
+        "id":  "patch/text/drama/213000067.txt",
+        "de":  "Oje. Der Zucker ist alle. Wie sollen wir nur ohne Zucker Tee trinken?"
+    },
+    {
+        "id":  "patch/text/drama/213000068.txt",
+        "de":  "Unmöglich. Ihr müsst uns Zucker bringen!"
+    },
+    {
+        "id":  "patch/text/drama/213000069.txt",
+        "de":  "Ja, zwei Löffel. Danke sehr."
+    },
+    {
+        "id":  "patch/text/drama/213000070.txt",
+        "de":  "Seid ihr genauso verwirrt wie ich?"
+    },
+    {
+        "id":  "patch/text/drama/213000071.txt",
+        "de":  "Was könnte an einer Nichtgeburtstagsfeier denn verwirrend sein?\fMöchtet ihr eine Tasse Tee?"
+    },
+    {
+        "id":  "patch/text/drama/213000072.txt",
+        "de":  "Und wenn ihr keinen Tee mögt, könntet ihr wenigstens höflich plaudern."
+    },
+    {
+        "id":  "patch/text/drama/213000073.txt",
+        "de":  "Und ich dachte, die Diedels wären seltsam."
+    },
+    {
+        "id":  "patch/text/drama/213000074.txt",
+        "de":  "Kannst du laut sagen."
+    },
+    {
+        "id":  "patch/text/drama/213000075.txt",
+        "de":  "Sollten wir nicht weiter?"
+    },
+    {
+        "id":  "patch/text/drama/213000076.txt",
+        "de":  "Wie ihr wollt. Wir müssen schließlich eine Uhr reparieren."
+    },
+    {
+        "id":  "patch/text/drama/213000077.txt",
+        "de":  "Verrückte Uhr!"
+    },
+    {
+        "id":  "patch/text/drama/213000078.txt",
+        "de":  "Oh, und denkt dran: einen fröhlichen Nichtgeburtstag!"
+    },
+    {
+        "id":  "patch/text/drama/213000079.txt",
+        "de":  "Ja, unbedingt. Ganz unbedingt."
+    },
+    {
+        "id":  "patch/text/drama/213000080.txt",
+        "de":  "Kommt, Leute."
+    },
+    {
+        "id":  "patch/text/drama/213000081.txt",
+        "de":  "Wir lassen sie also einfach in Ruhe?"
+    },
+    {
+        "id":  "patch/text/drama/213000082.txt",
+        "de":  "Nichts von dem, was sie sagten, ergab Sinn. Sie waren so merkwürdig wie die Königin."
+    },
+    {
+        "id":  "patch/text/drama/213000083.txt",
+        "de":  "Nein, die Königin ist anders.\fDie beiden waren wirr und sprunghaft, aber ihr geht es nur um Macht.\fDarin ist sie berechenbar."
+    },
+    {
+        "id":  "patch/text/drama/213000084.txt",
+        "de":  "Ist sie das?"
+    },
+    {
+        "id":  "patch/text/drama/213000085.txt",
+        "de":  "Ja. Die Leute hier haben alle Angst vor ihr.\fIhre Furcht ist das Fundament der Ordnung dieser Welt."
+    },
+    {
+        "id":  "patch/text/drama/213000086.txt",
+        "de":  "Eine Ordnung, die auf Angst beruht? Das kann nicht richtig sein."
+    },
+    {
+        "id":  "patch/text/drama/213000087.txt",
+        "de":  "Viele wirken albern und sorglos, aber tief im Inneren haben sie Angst.\fSo wird die Ordnung hier aufrechterhalten."
+    },
+    {
+        "id":  "patch/text/drama/213000088.txt",
+        "de":  "Aber die Diedels sahen nicht verängstigt aus. Sie wirkten glücklich."
+    },
+    {
+        "id":  "patch/text/drama/213000089.txt",
+        "de":  "Weil sie nicht wie die Königin sind. Ihre Angst ist nicht zu Dunkelheit geworden."
+    },
+    {
+        "id":  "patch/text/drama/213000090.txt",
+        "de":  "Richtig. Anders als die Königin tragen sie keine Dunkelheit im Herzen."
+    },
+    {
+        "id":  "patch/text/drama/213000092.txt",
+        "de":  "Schau nicht so überrascht. Es war ziemlich offensichtlich."
+    },
+    {
+        "id":  "patch/text/drama/213000093.txt",
+        "de":  "Ihr zwei wolltet auf eigene Faust mehr über die Königin herausfinden, oder?"
+    },
+    {
+        "id":  "patch/text/drama/213000094.txt",
+        "de":  "Warum habt ihr mir das verschwiegen? Oh, warte, ich hab\u0027s!"
+    },
+    {
+        "id":  "patch/text/drama/213000095.txt",
+        "de":  "Unsere Mission ist es, die vermissten älteren Schüler zu suchen,\faber ihr interessiert euch mehr für die Dunkelheit,\falso wolltet ihr mich zurücklassen und selbst nachforschen!"
+    },
+    {
+        "id":  "patch/text/drama/213000096.txt",
+        "de":  "Wie könnt ihr nur!? Das sage ich Meister Odin!"
+    },
+    {
+        "id":  "patch/text/drama/213000097.txt",
+        "de":  "Nein! Ich meine, ja, aber ...\fWir dachten, so finden wir am schnellsten heraus, was mit ihnen passiert ist. Oder?"
+    },
+    {
+        "id":  "patch/text/drama/213000098.txt",
+        "de":  "Genau.\fIch bezweifle, dass wir in dieser Welt etwas über sie herausfinden.\fDie Reaktion der Königin sagt alles. Wir sind seit Langem die einzigen Fremden hier."
+    },
+    {
+        "id":  "patch/text/drama/213000099.txt",
+        "de":  "Ich weiß noch nicht, ob die Dunkelheit hinter ihrem Verschwinden steckt,\faber sie muss der Schlüssel sein, um sie zu finden.\fÜberleg mal. Wie sonst könnten sieben Träger gleichzeitig verschwinden?"
+    },
+    {
+        "id":  "main/text/drama/213000142.txt",
+        "de":  "Genau."
+    },
+    {
+        "id":  "main/text/drama/213000147.txt",
+        "de":  "Jedenfalls ..."
+    },
+    {
+        "id":  "main/text/drama/213000196.txt",
+        "de":  "Sprich weiter."
+    },
+    {
+        "id":  "patch/text/drama/213000100.txt",
+        "de":  "Wenn wir der Dunkelheit folgen, finden wir vielleicht die Wahrheit."
+    },
+    {
+        "id":  "patch/text/drama/213000101.txt",
+        "de":  "Aber warum müsst ihr allein gehen? Ich kann doch helfen."
+    },
+    {
+        "id":  "patch/text/drama/213000102.txt",
+        "de":  "Na ja ... Es gibt noch so vieles, was wir nicht wissen.\fIst die Königin die Quelle der Dunkelheit oder nur ein Gefäß dafür?\fUnd beherbergt sie sie wissentlich?"
+    },
+    {
+        "id":  "patch/text/drama/213000103.txt",
+        "de":  "Wenn sie ein Gefäß ist, könnten auch wir zu Gefäßen werden.\fDeshalb ist es besser, weniger Träger in Gefahr zu bringen."
+    },
+    {
+        "id":  "patch/text/drama/213000104.txt",
+        "de":  "Verstanden! Lasst uns mit der Königin plaudern!"
+    },
+    {
+        "id":  "patch/text/drama/213000105.txt",
+        "de":  "Hast du überhaupt zugehört?"
+    },
+    {
+        "id":  "patch/text/drama/213000106.txt",
+        "de":  "Leute? Ich glaube, wir haben uns verlaufen."
+    },
+    {
+        "id":  "patch/text/drama/213000107.txt",
+        "de":  "Ach ja?"
+    },
+    {
+        "id":  "patch/text/drama/213000108.txt",
+        "de":  "Ach ja?"
+    },
+    {
+        "id":  "patch/text/drama/213000109.txt",
+        "de":  "Ich wusste doch, dass wir schon zu lange umherirren ..."
+    },
+    {
+        "id":  "patch/text/drama/213000110.txt",
+        "de":  "Die waren ganz freundlich.\fEtwas seltsam, aber nicht gefährlich – anders als die Königin."
+    },
+    {
+        "id":  "patch/text/drama/213000111.txt",
+        "de":  "Richtig, die Königin ist anders.\fDie beiden waren wirr und sprunghaft, aber ihr geht es nur um Macht.\fDarin ist sie berechenbar."
+    },
+    {
+        "id":  "patch/text/drama/213000112.txt",
+        "de":  "Ist sie das?"
+    },
+    {
+        "id":  "patch/text/drama/213000113.txt",
+        "de":  "Ja. Die Leute hier haben alle Angst vor ihr.\fIhre Furcht ist das Fundament der Ordnung dieser Welt."
+    },
+    {
+        "id":  "patch/text/drama/213000114.txt",
+        "de":  "Eine Ordnung, die auf Angst beruht? Das kann nicht richtig sein."
+    },
+    {
+        "id":  "patch/text/drama/213000115.txt",
+        "de":  "Viele wirken albern und sorglos, aber tief im Inneren haben sie Angst.\fSo wird die Ordnung hier aufrechterhalten."
+    },
+    {
+        "id":  "patch/text/drama/213000116.txt",
+        "de":  "Aber die Diedels schienen sich nicht vor ihrer Herrschaft zu ducken.\fFür mich sahen sie ganz glücklich aus."
+    },
+    {
+        "id":  "patch/text/drama/213000117.txt",
+        "de":  "Weil sie nicht wie die Königin sind. Ihre Angst ist nicht zu Dunkelheit geworden."
+    },
+    {
+        "id":  "patch/text/drama/213000118.txt",
+        "de":  "Richtig. Anders als die Königin tragen sie keine Dunkelheit im Herzen."
+    },
+    {
+        "id":  "patch/text/drama/213000119.txt",
+        "de":  "Du weißt es also."
+    },
+    {
+        "id":  "patch/text/drama/213000120.txt",
+        "de":  "Seit ihr zwei allein losziehen wolltet.\fIhr wolltet ihr nachspüren, oder?\fAber das gehörte nicht zur Mission, also wolltet ihr uns da nicht reinziehen."
+    },
+    {
+        "id":  "patch/text/drama/213000121.txt",
+        "de":  "So ziemlich. Vor dir kann man nichts verbergen, was?"
+    },
+    {
+        "id":  "patch/text/drama/213000122.txt",
+        "de":  "Du kannst vor niemandem etwas verbergen, Eraqus."
+    },
+    {
+        "id":  "patch/text/drama/213000123.txt",
+        "de":  "Ich bin eben ein offenes Buch!"
+    },
+    {
+        "id":  "patch/text/drama/213000124.txt",
+        "de":  "Dann erzählt mir alles."
+    },
+    {
+        "id":  "patch/text/drama/213000125.txt",
+        "de":  "Na gut.\fIch bezweifle, dass wir hier etwas über die vermissten Träger herausfinden.\fDie Reaktion der Königin sagt alles. Wir sind seit Langem die einzigen Fremden hier."
+    },
+    {
+        "id":  "patch/text/drama/213000126.txt",
+        "de":  "Ich weiß noch nicht, ob die Dunkelheit hinter ihrem Verschwinden steckt,\faber sie muss der Schlüssel sein, um sie zu finden.\fÜberleg mal. Wie sonst könnten sieben Träger gleichzeitig verschwinden?"
+    },
+    {
+        "id":  "patch/text/drama/213000127.txt",
+        "de":  "Wenn wir der Dunkelheit folgen, finden wir vielleicht die Wahrheit."
+    },
+    {
+        "id":  "patch/text/drama/213000128.txt",
+        "de":  "Klingt logisch. Worauf warten wir dann noch?"
+    },
+    {
+        "id":  "patch/text/drama/213000129.txt",
+        "de":  "Ich hab mir gedacht, dass du fragst. Ich glaube, wir haben uns verlaufen."
+    },
+    {
+        "id":  "patch/text/drama/213000130.txt",
+        "de":  "Ach ja?"
+    },
+    {
+        "id":  "patch/text/drama/213000131.txt",
+        "de":  "Ach ja?"
+    },
+    {
+        "id":  "patch/text/drama/213000132.txt",
+        "de":  "Kein Wunder, dass wir die ganze Zeit umherirren."
+    },
+    {
+        "id":  "patch/text/drama/213000133.txt",
+        "de":  "Was war mit den beiden los?\fSie haben nicht viel Sinnvolles gesagt, aber sonst schienen sie harmlos."
+    },
+    {
+        "id":  "patch/text/drama/213000134.txt",
+        "de":  "Stimmt. Die zwei waren wirr und sprunghaft.\fAber die Königin ist anders. Ihr geht es nur um Macht. Darin ist sie berechenbar."
+    },
+    {
+        "id":  "patch/text/drama/213000135.txt",
+        "de":  "Ist sie das?"
+    },
+    {
+        "id":  "patch/text/drama/213000136.txt",
+        "de":  "Ja. Die Leute hier haben alle Angst vor ihr.\fIhre Furcht ist das Fundament der Ordnung dieser Welt."
+    },
+    {
+        "id":  "patch/text/drama/213000137.txt",
+        "de":  "Eine Ordnung, die auf Angst beruht? Das kann nicht richtig sein."
+    },
+    {
+        "id":  "patch/text/drama/213000138.txt",
+        "de":  "Viele wirken albern und sorglos, aber tief im Inneren haben sie Angst.\fSo wird die Ordnung hier aufrechterhalten."
+    },
+    {
+        "id":  "patch/text/drama/213000139.txt",
+        "de":  "Aber die Diedels wirkten nicht verängstigt. Eigentlich sahen sie ziemlich glücklich aus."
+    },
+    {
+        "id":  "patch/text/drama/213000140.txt",
+        "de":  "Weil sie nicht wie die Königin sind. Ihre Angst ist nicht zu Dunkelheit geworden."
+    },
+    {
+        "id":  "patch/text/drama/213000141.txt",
+        "de":  "Verstehe. Anders als die Königin tragen sie keine Dunkelheit im Herzen."
+    },
+    {
+        "id":  "patch/text/drama/213000143.txt",
+        "de":  "Als ihr allein losziehen wolltet, wusste ich, dass etwas im Busch ist.\fIhr wollt mehr über die Königin herausfinden, oder?\fStreite es nicht ab, Eraqus – ich lese dich wie ein offenes Buch."
+    },
+    {
+        "id":  "patch/text/drama/213000144.txt",
+        "de":  "Echt? Ich dachte, ich hätte ein ziemlich gutes Pokerface."
+    },
+    {
+        "id":  "patch/text/drama/213000145.txt",
+        "de":  "Denk mal dran, wie viele Spiele du verloren hast."
+    },
+    {
+        "id":  "patch/text/drama/213000146.txt",
+        "de":  "Deshalb hab ich verloren!?"
+    },
+    {
+        "id":  "patch/text/drama/213000148.txt",
+        "de":  "Xehanort. Was jetzt?"
+    },
+    {
+        "id":  "patch/text/drama/213000149.txt",
+        "de":  "Tja, ich bezweifle, dass wir hier etwas über die vermissten Träger herausfinden.\fDie Reaktion der Königin sagt alles.\fWir sind seit Langem die einzigen Fremden hier."
+    },
+    {
+        "id":  "patch/text/drama/213000150.txt",
+        "de":  "Ich weiß noch nicht, ob die Dunkelheit hinter ihrem Verschwinden steckt,\faber sie muss der Schlüssel sein, um sie zu finden.\fÜberleg mal. Wie sonst könnten sieben Träger gleichzeitig verschwinden?"
+    },
+    {
+        "id":  "patch/text/drama/213000151.txt",
+        "de":  "Wenn wir der Dunkelheit folgen, finden wir vielleicht die Wahrheit."
+    },
+    {
+        "id":  "patch/text/drama/213000152.txt",
+        "de":  "Na gut. Mehr musste ich nicht hören. Reden wir mit der Königin."
+    },
+    {
+        "id":  "patch/text/drama/213000153.txt",
+        "de":  "Na ja ... Es gibt noch so vieles, was wir nicht wissen.\fIst die Königin die Quelle der Dunkelheit oder nur ein Gefäß dafür?\fUnd beherbergt sie sie wissentlich?"
+    },
+    {
+        "id":  "patch/text/drama/213000154.txt",
+        "de":  "Wenn sie ein Gefäß ist, könnten auch wir zu Gefäßen werden.\fDeshalb ist es besser, weniger Träger in Gefahr zu bringen."
+    },
+    {
+        "id":  "patch/text/drama/213000155.txt",
+        "de":  "Ja, ja, schon gut.\fIch bin darauf besser vorbereitet als du, Eraqus."
+    },
+    {
+        "id":  "patch/text/drama/213000156.txt",
+        "de":  "Ach, wirklich!?"
+    },
+    {
+        "id":  "patch/text/drama/213000157.txt",
+        "de":  "Xehanort, gehen wir."
+    },
+    {
+        "id":  "patch/text/drama/213000158.txt",
+        "de":  "Würde ich gern, aber ...\fich glaube, wir haben uns verlaufen."
+    },
+    {
+        "id":  "patch/text/drama/213000159.txt",
+        "de":  "Ach ja?"
+    },
+    {
+        "id":  "patch/text/drama/213000160.txt",
+        "de":  "Ach ja?"
+    },
+    {
+        "id":  "patch/text/drama/213000161.txt",
+        "de":  "Ich dachte mir schon, dass es lange dauert. Mann, muss ich denn alles selbst machen?"
+    },
+    {
+        "id":  "patch/text/drama/213000162.txt",
+        "de":  "Um die beiden müssen wir uns keine Sorgen machen, oder?\fSie haben seltsame Dinge gesagt, aber ich glaube nicht, dass wir in Gefahr waren."
+    },
+    {
+        "id":  "patch/text/drama/213000163.txt",
+        "de":  "Stimmt. Die zwei waren wirr und sprunghaft.\fAber die Königin ist anders. Ihr geht es nur um Macht. Darin ist sie berechenbar."
+    },
+    {
+        "id":  "patch/text/drama/213000164.txt",
+        "de":  "Ist sie das?"
+    },
+    {
+        "id":  "patch/text/drama/213000165.txt",
+        "de":  "Ja. Die Leute hier haben alle Angst vor ihr.\fIhre Furcht ist das Fundament der Ordnung dieser Welt."
+    },
+    {
+        "id":  "patch/text/drama/213000166.txt",
+        "de":  "Eine Ordnung, die auf Angst beruht? Das kann nicht richtig sein."
+    },
+    {
+        "id":  "patch/text/drama/213000167.txt",
+        "de":  "Viele wirken albern und sorglos, aber tief im Inneren haben sie Angst.\fSo wird die Ordnung hier aufrechterhalten."
+    },
+    {
+        "id":  "patch/text/drama/213000168.txt",
+        "de":  "Aber die Diedels wirkten überhaupt nicht verängstigt. Sie sahen sogar ziemlich glücklich aus."
+    },
+    {
+        "id":  "patch/text/drama/213000169.txt",
+        "de":  "Weil sie nicht wie die Königin sind. Ihre Angst ist nicht zu Dunkelheit geworden."
+    },
+    {
+        "id":  "patch/text/drama/213000170.txt",
+        "de":  "Richtig. Anders als die Königin tragen sie keine Dunkelheit im Herzen."
+    },
+    {
+        "id":  "patch/text/drama/213000171.txt",
+        "de":  "Du wusstest es."
+    },
+    {
+        "id":  "patch/text/drama/213000172.txt",
+        "de":  "Natürlich. Als ihr allein losziehen wolltet, wusste ich, dass ihr etwas vorhabt.\fIhr wollt mehr über die Königin herausfinden, oder?\fMir gefällt nicht, dass ihr es verheimlicht habt, aber ich höre zu."
+    },
+    {
+        "id":  "patch/text/drama/213000173.txt",
+        "de":  "Okay, du weißt alles. Na ja, du warst schon immer gut darin, Dinge herauszufinden."
+    },
+    {
+        "id":  "patch/text/drama/213000174.txt",
+        "de":  "Und du warst schon immer schlecht darin, sie zu verbergen."
+    },
+    {
+        "id":  "patch/text/drama/213000175.txt",
+        "de":  "Ich kann nicht anders. Ich bin eben ehrlich."
+    },
+    {
+        "id":  "patch/text/drama/213000176.txt",
+        "de":  "Das war kein Kompliment.\fIn anderen Welten werden wir mit vielen Bewohnern zu tun haben.\fDu musst an deinem Pokerface arbeiten."
+    },
+    {
+        "id":  "patch/text/drama/213000177.txt",
+        "de":  "Aber –"
+    },
+    {
+        "id":  "patch/text/drama/213000178.txt",
+        "de":  "Also, wie sieht der Plan aus?"
+    },
+    {
+        "id":  "patch/text/drama/213000179.txt",
+        "de":  "Tja, ich bezweifle, dass wir hier etwas über die vermissten Träger herausfinden.\fDie Reaktion der Königin sagt alles.\fWir sind seit Langem die einzigen Fremden hier."
+    },
+    {
+        "id":  "patch/text/drama/213000180.txt",
+        "de":  "Ich weiß noch nicht, ob die Dunkelheit hinter ihrem Verschwinden steckt,\faber sie muss der Schlüssel sein, um sie zu finden.\fÜberleg mal. Wie sonst könnten sieben Träger gleichzeitig verschwinden?"
+    },
+    {
+        "id":  "patch/text/drama/213000181.txt",
+        "de":  "Wenn wir der Dunkelheit folgen, finden wir vielleicht die Wahrheit."
+    },
+    {
+        "id":  "patch/text/drama/213000182.txt",
+        "de":  "Wir ändern also unser Vorgehen. Verstanden.\fGehen wir und plaudern ein bisschen mit der Königin."
+    },
+    {
+        "id":  "patch/text/drama/213000183.txt",
+        "de":  "Das war der Plan, aber ich weiß nicht, wie wir dorthin kommen."
+    },
+    {
+        "id":  "patch/text/drama/213000184.txt",
+        "de":  "Wir haben uns verlaufen?"
+    },
+    {
+        "id":  "patch/text/drama/213000185.txt",
+        "de":  "Wir haben uns verlaufen?"
+    },
+    {
+        "id":  "patch/text/drama/213000186.txt",
+        "de":  "Kein Wunder, dass wir ziellos umherirren."
+    },
+    {
+        "id":  "patch/text/drama/213000187.txt",
+        "de":  "Der Weg dorthin wird nicht leicht. Letztes Mal hatten wir Glück."
+    },
+    {
+        "id":  "patch/text/drama/213000188.txt",
+        "de":  "Etwas verloren?"
+    },
+    {
+        "id":  "patch/text/drama/213000189.txt",
+        "de":  "Die Katze! Genau richtig.\fWir müssen zur Königin. Welcher Weg führt dorthin?"
+    },
+    {
+        "id":  "patch/text/drama/213000190.txt",
+        "de":  "Das ist ganz gleich. Alle Wege sind schließlich die Wege der Königin."
+    },
+    {
+        "id":  "patch/text/drama/213000191.txt",
+        "de":  "Warte! Wir haben keine Zeit für Rätsel. Wo geht\u0027s lang?"
+    },
+    {
+        "id":  "patch/text/drama/213000192.txt",
+        "de":  "Nun, manche gehen hier lang, manche dort lang.\fAber ich, meinereiner, persönlich, nehme lieber die Abkürzung."
+    },
+    {
+        "id":  "patch/text/drama/213000193.txt",
+        "de":  "Wir sind nicht hier, um ein Urteil zu empfangen. Wir wollen reden."
+    },
+    {
+        "id":  "patch/text/drama/213000194.txt",
+        "de":  "Reden!? Ich entscheide, mit wem ich rede, nicht ihr!"
+    },
+    {
+        "id":  "patch/text/drama/213000195.txt",
+        "de":  "Ihr habt hier das Sagen, das verstehen und respektieren wir. Wir haben nur ein paar Fragen."
+    },
+    {
+        "id":  "patch/text/drama/213000197.txt",
+        "de":  "Ihr sagtet vorhin, dass –"
+    },
+    {
+        "id":  "patch/text/drama/213000198.txt",
+        "de":  "Ruhe! Mit dir habe ich nicht gesprochen."
+    },
+    {
+        "id":  "patch/text/drama/213000199.txt",
+        "de":  "Ihr sagtet vorhin, alle Wege hier seien Eure Wege und alle gehorchten Euren Wegen.\fStimmt das wirklich?"
+    }
+]

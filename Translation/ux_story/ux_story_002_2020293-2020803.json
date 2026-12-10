@@ -1,0 +1,810 @@
+[
+    {
+        "id":  "main/text/drama/202029301.txt",
+        "de":  "Wow! Ist das toll!"
+    },
+    {
+        "id":  "main/text/drama/202029302.txt",
+        "de":  "Nein, ist es nicht!\nEs ist nicht toll!\fEs ist eine Katastrophe!\nWie konnte das passieren?"
+    },
+    {
+        "id":  "main/text/drama/202029303.txt",
+        "de":  "Ich weiß nicht."
+    },
+    {
+        "id":  "main/text/drama/202029304.txt",
+        "de":  "Chip, was meinst du?"
+    },
+    {
+        "id":  "main/text/drama/202029305.txt",
+        "de":  "Hä?"
+    },
+    {
+        "id":  "main/text/drama/202029306.txt",
+        "de":  "Chip! Chap! Ihr seid hier!"
+    },
+    {
+        "id":  "main/text/drama/202029307.txt",
+        "de":  "Was!?"
+    },
+    {
+        "id":  "main/text/drama/202029308.txt",
+        "de":  "Lehnt euch zurück und entspannt euch, Jungs!"
+    },
+    {
+        "id":  "main/text/drama/202029309.txt",
+        "de":  "Ja, überlasst das uns!"
+    },
+    {
+        "id":  "main/text/drama/202029310.txt",
+        "de":  "Uns fehlt ein Haufen\nKernteile."
+    },
+    {
+        "id":  "main/text/drama/202029311.txt",
+        "de":  "Aber der Rahmen ist perfekt."
+    },
+    {
+        "id":  "main/text/drama/202029312.txt",
+        "de":  "Kernteile?"
+    },
+    {
+        "id":  "main/text/drama/202029313.txt",
+        "de":  "Meinst du so eins da?"
+    },
+    {
+        "id":  "main/text/drama/202029314.txt",
+        "de":  "Jep! Davon braucht ihr\nganz viele,"
+    },
+    {
+        "id":  "main/text/drama/202029315.txt",
+        "de":  "wenn der Jet wieder\nfliegen soll."
+    },
+    {
+        "id":  "main/text/drama/202029316.txt",
+        "de":  "Ganz, ganz viele."
+    },
+    {
+        "id":  "main/text/drama/202029317.txt",
+        "de":  "Hyuck, Kumpel, ich schätze,\nwir brauchen noch mehr\nvon deiner Hilfe."
+    },
+    {
+        "id":  "main/text/drama/202029501.txt",
+        "de":  "Tadaa!"
+    },
+    {
+        "id":  "main/text/drama/202029502.txt",
+        "de":  "Prüf lieber den Motor."
+    },
+    {
+        "id":  "main/text/drama/202029503.txt",
+        "de":  "Es ist dieser Knopf,"
+    },
+    {
+        "id":  "main/text/drama/202029504.txt",
+        "de":  "oder?"
+    },
+    {
+        "id":  "main/text/drama/202029505.txt",
+        "de":  "Donald! Nein!"
+    },
+    {
+        "id":  "main/text/drama/202029506.txt",
+        "de":  "Hä?"
+    },
+    {
+        "id":  "main/text/drama/202029507.txt",
+        "de":  "Was passiert hier?"
+    },
+    {
+        "id":  "main/text/drama/202029508.txt",
+        "de":  "Der Jet fällt auseinander,\nwenn wir nicht abheben!"
+    },
+    {
+        "id":  "main/text/drama/202029509.txt",
+        "de":  "Sofort!"
+    },
+    {
+        "id":  "main/text/drama/202029510.txt",
+        "de":  "Aber was ist mit dem König?"
+    },
+    {
+        "id":  "main/text/drama/202029511.txt",
+        "de":  "Na los, Zeit, nach Hause\nzu fliegen – in unsere Welt."
+    },
+    {
+        "id":  "main/text/drama/202029512.txt",
+        "de":  "Das war eine freundliche, laute\nTruppe, nicht wahr?"
+    },
+    {
+        "id":  "main/text/drama/202029513.txt",
+        "de":  "ER ist also der König."
+    },
+    {
+        "id":  "main/text/drama/202029514.txt",
+        "de":  "Endlich ist er fertig!"
+    },
+    {
+        "id":  "main/text/drama/202029515.txt",
+        "de":  "Jetzt kann ich meinen Laden"
+    },
+    {
+        "id":  "main/text/drama/202029516.txt",
+        "de":  "in jedem Winkel der Welt eröffnen, kupo!"
+    },
+    {
+        "id":  "main/text/drama/202029517.txt",
+        "de":  "Jetzt eine Probefahrt."
+    },
+    {
+        "id":  "main/text/drama/202029518.txt",
+        "de":  "W-wie steigt man in\ndieses Ding ein?"
+    },
+    {
+        "id":  "main/text/drama/202029519.txt",
+        "de":  "Zurück ans Reißbrett,\nkupo ..."
+    },
+    {
+        "id":  "main/text/drama/202030501.txt",
+        "de":  "Wird auch Zeit!"
+    },
+    {
+        "id":  "main/text/drama/202030502.txt",
+        "de":  "Ich habe mir unsere kleine Lage angesehen."
+    },
+    {
+        "id":  "main/text/drama/202030503.txt",
+        "de":  "Erinnerst du dich an die\nDunkelball-Herzlosen?"
+    },
+    {
+        "id":  "main/text/drama/202030504.txt",
+        "de":  "Es ist, wie ich dachte:\nSie kamen aus einer anderen Welt."
+    },
+    {
+        "id":  "main/text/drama/202030505.txt",
+        "de":  "Das heißt, es gibt da draußen\neine weitere Welt, in die die\nDunkelheit eingedrungen ist."
+    },
+    {
+        "id":  "main/text/drama/202030506.txt",
+        "de":  "Aber mit denen wirst du\ndoch fertig, oder?"
+    },
+    {
+        "id":  "main/text/drama/202030507.txt",
+        "de":  "Kinderspiel!"
+    },
+    {
+        "id":  "main/text/drama/202030508.txt",
+        "de":  "So gefällt mir das!"
+    },
+    {
+        "id":  "main/text/drama/202030509.txt",
+        "de":  "Eine neue Welt bedeutet die\nKraft eines neuen Schlüssel-\nschwerts. Aufregend, oder?"
+    },
+    {
+        "id":  "main/text/drama/202030510.txt",
+        "de":  "Es wird definitiv ungemütlich,"
+    },
+    {
+        "id":  "main/text/drama/202030511.txt",
+        "de":  "also brauchst du jede Hilfe, die du kriegen kannst."
+    },
+    {
+        "id":  "main/text/drama/202030512.txt",
+        "de":  "Bereit? Jetzt halte dein Schlüsselschwert hoch."
+    },
+    {
+        "id":  "main/text/drama/202030513.txt",
+        "de":  "Und ab in eine neue Welt!"
+    },
+    {
+        "id":  "main/text/drama/202040101.txt",
+        "de":  "Wird auch Zeit! Die Anmeldung\nschließt jeden Moment."
+    },
+    {
+        "id":  "main/text/drama/202040102.txt",
+        "de":  "Moment. Wer bist du denn?\nDas ist kein Ort für\nKinder. Verschwinde!"
+    },
+    {
+        "id":  "main/text/drama/202040103.txt",
+        "de":  "Du bist spät dran, Herc!\nWo warst du!?"
+    },
+    {
+        "id":  "main/text/drama/202040104.txt",
+        "de":  "Tut mir leid, Phil. Pegasus\nwollte mich nicht gehen lassen.\nDu weißt ja, wie er ist."
+    },
+    {
+        "id":  "main/text/drama/202040105.txt",
+        "de":  "Wer ist das?"
+    },
+    {
+        "id":  "main/text/drama/202040106.txt",
+        "de":  "Wer weiß? Wahrscheinlich nur\nnoch so ein Möchtegern-Kämpfer."
+    },
+    {
+        "id":  "main/text/drama/202040107.txt",
+        "de":  "Jeder glaubt, er hätte das Zeug\nzum Helden."
+    },
+    {
+        "id":  "main/text/drama/202040108.txt",
+        "de":  "Hm? Dieser Kleine hat etwas\nan sich – echte Stärke."
+    },
+    {
+        "id":  "main/text/drama/202040109.txt",
+        "de":  "Warum lassen wir unseren Freund\nhier es nicht mal versuchen?"
+    },
+    {
+        "id":  "main/text/drama/202040110.txt",
+        "de":  "Das soll wohl ein Witz sein!\nDieser Knirps? Niemals.\nAußerdem sind alle Plätze belegt."
+    },
+    {
+        "id":  "main/text/drama/202040111.txt",
+        "de":  "Oh. Na dann ... hmm ..."
+    },
+    {
+        "id":  "main/text/drama/202040112.txt",
+        "de":  "Ich weiß! Ich gebe meinen Platz ab."
+    },
+    {
+        "id":  "main/text/drama/202040113.txt",
+        "de":  "Das kann nicht dein Ernst sein!"
+    },
+    {
+        "id":  "main/text/drama/202040114.txt",
+        "de":  "Ich dachte, du willst ein\nwahrer Held werden!"
+    },
+    {
+        "id":  "main/text/drama/202040115.txt",
+        "de":  "Und –"
+    },
+    {
+        "id":  "main/text/drama/202040116.txt",
+        "de":  "Vertrau mir einfach, okay?"
+    },
+    {
+        "id":  "main/text/drama/202040117.txt",
+        "de":  "Ich muss jetzt los, also kümmere\ndu dich um alles, solange ich weg bin."
+    },
+    {
+        "id":  "main/text/drama/202040118.txt",
+        "de":  "Schon gut, schon gut!\nMach dein Ding."
+    },
+    {
+        "id":  "main/text/drama/202040119.txt",
+        "de":  "Ich passe auf den Kleinen auf."
+    },
+    {
+        "id":  "main/text/drama/202040120.txt",
+        "de":  "Danke, Phil!\nIch schulde dir was!"
+    },
+    {
+        "id":  "main/text/drama/202040121.txt",
+        "de":  "Du schuldest mir mehr als\nwas, und das weißt du!"
+    },
+    {
+        "id":  "main/text/drama/202040122.txt",
+        "de":  "Keine Sorge. Bei Phil bist du\nin guten Händen."
+    },
+    {
+        "id":  "main/text/drama/202040123.txt",
+        "de":  "Viel Glück!"
+    },
+    {
+        "id":  "main/text/drama/202040124.txt",
+        "de":  "Wer weiß, mit harter Arbeit\nwirst du vielleicht eines Tages\nauch ein Held."
+    },
+    {
+        "id":  "main/text/drama/202040125.txt",
+        "de":  "Du hast ihn gehört. Ich melde\ndich schon mal an."
+    },
+    {
+        "id":  "main/text/drama/202040126.txt",
+        "de":  "Komm zu mir, wenn du bereit bist."
+    },
+    {
+        "id":  "main/text/drama/202060101.txt",
+        "de":  "Was wollt Ihr wissen, meine Königin?"
+    },
+    {
+        "id":  "main/text/drama/202060102.txt",
+        "de":  "Spieglein, Spieglein an der Wand –\nwer ist die Schönste im ganzen Land?"
+    },
+    {
+        "id":  "main/text/drama/202060103.txt",
+        "de":  "Berühmt ist Eure Schönheit, Majestät,\fdoch halt –\fein holdes Mädchen seh ich –"
+    },
+    {
+        "id":  "main/text/drama/202060104.txt",
+        "de":  "Lumpen verbergen nicht ihre Anmut.\nAch, sie ist schöner als Ihr."
+    },
+    {
+        "id":  "main/text/drama/202060105.txt",
+        "de":  "Wehe ihr!\nNenne ihren Namen."
+    },
+    {
+        "id":  "main/text/drama/202060106.txt",
+        "de":  "Lippen rot wie die Rose, Haar schwarz\nwie Ebenholz, Haut weiß wie Schnee –"
+    },
+    {
+        "id":  "main/text/drama/202060107.txt",
+        "de":  "Schneewittchen!"
+    },
+    {
+        "id":  "main/text/drama/202060301.txt",
+        "de":  "Ha, ha, ha ..."
+    },
+    {
+        "id":  "main/text/drama/202060302.txt",
+        "de":  "Hatschi!"
+    },
+    {
+        "id":  "main/text/drama/202060303.txt",
+        "de":  "Hatschi! Seppl! Was zum\nKuckuck macht ihr hier?"
+    },
+    {
+        "id":  "main/text/drama/202060304.txt",
+        "de":  "Ach, nun bleib mal ruhig, Seppl!"
+    },
+    {
+        "id":  "main/text/drama/202060305.txt",
+        "de":  "Ich bin nicht böse auf dich.\nJetzt geh schon! Los!"
+    },
+    {
+        "id":  "main/text/drama/202060306.txt",
+        "de":  "Und du!\nHör auf zu niesen!"
+    },
+    {
+        "id":  "main/text/drama/202060307.txt",
+        "de":  "Der Boden hier ist nicht\nbesonders stabil."
+    },
+    {
+        "id":  "main/text/drama/202060308.txt",
+        "de":  "Kommt.\nAlle warten schon."
+    },
+    {
+        "id":  "main/text/drama/202060309.txt",
+        "de":  "Sieht aus, als wärst du\ngenau auf Kurs."
+    },
+    {
+        "id":  "main/text/drama/202060310.txt",
+        "de":  "Aber wir haben ein Problem.\nEtwas Schreckliches wird\npassieren!"
+    },
+    {
+        "id":  "main/text/drama/202060311.txt",
+        "de":  "Ein großes Licht wird gleich\nvon der Dunkelheit verschlungen!"
+    },
+    {
+        "id":  "main/text/drama/202060312.txt",
+        "de":  "Jemand braucht deine Hilfe."
+    },
+    {
+        "id":  "main/text/drama/202060313.txt",
+        "de":  "Sie ist im Dunklen Wald!"
+    },
+    {
+        "id":  "main/text/drama/202060501.txt",
+        "de":  "Oh je. Oh je.\nIch habe solche Angst!\fIn dieser Lichtung ist es\nviel zu dunkel und unheimlich!"
+    },
+    {
+        "id":  "main/text/drama/202060502.txt",
+        "de":  "Oh, aber du bist nicht unheimlich.\nNein, gar nicht."
+    },
+    {
+        "id":  "main/text/drama/202060503.txt",
+        "de":  "Du wirkst so warm,\nals wärst du aus Licht."
+    },
+    {
+        "id":  "main/text/drama/202060504.txt",
+        "de":  "Wie kommt das?"
+    },
+    {
+        "id":  "main/text/drama/202060505.txt",
+        "de":  "Sag es mir, bitte."
+    },
+    {
+        "id":  "main/text/drama/202060506.txt",
+        "de":  "Es kommt aus deinem Herzen?\nWie lieb."
+    },
+    {
+        "id":  "main/text/drama/202060507.txt",
+        "de":  "Dich zu treffen ist\nwirklich eine Freude."
+    },
+    {
+        "id":  "main/text/drama/202060508.txt",
+        "de":  "Oh, wie dumm von mir. Ich habe\nmich gar nicht vorgestellt.\fIch heiße Schneewittchen."
+    },
+    {
+        "id":  "main/text/drama/202060509.txt",
+        "de":  "Aber ich darf nicht bleiben.\nEs ist zu gefährlich\nfür mich hier."
+    },
+    {
+        "id":  "main/text/drama/202060510.txt",
+        "de":  "Auf Wiedersehen!"
+    },
+    {
+        "id":  "main/text/drama/202060511.txt",
+        "de":  "Das ist sie, ganz sicher."
+    },
+    {
+        "id":  "main/text/drama/202060512.txt",
+        "de":  "Sie ist ein kostbares Licht, das die\nWelt nicht verlieren darf."
+    },
+    {
+        "id":  "main/text/drama/202060513.txt",
+        "de":  "Deshalb musst du über sie\nwachen."
+    },
+    {
+        "id":  "main/text/drama/202060514.txt",
+        "de":  "Ich zähle auf dich!"
+    },
+    {
+        "id":  "main/text/drama/202060901.txt",
+        "de":  "Oh, du bist\u0027s!\nGott sei Dank!"
+    },
+    {
+        "id":  "main/text/drama/202060902.txt",
+        "de":  "Wir stecken in der Kemme –\näh, Klemme – äh ...\fWir haben ein Problem."
+    },
+    {
+        "id":  "main/text/drama/202060903.txt",
+        "de":  "Wir wollten uns durch diese Felsen\ngraben, um Pimpel zu helfen."
+    },
+    {
+        "id":  "main/text/drama/202060904.txt",
+        "de":  "Ha, ha, ha ..."
+    },
+    {
+        "id":  "main/text/drama/202060905.txt",
+        "de":  "Ich hab kein einziges Mal geniest!"
+    },
+    {
+        "id":  "main/text/drama/202060906.txt",
+        "de":  "Aber die Felsen sind mächtig\ndick und furchtbar schwer\nzu bewegen ..."
+    },
+    {
+        "id":  "main/text/drama/202060907.txt",
+        "de":  "Also, glaubst du, du\nkönntest uns Schelfen –"
+    },
+    {
+        "id":  "main/text/drama/202060908.txt",
+        "de":  "äh – äh, schälfen –"
+    },
+    {
+        "id":  "main/text/drama/202060909.txt",
+        "de":  "nein, nicht schälfen ..."
+    },
+    {
+        "id":  "main/text/drama/202060910.txt",
+        "de":  "Ach, steh nicht da und stottere\nwie ein Maikäfer!"
+    },
+    {
+        "id":  "main/text/drama/202060911.txt",
+        "de":  "Bitte ihn einfach, seinen\nSchlüssel zu benutzen!"
+    },
+    {
+        "id":  "main/text/drama/202060912.txt",
+        "de":  "Ja, ja, genau. Könntest du mit deinem\nSchlüssel irgendetwas tun?"
+    },
+    {
+        "id":  "main/text/drama/202060913.txt",
+        "de":  "Meine Güte, was macht\nihr denn alle hier?"
+    },
+    {
+        "id":  "main/text/drama/202060914.txt",
+        "de":  "Pah, endlich! Nur weil man\nPimpel ist, muss man sich\nnicht verstecken!"
+    },
+    {
+        "id":  "main/text/drama/202060915.txt",
+        "de":  "Wir haben uns furchtbare Sorgen\ngemacht! Geht\u0027s dir gut?"
+    },
+    {
+        "id":  "main/text/drama/202060916.txt",
+        "de":  "Schön, dich zu sehen!"
+    },
+    {
+        "id":  "main/text/drama/202060917.txt",
+        "de":  "Uaaah. Jetzt, wo alle\nda sind, können wir nach Hause?"
+    },
+    {
+        "id":  "main/text/drama/202060918.txt",
+        "de":  "Ich will ein Nickerchen in meinem eigenen Bett machen."
+    },
+    {
+        "id":  "main/text/drama/202060919.txt",
+        "de":  "Ha, ha, hatschi!"
+    },
+    {
+        "id":  "main/text/drama/202060920.txt",
+        "de":  "Ja, hier ist es furchtbar staubig."
+    },
+    {
+        "id":  "main/text/drama/202060921.txt",
+        "de":  "Wer ist das?"
+    },
+    {
+        "id":  "main/text/drama/202060922.txt",
+        "de":  "Ihm verdanken wir, dass wir alle\nheil und gesund hier sind."
+    },
+    {
+        "id":  "main/text/drama/202060923.txt",
+        "de":  "Sagt bloß nicht, ihr Narren\nhabt\u0027s schon vergessen!"
+    },
+    {
+        "id":  "main/text/drama/202060924.txt",
+        "de":  "Natürlich nicht.\nDanke, Freund."
+    },
+    {
+        "id":  "main/text/drama/202060925.txt",
+        "de":  "Du warst uns eine große Hilfe."
+    },
+    {
+        "id":  "main/text/drama/202061101.txt",
+        "de":  "Was für ein wunderbarer –\näh, wundervoller –\näh, perfekter Zeitpunkt!"
+    },
+    {
+        "id":  "main/text/drama/202061102.txt",
+        "de":  "In unserem Haus ist ein Monster,\nund wir schleichen uns an."
+    },
+    {
+        "id":  "main/text/drama/202061103.txt",
+        "de":  "Kommst du mit?"
+    },
+    {
+        "id":  "main/text/drama/202061104.txt",
+        "de":  "Du bittest schon wieder um Hilfe!?"
+    },
+    {
+        "id":  "main/text/drama/202061105.txt",
+        "de":  "Wir müssen! Das Monster könnte –"
+    },
+    {
+        "id":  "main/text/drama/202061106.txt",
+        "de":  "Groß sein!"
+    },
+    {
+        "id":  "main/text/drama/202061107.txt",
+        "de":  "Vielleicht ist es ein Drache!"
+    },
+    {
+        "id":  "main/text/drama/202061108.txt",
+        "de":  "Vielleicht hat es Hörner!"
+    },
+    {
+        "id":  "main/text/drama/202061109.txt",
+        "de":  "Und spuckt Feuer!"
+    },
+    {
+        "id":  "main/text/drama/202061110.txt",
+        "de":  "Hilfst du uns?"
+    },
+    {
+        "id":  "main/text/drama/202061111.txt",
+        "de":  "Ich wusste, wir können auf dich zählen!"
+    },
+    {
+        "id":  "main/text/drama/202061112.txt",
+        "de":  "Du kannst wohl zu gar\nnichts Nein sagen, was?"
+    },
+    {
+        "id":  "main/text/drama/202061113.txt",
+        "de":  "Greifen wir an, solange es noch schläft!"
+    },
+    {
+        "id":  "main/text/drama/202061114.txt",
+        "de":  "Na, d-das ist ja ein Mädchen!"
+    },
+    {
+        "id":  "main/text/drama/202061115.txt",
+        "de":  "Nun, meine Liebe,"
+    },
+    {
+        "id":  "main/text/drama/202061116.txt",
+        "de":  "wir, äh, wir fühlen uns geehrt,\ndich in unserem Haus zu haben."
+    },
+    {
+        "id":  "main/text/drama/202061117.txt",
+        "de":  "Darf ich fragen, was dich\nhierherführt?"
+    },
+    {
+        "id":  "main/text/drama/202061118.txt",
+        "de":  "Geehrt? Wir sind wütend\nwie die Hornissen!"
+    },
+    {
+        "id":  "main/text/drama/202061119.txt",
+        "de":  "Jetzt sag ihr, sie soll verschwinden!"
+    },
+    {
+        "id":  "main/text/drama/202061120.txt",
+        "de":  "Bitte schickt mich\nnicht weg."
+    },
+    {
+        "id":  "main/text/drama/202061121.txt",
+        "de":  "Sonst wird sie mich töten."
+    },
+    {
+        "id":  "main/text/drama/202061122.txt",
+        "de":  "Dich töten! Wer denn?"
+    },
+    {
+        "id":  "main/text/drama/202061123.txt",
+        "de":  "Meine Stiefmutter, die Königin."
+    },
+    {
+        "id":  "main/text/drama/202061124.txt",
+        "de":  "Die!? Sie ist eine alte Hexe!\nVoller schwarzer Magie."
+    },
+    {
+        "id":  "main/text/drama/202061125.txt",
+        "de":  "Sie kann sich sogar\nunsichtbar machen."
+    },
+    {
+        "id":  "main/text/drama/202061126.txt",
+        "de":  "Vielleicht ist sie gerade\njetzt in diesem Zimmer."
+    },
+    {
+        "id":  "main/text/drama/202061127.txt",
+        "de":  "Oh, hier wird sie mich\nnie finden."
+    },
+    {
+        "id":  "main/text/drama/202061128.txt",
+        "de":  "Und wenn ihr mich bleiben lasst,"
+    },
+    {
+        "id":  "main/text/drama/202061129.txt",
+        "de":  "führe ich euch den Haushalt."
+    },
+    {
+        "id":  "main/text/drama/202061130.txt",
+        "de":  "Ich wasche und nähe\nund fege und koche."
+    },
+    {
+        "id":  "main/text/drama/202061131.txt",
+        "de":  "Kochen!"
+    },
+    {
+        "id":  "main/text/drama/202061132.txt",
+        "de":  "Kannst du Klapfelstrudel –\näh, Strapfelkudel –"
+    },
+    {
+        "id":  "main/text/drama/202061133.txt",
+        "de":  "äh, Apfelstrudel machen?"
+    },
+    {
+        "id":  "main/text/drama/202061134.txt",
+        "de":  "Ja, und Pflaumenpudding\nund Stachelbeerkuchen."
+    },
+    {
+        "id":  "main/text/drama/202061135.txt",
+        "de":  "Hurra!"
+    },
+    {
+        "id":  "main/text/drama/202061136.txt",
+        "de":  "Sie bleibt!"
+    },
+    {
+        "id":  "main/text/drama/202061137.txt",
+        "de":  "Und jetzt: Zeit fürs Abendessen."
+    },
+    {
+        "id":  "main/text/drama/202061138.txt",
+        "de":  "Sieht nach einer richtigen\nFeier aus!"
+    },
+    {
+        "id":  "main/text/drama/202061139.txt",
+        "de":  "Was ist los?"
+    },
+    {
+        "id":  "main/text/drama/202061140.txt",
+        "de":  "Warum bist du nicht\nbei den anderen?"
+    },
+    {
+        "id":  "main/text/drama/202061141.txt",
+        "de":  "Du siehst traurig aus."
+    },
+    {
+        "id":  "main/text/drama/202061142.txt",
+        "de":  "Aber weißt du,\ndu bist nicht allein."
+    },
+    {
+        "id":  "main/text/drama/202061143.txt",
+        "de":  "Vielleicht verstehst du es\nnoch nicht, aber egal\nwie weit ihr getrennt seid,"
+    },
+    {
+        "id":  "main/text/drama/202061144.txt",
+        "de":  "dein Herz ist immer mit den\nHerzen deiner Freunde\nverbunden. Du musst\ndich nicht einsam fühlen."
+    },
+    {
+        "id":  "main/text/drama/202061145.txt",
+        "de":  "Eines Tages wirst du es sehen."
+    },
+    {
+        "id":  "main/text/drama/202080101.txt",
+        "de":  "Sieh mal einer an."
+    },
+    {
+        "id":  "main/text/drama/202080102.txt",
+        "de":  "Noch ein Träger."
+    },
+    {
+        "id":  "main/text/drama/202080103.txt",
+        "de":  "Hast du schon gehört?"
+    },
+    {
+        "id":  "main/text/drama/202080104.txt",
+        "de":  "In der ganzen Stadt wurde eine\nneue Art von Herzlosen gesichtet."
+    },
+    {
+        "id":  "main/text/drama/202080105.txt",
+        "de":  "Klingt, als wären die ganz schön zäh."
+    },
+    {
+        "id":  "main/text/drama/202080106.txt",
+        "de":  "Wir wollen uns aufteilen\nund sie dezimieren."
+    },
+    {
+        "id":  "main/text/drama/202080107.txt",
+        "de":  "Hilfst du mit?"
+    },
+    {
+        "id":  "main/text/drama/202080108.txt",
+        "de":  "Wir treffen uns alle wieder hier,\nwenn wir mit unserem Teil fertig sind."
+    },
+    {
+        "id":  "main/text/drama/202080109.txt",
+        "de":  "Viel Glück da draußen!"
+    },
+    {
+        "id":  "main/text/drama/202080201.txt",
+        "de":  "Hallo, Chirithy."
+    },
+    {
+        "id":  "main/text/drama/202080202.txt",
+        "de":  "Hallo, Chirithy."
+    },
+    {
+        "id":  "main/text/drama/202080203.txt",
+        "de":  "Wie geht\u0027s deinem Träger?"
+    },
+    {
+        "id":  "main/text/drama/202080204.txt",
+        "de":  "Gleichgültig."
+    },
+    {
+        "id":  "main/text/drama/202080205.txt",
+        "de":  "Oh."
+    },
+    {
+        "id":  "main/text/drama/202080206.txt",
+        "de":  "Ich glaube, er versteht\nnicht, was vor sich geht."
+    },
+    {
+        "id":  "main/text/drama/202080207.txt",
+        "de":  "Er wird es lernen. Er muss."
+    },
+    {
+        "id":  "main/text/drama/202080208.txt",
+        "de":  "Du hast recht. Es gibt\nnur 5 Unionen ..."
+    },
+    {
+        "id":  "main/text/drama/202080209.txt",
+        "de":  "... und wir können es uns nicht\nleisten, eine davon zu verlieren,"
+    },
+    {
+        "id":  "main/text/drama/202080210.txt",
+        "de":  "deshalb müssen wir\ndarauf vertrauen,\fdass unsere Träger\nsich entfalten."
+    },
+    {
+        "id":  "main/text/drama/202080301.txt",
+        "de":  "Er kommt nicht,"
+    },
+    {
+        "id":  "main/text/drama/202080302.txt",
+        "de":  "aber er hat dir eine Nachricht hinterlassen."
+    },
+    {
+        "id":  "main/text/drama/202080303.txt",
+        "de":  "„Tut mir leid, dass ich unser\nVersprechen nicht halten konnte.“"
+    },
+    {
+        "id":  "main/text/drama/202080304.txt",
+        "de":  "Das war\u0027s. Muss los!"
+    }
+]

@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/avatarParts|$[87].name",
+        "de":  "KH Chap"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[880].name",
+        "de":  "Hortensien-Schuluniform: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[881].name",
+        "de":  "Hortensien-Gala: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[882].name",
+        "de":  "Sonnentag-Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[883].name",
+        "de":  "Sonnentag-Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[884].name",
+        "de":  "Ananas-Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[885].name",
+        "de":  "Ananas-Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[886].name",
+        "de":  "Hortensien-Mädchen: Beutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[887].name",
+        "de":  "Schwimmtasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[888].name",
+        "de":  "Schwimmtasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[889].name",
+        "de":  "Sommer-Micky: Tasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[88].name",
+        "de":  "Ferienresort"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[890].name",
+        "de":  "Sommer-Minnie: Tasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[891].name",
+        "de":  "Goofy: Beutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[892].name",
+        "de":  "Goofy: Beutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[893].name",
+        "de":  "Donald: Beutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[894].name",
+        "de":  "Donald: Beutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[895].name",
+        "de":  "Herzkönig: Brosche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[896].name",
+        "de":  "Hortensien-Schuluniform: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[897].name",
+        "de":  "KH Cloud: Kragen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[898].name",
+        "de":  "KH Yuffie: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[899].name",
+        "de":  "Mogry: Fell"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[89].name",
+        "de":  "Strand-Hingucker"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[8].name",
+        "de":  "Lässig Grau"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[900].name",
+        "de":  "Mogry: Fell"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[901].name",
+        "de":  "Mogry: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[902].name",
+        "de":  "Mogry: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[903].name",
+        "de":  "Sternenschleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[904].name",
+        "de":  "Sternenschleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[905].name",
+        "de":  "Sternenhalskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[906].name",
+        "de":  "Sternenhalskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[907].name",
+        "de":  "Hibiskus-Lei"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[908].name",
+        "de":  "Hibiskus-Lei"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[909].name",
+        "de":  "Herzkönig: Robe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[90].name",
+        "de":  "Strand-Freizeitlook"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[910].name",
+        "de":  "Herzkönigin: Rock \u0026 Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[911].name",
+        "de":  "Hortensien-Gala: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[912].name",
+        "de":  "Mogry: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[913].name",
+        "de":  "Mogry: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[914].name",
+        "de":  "KH Cloud: Umhang \u0026 Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[915].name",
+        "de":  "KH Yuffie: Wurfstern"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[916].name",
+        "de":  "Hasentrompeter: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[917].name",
+        "de":  "Hasentrompeter: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[918].name",
+        "de":  "Hortensien-Junge: Manschettenknopf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[919].name",
+        "de":  "Hortensien-Gala: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[91].name",
+        "de":  "Sonnengeküsster Sommer"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[920].name",
+        "de":  "KH II Roxas: Schweißband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[921].name",
+        "de":  "KH II Naminé: Skizzenbuch"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[922].name",
+        "de":  "Mogry: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[923].name",
+        "de":  "Mogry: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[924].name",
+        "de":  "Goofy: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[925].name",
+        "de":  "Goofy: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[926].name",
+        "de":  "Sommer-Micky: Armband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[927].name",
+        "de":  "Sommer-Minnie: Armband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[928].name",
+        "de":  "Donald: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[929].name",
+        "de":  "Donald: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[92].name",
+        "de":  "Roter Gumi-Jet-Flieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[930].name",
+        "de":  "KH Cloud: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[931].name",
+        "de":  "KH Yuffie: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[932].name",
+        "de":  "Hades: Armbänder"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[933].name",
+        "de":  "Hades: Armbänder"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[934].name",
+        "de":  "Pilzsuche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[935].name",
+        "de":  "Pilzsuche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[936].name",
+        "de":  "Pilzsuche: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[937].name",
+        "de":  "Pilzsuche: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[938].name",
+        "de":  "Chip: Baskenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[939].name",
+        "de":  "Chip: Baskenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[93].name",
+        "de":  "Roter Gumi-Jet-Flieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[940].name",
+        "de":  "Chap: Baskenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[941].name",
+        "de":  "Chap: Baskenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[942].name",
+        "de":  "Clarice: Baskenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[943].name",
+        "de":  "Clarice: Baskenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[944].name",
+        "de":  "Pilzsuche: Rucksack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[945].name",
+        "de":  "Pilzsuche: Korb"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[946].name",
+        "de":  "Chip-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[947].name",
+        "de":  "Chip-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[948].name",
+        "de":  "Chap-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[949].name",
+        "de":  "Chap-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[94].name",
+        "de":  "Roter Gumi-Jet-Pilot"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[950].name",
+        "de":  "Clarice-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[951].name",
+        "de":  "Clarice-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[952].name",
+        "de":  "Vampir-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[953].name",
+        "de":  "Augenverdeckender Pony"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[954].name",
+        "de":  "Vampir-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[955].name",
+        "de":  "Doppelzöpfe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[956].name",
+        "de":  "Halloween-Donald"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[957].name",
+        "de":  "Halloween-Donald"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[958].name",
+        "de":  "Halloween-Goofy"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[959].name",
+        "de":  "Halloween-Goofy"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[95].name",
+        "de":  "Roter Gumi-Jet-Pilot"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[960].name",
+        "de":  "Halloween-Donald: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[961].name",
+        "de":  "Halloween-Donald: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[962].name",
+        "de":  "Halloween-Goofy: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[963].name",
+        "de":  "Halloween-Goofy: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[964].name",
+        "de":  "Halloween-Goofy: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[965].name",
+        "de":  "Halloween-Goofy: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[966].name",
+        "de":  "Halloween-Donald: Schnabel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[967].name",
+        "de":  "Halloween-Donald: Schnabel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[968].name",
+        "de":  "Halloween-Donald: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[969].name",
+        "de":  "Halloween-Donald: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[96].name",
+        "de":  "Gelber Gumi-Jet-Flieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[970].name",
+        "de":  "Halloween-Goofy: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[971].name",
+        "de":  "Halloween-Goofy: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[972].name",
+        "de":  "Spitzer Fledermaushut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[973].name",
+        "de":  "Spitzer Kürbishut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[974].name",
+        "de":  "Vampir"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[975].name",
+        "de":  "Vampir"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[976].name",
+        "de":  "Werwolf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[977].name",
+        "de":  "Werwolf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[978].name",
+        "de":  "Vampir: Kopfschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[979].name",
+        "de":  "Vampir: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[97].name",
+        "de":  "Gelber Gumi-Jet-Flieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[980].name",
+        "de":  "Werwolf: Schnauze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[981].name",
+        "de":  "Werwolf: Schnauze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[982].name",
+        "de":  "Werwolf: Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[983].name",
+        "de":  "Werwolf: Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[984].name",
+        "de":  "Werwolf: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[985].name",
+        "de":  "Werwolf: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[986].name",
+        "de":  "Werwolf: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[987].name",
+        "de":  "Werwolf: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[988].name",
+        "de":  "Vampir: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[989].name",
+        "de":  "Vampir: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[98].name",
+        "de":  "Gelber Gumi-Jet-Pilot"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[990].name",
+        "de":  "Vampir: Krallen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[991].name",
+        "de":  "Vampir: Armbänder"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[992].name",
+        "de":  "Werwolf: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[993].name",
+        "de":  "Werwolf: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[994].name",
+        "de":  "Halloween-Donald: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[995].name",
+        "de":  "Halloween-Donald: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[996].name",
+        "de":  "Halloween-Goofy: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[997].name",
+        "de":  "Halloween-Goofy: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[998].name",
+        "de":  "Biest"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[999].name",
+        "de":  "Biest: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[99].name",
+        "de":  "Gelber Gumi-Jet-Pilot"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[9].name",
+        "de":  "Lässig Blau"
+    },
+    {
+        "id":  "extra_mp4/buff|$[0].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[10].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[11].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[12].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[13].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[14].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[15].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[16].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[17].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[18].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[19].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[1].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[20].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[21].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[22].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[23].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[24].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[25].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[26].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[27].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[28].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[29].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[2].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[30].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[31].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[328].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[329].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[32].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[330].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[331].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[332].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[333].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[334].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[335].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[336].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[337].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[338].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[339].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[33].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[340].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[341].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[342].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[343].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[344].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[345].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[346].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[347].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[348].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[349].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[34].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[350].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[351].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[352].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[353].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[354].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[355].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[356].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[357].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[358].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[359].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[35].name",
+        "de":  "STR erhöhen"
+    },
+    {
+        "id":  "extra_mp4/buff|$[360].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[361].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[362].name",
+        "de":  "sBfn_9"
+    },
+    {
+        "id":  "extra_mp4/buff|$[363].name",
+        "de":  "sBfn_9"
+    }
+]

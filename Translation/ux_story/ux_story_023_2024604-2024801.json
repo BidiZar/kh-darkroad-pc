@@ -1,0 +1,814 @@
+[
+    {
+        "id":  "main/text/drama/202460401.txt",
+        "de":  "Es ist ganz schön kalt geworden."
+    },
+    {
+        "id":  "main/text/drama/202460402.txt",
+        "de":  "Ja, sieht aus, als könnte es sogar schneien."
+    },
+    {
+        "id":  "main/text/drama/202460403.txt",
+        "de":  "Ich kann Kälte nicht gut ab."
+    },
+    {
+        "id":  "main/text/drama/202460404.txt",
+        "de":  "Echt? Ich mag sie irgendwie."
+    },
+    {
+        "id":  "main/text/drama/202460405.txt",
+        "de":  "Oh!"
+    },
+    {
+        "id":  "main/text/drama/202460406.txt",
+        "de":  "Wow, sogar in der Datenwelt\nschneit es!"
+    },
+    {
+        "id":  "main/text/drama/202460407.txt",
+        "de":  "Sieht so aus ..."
+    },
+    {
+        "id":  "main/text/drama/202460408.txt",
+        "de":  "Glaubst du, in der echten Stadt des Tagesanbruchs schneit es auch?"
+    },
+    {
+        "id":  "main/text/drama/202460409.txt",
+        "de":  "Vielleicht ..."
+    },
+    {
+        "id":  "main/text/drama/202460410.txt",
+        "de":  "Wo sind eigentlich die anderen?"
+    },
+    {
+        "id":  "main/text/drama/202460411.txt",
+        "de":  "Ich glaube, Brain sucht einen Weg zurück\nin unsere Welt, wahrscheinlich mit Ephemer."
+    },
+    {
+        "id":  "main/text/drama/202460412.txt",
+        "de":  "Und Lauriam sucht vermutlich nach Hinweisen\nauf seine Schwester."
+    },
+    {
+        "id":  "main/text/drama/202460413.txt",
+        "de":  "Stimmt ..."
+    },
+    {
+        "id":  "main/text/drama/202460414.txt",
+        "de":  "Und was machen WIR?"
+    },
+    {
+        "id":  "main/text/drama/202460415.txt",
+        "de":  "Hm ..."
+    },
+    {
+        "id":  "main/text/drama/202460416.txt",
+        "de":  "Wie wär\u0027s, wenn wir einen Schneemann bauen?"
+    },
+    {
+        "id":  "main/text/drama/202460417.txt",
+        "de":  "Ja!"
+    },
+    {
+        "id":  "main/text/drama/202460418.txt",
+        "de":  "Wir haben schon lange nicht\nmehr einfach mal Spaß\ngehabt."
+    },
+    {
+        "id":  "main/text/drama/202460419.txt",
+        "de":  "Ob die anderen den Schnee auch genießen?"
+    },
+    {
+        "id":  "main/text/drama/202460420.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/202460421.txt",
+        "de":  "Aha, endlich habe ich euch gefunden!\nIch habe den ganzen Turm nach\neuch abgesucht!"
+    },
+    {
+        "id":  "main/text/drama/202460422.txt",
+        "de":  "?"
+    },
+    {
+        "id":  "main/text/drama/202460423.txt",
+        "de":  "Könnt ihr kurz mitkommen?"
+    },
+    {
+        "id":  "main/text/drama/202460501.txt",
+        "de":  "Bin zurück!"
+    },
+    {
+        "id":  "main/text/drama/202460502.txt",
+        "de":  "Super."
+    },
+    {
+        "id":  "main/text/drama/202460503.txt",
+        "de":  "Hey, Leute."
+    },
+    {
+        "id":  "main/text/drama/202460504.txt",
+        "de":  "Was gibt\u0027s?"
+    },
+    {
+        "id":  "main/text/drama/202460505.txt",
+        "de":  "Du hast beide mitgebracht?"
+    },
+    {
+        "id":  "main/text/drama/202460506.txt",
+        "de":  "Mir blieb ja kaum eine\nandere Wahl."
+    },
+    {
+        "id":  "main/text/drama/202460507.txt",
+        "de":  "Hey, habt ihr gesehen? Es hat geschneit!"
+    },
+    {
+        "id":  "main/text/drama/202460508.txt",
+        "de":  "Aber du hast uns doch nicht\nhergeholt, um übers Wetter\nzu reden, oder?"
+    },
+    {
+        "id":  "main/text/drama/202460509.txt",
+        "de":  "Stimmt, habe ich nicht."
+    },
+    {
+        "id":  "main/text/drama/202460510.txt",
+        "de":  "Ich möchte euch etwas\nfragen."
+    },
+    {
+        "id":  "main/text/drama/202460511.txt",
+        "de":  "Wer hat euch gesagt, dass ihr als Unionsführer auserwählt wurdet?"
+    },
+    {
+        "id":  "main/text/drama/202460512.txt",
+        "de":  "Meisterin Ava."
+    },
+    {
+        "id":  "main/text/drama/202460513.txt",
+        "de":  "Ja, bei mir auch."
+    },
+    {
+        "id":  "main/text/drama/202460514.txt",
+        "de":  "Brain, vielleicht sollten wir\nsie einzeln befragen."
+    },
+    {
+        "id":  "main/text/drama/202460515.txt",
+        "de":  "Hä?"
+    },
+    {
+        "id":  "main/text/drama/202460516.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/202460517.txt",
+        "de":  "Wo wart ihr, als sie es euch sagte?"
+    },
+    {
+        "id":  "main/text/drama/202460518.txt",
+        "de":  "Wir waren genau hier."
+    },
+    {
+        "id":  "main/text/drama/202460519.txt",
+        "de":  "Bei mir war es ..."
+    },
+    {
+        "id":  "main/text/drama/202460520.txt",
+        "de":  "... in der Nähe des Uhrturms."
+    },
+    {
+        "id":  "main/text/drama/202460521.txt",
+        "de":  "... Interessant."
+    },
+    {
+        "id":  "main/text/drama/202460522.txt",
+        "de":  "Was soll das? Eine Art Verhör?"
+    },
+    {
+        "id":  "main/text/drama/202460523.txt",
+        "de":  "So ist es nicht, Skuld."
+    },
+    {
+        "id":  "main/text/drama/202460524.txt",
+        "de":  "Werden wir irgendwie verdächtigt?"
+    },
+    {
+        "id":  "main/text/drama/202460525.txt",
+        "de":  "Ventus, Skuld, lasst mich erklären. Meisterin Ava hat mir etwas anvertraut."
+    },
+    {
+        "id":  "main/text/drama/202460526.txt",
+        "de":  "Ist das das Buch der\nProphezeiungen!?"
+    },
+    {
+        "id":  "main/text/drama/202460527.txt",
+        "de":  "Genau."
+    },
+    {
+        "id":  "main/text/drama/202460528.txt",
+        "de":  "Und darin ..."
+    },
+    {
+        "id":  "main/text/drama/202460529.txt",
+        "de":  "... hat Meisterin Ava eine Notiz versteckt,\nauf der die Namen der fünf neuen Unions-\nführer stehen."
+    },
+    {
+        "id":  "main/text/drama/202460530.txt",
+        "de":  "Der Name dessen, der das Buch ursprünglich bekommen sollte, ist eingekreist."
+    },
+    {
+        "id":  "main/text/drama/202460531.txt",
+        "de":  "Ursprünglich?"
+    },
+    {
+        "id":  "main/text/drama/202460532.txt",
+        "de":  "Du warst es nicht?"
+    },
+    {
+        "id":  "main/text/drama/202460533.txt",
+        "de":  "Nö."
+    },
+    {
+        "id":  "main/text/drama/202460534.txt",
+        "de":  "Das habe ich mir schon gedacht, als sie\nmir das gab."
+    },
+    {
+        "id":  "main/text/drama/202460535.txt",
+        "de":  "Meisterin Ava wollte sich dem Schicksal\nwidersetzen und die Zukunft ändern, also\ngab sie es stattdessen mir."
+    },
+    {
+        "id":  "main/text/drama/202460536.txt",
+        "de":  "Aber noch etwas stimmt nicht ..."
+    },
+    {
+        "id":  "main/text/drama/202460537.txt",
+        "de":  "Die Liste der Unionsführer\nselbst."
+    },
+    {
+        "id":  "main/text/drama/202460538.txt",
+        "de":  "Einer der Namen passt nicht."
+    },
+    {
+        "id":  "main/text/drama/202460539.txt",
+        "de":  "Lauriams Schwester Strelitzia sollte\nUnionsführerin werden."
+    },
+    {
+        "id":  "main/text/drama/202460540.txt",
+        "de":  "Was? Meisterin Ava hat also auch einen\nder Anführer ausgetauscht?"
+    },
+    {
+        "id":  "main/text/drama/202460541.txt",
+        "de":  "Das glaube ich nicht."
+    },
+    {
+        "id":  "main/text/drama/202460542.txt",
+        "de":  "Hätte Meisterin Ava vorgehabt, einen Unionsführer auszutauschen ..."
+    },
+    {
+        "id":  "main/text/drama/202460543.txt",
+        "de":  "... hätte sie mir diese Notiz gar nicht erst gegeben."
+    },
+    {
+        "id":  "main/text/drama/202460544.txt",
+        "de":  "Was Strelitzia angeht ..."
+    },
+    {
+        "id":  "main/text/drama/202460545.txt",
+        "de":  "... könnte man leicht vermuten, dass Meisterin Ava etwas mit ihrem Verschwinden zu tun hat ..."
+    },
+    {
+        "id":  "main/text/drama/202460546.txt",
+        "de":  "... aber das glaube ich nicht."
+    },
+    {
+        "id":  "main/text/drama/202460547.txt",
+        "de":  "So ist sie nicht."
+    },
+    {
+        "id":  "main/text/drama/202460548.txt",
+        "de":  "Vielleicht wurde ein Ersatz gewählt, nachdem Strelitzia verschwunden war."
+    },
+    {
+        "id":  "main/text/drama/202460549.txt",
+        "de":  "Das passt auch nicht zusammen."
+    },
+    {
+        "id":  "main/text/drama/202460550.txt",
+        "de":  "Strelitzia wurde zuletzt kurz vor Beginn\ndes Schlüsselschwertkriegs gesehen ..."
+    },
+    {
+        "id":  "main/text/drama/202460551.txt",
+        "de":  "... als sie verzweifelt versuchte, ${PLAYER}\nzu den Pusteblumen zu holen."
+    },
+    {
+        "id":  "main/text/drama/202460552.txt",
+        "de":  "Wir können annehmen, dass das so war, weil sie von\nMeisterin Ava erfahren hatte, dass sie zur\fUnionsführerin auserwählt wurde und dass der Krieg kommt."
+    },
+    {
+        "id":  "main/text/drama/202460553.txt",
+        "de":  "Hätte Meisterin Ava sie gegen jemand anderen\naustauschen wollen, selbst so kurzfristig,\nhätte sie es jemandem gesagt."
+    },
+    {
+        "id":  "main/text/drama/202460554.txt",
+        "de":  "Es wäre logisch, es zumindest mir\nzu sagen ..."
+    },
+    {
+        "id":  "main/text/drama/202460555.txt",
+        "de":  "... da sie mir sowohl das Buch als auch\ndie Namensliste anvertraut hat, die sich\nändern sollte."
+    },
+    {
+        "id":  "main/text/drama/202460556.txt",
+        "de":  "Das ergibt Sinn ..."
+    },
+    {
+        "id":  "main/text/drama/202460557.txt",
+        "de":  "Steht Lauriams Name da drauf?"
+    },
+    {
+        "id":  "main/text/drama/202460558.txt",
+        "de":  "Ja, steht er."
+    },
+    {
+        "id":  "main/text/drama/202460559.txt",
+        "de":  "Wir besprechen das später mit ihm,\nwenn wir mehr wissen."
+    },
+    {
+        "id":  "main/text/drama/202460560.txt",
+        "de":  "Er hat gerade genug damit zu tun,\nStrelitzias Verschwinden zu untersuchen."
+    },
+    {
+        "id":  "main/text/drama/202460561.txt",
+        "de":  "Wir haben euch diese Fragen\nvorhin gestellt ..."
+    },
+    {
+        "id":  "main/text/drama/202460562.txt",
+        "de":  "... um herauszufinden, ob der Ersatz von alldem wusste."
+    },
+    {
+        "id":  "main/text/drama/202460563.txt",
+        "de":  "Ephemer und ich waren uns einig: Auch wenn wir die Wahrheit kennen, soll sich zwischen uns nichts ändern."
+    },
+    {
+        "id":  "main/text/drama/202460564.txt",
+        "de":  "Genau. Und ich glaube, wir haben die\nAntwort bekommen, die wir gesucht haben."
+    },
+    {
+        "id":  "main/text/drama/202460565.txt",
+        "de":  "Wie Brain sagte, es ändert sich nichts – wir sind immer noch ein Team."
+    },
+    {
+        "id":  "main/text/drama/202460566.txt",
+        "de":  "Wir arbeiten weiter zusammen, um\ndas Ganze herauszufinden."
+    },
+    {
+        "id":  "main/text/drama/202460567.txt",
+        "de":  "Ventus."
+    },
+    {
+        "id":  "main/text/drama/202460568.txt",
+        "de":  "Dein Name steht nicht auf der Liste."
+    },
+    {
+        "id":  "main/text/drama/202460601.txt",
+        "de":  "Die Verteidigung hier ist recht dürftig."
+    },
+    {
+        "id":  "main/text/drama/202460602.txt",
+        "de":  "Dieser Ort ist gesperrt, also kommt\nniemand hier herein."
+    },
+    {
+        "id":  "main/text/drama/202460603.txt",
+        "de":  "Du weißt wahrlich gut\nüber all das Bescheid –"
+    },
+    {
+        "id":  "main/text/drama/202460604.txt",
+        "de":  "diese Welt, das Rettungsboot,\ndie fehlende Verteidigung."
+    },
+    {
+        "id":  "main/text/drama/202460605.txt",
+        "de":  "Wer bist du eigentlich?"
+    },
+    {
+        "id":  "main/text/drama/202460606.txt",
+        "de":  "Betrachte mich als alten Freund."
+    },
+    {
+        "id":  "main/text/drama/202460607.txt",
+        "de":  "Und warum will dieser alte Freund mich\nso unbedingt in meiner eigenen Zeit sehen?"
+    },
+    {
+        "id":  "main/text/drama/202460608.txt",
+        "de":  "Du sollst als\nWegpunkt dienen."
+    },
+    {
+        "id":  "main/text/drama/202460609.txt",
+        "de":  "Als Wegpunkt?"
+    },
+    {
+        "id":  "main/text/drama/202460610.txt",
+        "de":  "Habe ich es dir nicht vorhin gesagt?"
+    },
+    {
+        "id":  "main/text/drama/202460611.txt",
+        "de":  "Um durch die Zeit zu reisen, braucht man\nein Medium, um einen Körper zu formen,\nund jemanden mit Erinnerungen an einen."
+    },
+    {
+        "id":  "main/text/drama/202460612.txt",
+        "de":  "Niemand aus dieser Welt hat das in der Zukunft."
+    },
+    {
+        "id":  "main/text/drama/202460613.txt",
+        "de":  "Aber wenn wir dich zurückschicken, ändert\nsich das. Jemand aus dieser Zeit könnte\nden Weg zu dir finden."
+    },
+    {
+        "id":  "main/text/drama/202460614.txt",
+        "de":  "Und in die Zukunft?"
+    },
+    {
+        "id":  "main/text/drama/202460615.txt",
+        "de":  "Das ist nicht wichtig."
+    },
+    {
+        "id":  "main/text/drama/202460616.txt",
+        "de":  "In deine eigene Zeit zurückzukehren,\nist alles, was zählt, oder?"
+    },
+    {
+        "id":  "main/text/drama/202460617.txt",
+        "de":  "Pah! Vermutlich."
+    },
+    {
+        "id":  "main/text/drama/202460618.txt",
+        "de":  "Das ist der Ort."
+    },
+    {
+        "id":  "main/text/drama/202460619.txt",
+        "de":  "Wie kommen wir hinein?"
+    },
+    {
+        "id":  "main/text/drama/202460620.txt",
+        "de":  "Verstehe."
+    },
+    {
+        "id":  "main/text/drama/202460701.txt",
+        "de":  "Ist es das?"
+    },
+    {
+        "id":  "main/text/drama/202460702.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/202460703.txt",
+        "de":  "Wenn du jetzt gehen willst, ist das\ndeine Chance."
+    },
+    {
+        "id":  "main/text/drama/202460704.txt",
+        "de":  "Nein, noch nicht."
+    },
+    {
+        "id":  "main/text/drama/202460705.txt",
+        "de":  "An deiner Stelle würde ich meine Zeit nicht mit\nHerumschnüffeln verschwenden."
+    },
+    {
+        "id":  "main/text/drama/202460706.txt",
+        "de":  "Siehst du?"
+    },
+    {
+        "id":  "main/text/drama/202460707.txt",
+        "de":  "Was machst DU denn hier?"
+    },
+    {
+        "id":  "main/text/drama/202460708.txt",
+        "de":  "Überleg dir lieber gut,\nwas du antwortest."
+    },
+    {
+        "id":  "main/text/drama/202470201.txt",
+        "de":  "Hey, du bist es! Danke, dass du mir vorhin geholfen hast."
+    },
+    {
+        "id":  "main/text/drama/202470202.txt",
+        "de":  "Ich muss meine Medaille zurückholen."
+    },
+    {
+        "id":  "main/text/drama/202470203.txt",
+        "de":  "Es ist diese kleine\nKrümeldiebin."
+    },
+    {
+        "id":  "main/text/drama/202470204.txt",
+        "de":  "Und ihr Freund, der mir dauernd\nin die Quere kommt."
+    },
+    {
+        "id":  "main/text/drama/202470205.txt",
+        "de":  "Na, wie sieht\u0027s aus? Hab ich selbst gebaut."
+    },
+    {
+        "id":  "main/text/drama/202470206.txt",
+        "de":  "Schnellste Pedalkraft westlich des\nFlipperautomaten. Schau\nsie dir an."
+    },
+    {
+        "id":  "main/text/drama/202470207.txt",
+        "de":  "Auf keinen Fall!"
+    },
+    {
+        "id":  "main/text/drama/202470208.txt",
+        "de":  "Ich komme nicht mit dir! Ich bin im Rennen!"
+    },
+    {
+        "id":  "main/text/drama/202470209.txt",
+        "de":  "Ich habe die Startgebühr bezahlt und\nstehe auf der Liste."
+    },
+    {
+        "id":  "main/text/drama/202470210.txt",
+        "de":  "Ich werde bei diesem Rennen mitfahren!"
+    },
+    {
+        "id":  "main/text/drama/202470211.txt",
+        "de":  "Hör auf! Nein!"
+    },
+    {
+        "id":  "main/text/drama/202470212.txt",
+        "de":  "Hey! Lasst sie in Ruhe!"
+    },
+    {
+        "id":  "main/text/drama/202470301.txt",
+        "de":  "Was guckst du so?"
+    },
+    {
+        "id":  "main/text/drama/202470302.txt",
+        "de":  "Gern geschehen, du mieses kleines Diebesstück."
+    },
+    {
+        "id":  "main/text/drama/202470303.txt",
+        "de":  "Ich bin keine Diebin! Ich hab mir deine\nblöde Münze nur ausgeliehen."
+    },
+    {
+        "id":  "main/text/drama/202470304.txt",
+        "de":  "Ich wollte sie dir zurückgeben, sobald\nich das Rennen gewonnen habe."
+    },
+    {
+        "id":  "main/text/drama/202470305.txt",
+        "de":  "Das ist keine Münze. Das ist\neine Medaille."
+    },
+    {
+        "id":  "main/text/drama/202470306.txt",
+        "de":  "Münze, Medaille, egal."
+    },
+    {
+        "id":  "main/text/drama/202470307.txt",
+        "de":  "Geh einfach zurück in dein blödes Spiel\nund gewinn eine neue."
+    },
+    {
+        "id":  "main/text/drama/202470308.txt",
+        "de":  "Das kann ich nicht."
+    },
+    {
+        "id":  "main/text/drama/202470309.txt",
+        "de":  "Ich habe sie nicht in meinem Spiel gewonnen.\nIch habe sie in Hero\u0027s Duty gewonnen."
+    },
+    {
+        "id":  "main/text/drama/202470310.txt",
+        "de":  "Ich habe mir diese Medaille verdient, und\ndu holst sie mir besser ruck, zuck zurück, Schwester!"
+    },
+    {
+        "id":  "main/text/drama/202470311.txt",
+        "de":  "Tja, es sei denn, du hast ein Kart in\ndeinen Nackenfalten versteckt, kann\nich dir nicht helfen!"
+    },
+    {
+        "id":  "main/text/drama/202470312.txt",
+        "de":  "Hör mal, du willst die Medaille, oder? Und ich will Rennen fahren."
+    },
+    {
+        "id":  "main/text/drama/202470313.txt",
+        "de":  "Ich denke mir das also so:"
+    },
+    {
+        "id":  "main/text/drama/202470314.txt",
+        "de":  "Du hilfst mir, ein neues Kart zu bekommen –\nein echtes Kart –, und ich gewinne das\nRennen und hole dir deine Medaille zurück."
+    },
+    {
+        "id":  "main/text/drama/202470315.txt",
+        "de":  "Ich soll dir helfen?"
+    },
+    {
+        "id":  "main/text/drama/202470316.txt",
+        "de":  "Ja. Einen Freiwilligen habe ich schon, aber\nich könnte echt noch einen gebrauchen."
+    },
+    {
+        "id":  "main/text/drama/202470317.txt",
+        "de":  "Komm schon, was sagst du, Freund?"
+    },
+    {
+        "id":  "main/text/drama/202470318.txt",
+        "de":  "Wir sind keine Freunde."
+    },
+    {
+        "id":  "main/text/drama/202470319.txt",
+        "de":  "Ach komm, Kumpel. Komm schon, Alter."
+    },
+    {
+        "id":  "main/text/drama/202470320.txt",
+        "de":  "Schlag ein."
+    },
+    {
+        "id":  "main/text/drama/202470321.txt",
+        "de":  "Komm schon, Großer. Ralph, mein Bester –\nmein allerbester."
+    },
+    {
+        "id":  "main/text/drama/202470322.txt",
+        "de":  "Hey! Mein Arm wird müde."
+    },
+    {
+        "id":  "main/text/drama/202470323.txt",
+        "de":  "Haben wir einen Deal oder nicht?"
+    },
+    {
+        "id":  "main/text/drama/202470324.txt",
+        "de":  "Du gewinnst besser."
+    },
+    {
+        "id":  "main/text/drama/202470325.txt",
+        "de":  "Ja! Nächster Halt – die Kart-Bäckerei!"
+    },
+    {
+        "id":  "main/text/drama/202470401.txt",
+        "de":  "Willkommen in der Bäckerei! Backen wir\nein Kart!"
+    },
+    {
+        "id":  "main/text/drama/202470402.txt",
+        "de":  "Was ist das, noch ein Spiel?"
+    },
+    {
+        "id":  "main/text/drama/202470403.txt",
+        "de":  "Ja, na ja, es ist ein\nMinispiel."
+    },
+    {
+        "id":  "main/text/drama/202470404.txt",
+        "de":  "Du hast eine Minute, um es zu gewinnen. Los!"
+    },
+    {
+        "id":  "main/text/drama/202470405.txt",
+        "de":  "Mischen! Gib die Zutaten in die\nSchüssel und wirf den Müll weg."
+    },
+    {
+        "id":  "main/text/drama/202470406.txt",
+        "de":  "Du nimmst lauter falsches Zeug, Kleine!"
+    },
+    {
+        "id":  "main/text/drama/202470407.txt",
+        "de":  "Ich versuch\u0027s ja!"
+    },
+    {
+        "id":  "main/text/drama/202470408.txt",
+        "de":  "Ugh. Ich mach das."
+    },
+    {
+        "id":  "main/text/drama/202470409.txt",
+        "de":  "Nein! Nicht jetzt!"
+    },
+    {
+        "id":  "main/text/drama/202470410.txt",
+        "de":  "Überlass das mir!"
+    },
+    {
+        "id":  "main/text/drama/202470411.txt",
+        "de":  "Warte! Ich brauche hierbei deine Hilfe."
+    },
+    {
+        "id":  "main/text/drama/202470412.txt",
+        "de":  "Hey, kümmer dich um die,\nja?"
+    },
+    {
+        "id":  "main/text/drama/202470501.txt",
+        "de":  "Glückwunsch! Geschafft. Und\nhier ist dein Kart!"
+    },
+    {
+        "id":  "main/text/drama/202470502.txt",
+        "de":  "Ojemine ..."
+    },
+    {
+        "id":  "main/text/drama/202470503.txt",
+        "de":  "Ich liebe es."
+    },
+    {
+        "id":  "main/text/drama/202470504.txt",
+        "de":  "Echt?"
+    },
+    {
+        "id":  "main/text/drama/202470505.txt",
+        "de":  "Ich liebe es!"
+    },
+    {
+        "id":  "main/text/drama/202470506.txt",
+        "de":  "Ich liebe es! Ich liebe es!"
+    },
+    {
+        "id":  "main/text/drama/202470507.txt",
+        "de":  "Sieh mal, es hat einen echten\nMotor!"
+    },
+    {
+        "id":  "main/text/drama/202470508.txt",
+        "de":  "Und sieh dir diese Räder an!"
+    },
+    {
+        "id":  "main/text/drama/202470509.txt",
+        "de":  "Oh, ich liebe es! Endlich habe ich ein\nechtes Kart!"
+    },
+    {
+        "id":  "main/text/drama/202470510.txt",
+        "de":  "Stehen bleiben, Glitch!"
+    },
+    {
+        "id":  "main/text/drama/202470511.txt",
+        "de":  "Starte das Kart! Starte das\nKart!"
+    },
+    {
+        "id":  "main/text/drama/202470512.txt",
+        "de":  "Ich – äh ..."
+    },
+    {
+        "id":  "main/text/drama/202470513.txt",
+        "de":  "Worauf wartest du?\nKomm schon! Los!"
+    },
+    {
+        "id":  "main/text/drama/202470514.txt",
+        "de":  "Ich ... äh ... kann kein echtes\nKart fahren."
+    },
+    {
+        "id":  "main/text/drama/202470515.txt",
+        "de":  "Du kannst WAS nicht!?"
+    },
+    {
+        "id":  "main/text/drama/202470516.txt",
+        "de":  "Schnappt sie euch!"
+    },
+    {
+        "id":  "main/text/drama/202470517.txt",
+        "de":  "Um die kümmern wir uns später!"
+    },
+    {
+        "id":  "main/text/drama/202480101.txt",
+        "de":  "Aber ..."
+    },
+    {
+        "id":  "main/text/drama/202480102.txt",
+        "de":  "Meisterin Ava hat mir wirklich gesagt,\ndass ich Unionsführer bin ..."
+    },
+    {
+        "id":  "main/text/drama/202480103.txt",
+        "de":  "Es ist wahr."
+    },
+    {
+        "id":  "main/text/drama/202480104.txt",
+        "de":  "Wir glauben dir, Ven."
+    },
+    {
+        "id":  "main/text/drama/202480105.txt",
+        "de":  "Dann war es also Teil von\nMeisterin Avas Plan?"
+    },
+    {
+        "id":  "main/text/drama/202480106.txt",
+        "de":  "Nein."
+    },
+    {
+        "id":  "main/text/drama/202480107.txt",
+        "de":  "Leider ist Strelitzia verschwunden ..."
+    },
+    {
+        "id":  "main/text/drama/202480108.txt",
+        "de":  "... und das ist Beweis genug, dass es\nnicht Meisterin Avas Idee war."
+    },
+    {
+        "id":  "main/text/drama/202480109.txt",
+        "de":  "Wäre es so gewesen, hätte sie sehr genau\ndarauf geachtet, dass Strelitzia in Sicherheit ist,"
+    },
+    {
+        "id":  "main/text/drama/202480110.txt",
+        "de":  "und sie nicht in den Krieg geschickt,\nohne ihr zu sagen, was vor sich geht."
+    },
+    {
+        "id":  "main/text/drama/202480111.txt",
+        "de":  "Und Meisterin Ava ist ganz sicher nicht\nder Typ, der jemanden verschwinden lässt."
+    },
+    {
+        "id":  "main/text/drama/202480112.txt",
+        "de":  "Mit wem hat Ven dann gesprochen?"
+    },
+    {
+        "id":  "main/text/drama/202480113.txt",
+        "de":  "Denken wir es durch. Warum wurden wir\nals Pusteblumen auserwählt?"
+    },
+    {
+        "id":  "main/text/drama/202480114.txt",
+        "de":  "Um das Licht am Leben zu halten, oder?"
+    },
+    {
+        "id":  "main/text/drama/202480115.txt",
+        "de":  "Und was könnte sonst noch mitreisen\nwollen?"
+    },
+    {
+        "id":  "main/text/drama/202480116.txt",
+        "de":  "... Die Dunkelheit."
+    },
+    {
+        "id":  "main/text/drama/202480117.txt",
+        "de":  "Die Dunkelheit kann sich überall verstecken."
+    },
+    {
+        "id":  "main/text/drama/202480118.txt",
+        "de":  "Sogar in jemandem."
+    }
+]

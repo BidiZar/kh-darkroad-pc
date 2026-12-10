@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/darkMaterial|$[15].name",
+        "de":  "Seltsames Blatt"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[16].description",
+        "de":  "Ein Fläschchen Morgentau von den Blütenblättern einer weißen Blume. Erhältlich von Gegnern im Wunderland ab Rang ★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[16].name",
+        "de":  "Weißblumentau"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[17].description",
+        "de":  "Eine Knolle einer Wildpflanze aus dem Wald. Erhältlich von Gegnern im Wunderland ab Rang ★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[17].name",
+        "de":  "Seltsame Knolle"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[18].description",
+        "de":  "Ein Fläschchen süßer Nektar einer weißen Blume. Erhältlich von Gegnern im Wunderland ab Rang ★★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[18].name",
+        "de":  "Weißblumennektar"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[19].description",
+        "de":  "Erhöht HP leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[19].name",
+        "de":  "Abzeichen I"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[1].description",
+        "de":  "Splitter eines Edelsteins voller Zwielicht-Essenz. Erhältlich ab Rang ★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[1].name",
+        "de":  "Zwielichtsplitter"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[20].description",
+        "de":  "Erhöht Stärke leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[20].name",
+        "de":  "Ring I"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[21].description",
+        "de":  "Erhöht Abwehr leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[21].name",
+        "de":  "Halskette I"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[22].description",
+        "de":  "Erhöht Magie leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[22].name",
+        "de":  "Ohrringe I"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[23].description",
+        "de":  "Erhöht Magieresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[23].name",
+        "de":  "Kette I"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[24].description",
+        "de":  "Erhöht HP leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[24].name",
+        "de":  "Abzeichen II"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[25].description",
+        "de":  "Erhöht Stärke leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[25].name",
+        "de":  "Ring II"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[26].description",
+        "de":  "Erhöht Abwehr leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[26].name",
+        "de":  "Halskette II"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[27].description",
+        "de":  "Erhöht Magie leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[27].name",
+        "de":  "Ohrringe II"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[28].description",
+        "de":  "Erhöht Magieresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[28].name",
+        "de":  "Kette II"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[29].description",
+        "de":  "Erhöht die Giftresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[29].name",
+        "de":  "Giftschutz-Halskette"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[2].description",
+        "de":  "Ein Splitter Mithrilerz. Von bestimmten Gegnern erhältlich."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[2].name",
+        "de":  "Mithrilsplitter"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[30].description",
+        "de":  "Erhöht die Schlafresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[30].name",
+        "de":  "Schlafschutz-Ring"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[31].description",
+        "de":  "Erhöht die Lähmungsresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[31].name",
+        "de":  "Lähmungsschutz-Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[32].description",
+        "de":  "Erhöht HP leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[32].name",
+        "de":  "Abzeichen III"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[33].description",
+        "de":  "Erhöht Stärke leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[33].name",
+        "de":  "Ring III"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[34].description",
+        "de":  "Erhöht Abwehr leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[34].name",
+        "de":  "Halskette III"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[35].description",
+        "de":  "Erhöht Magie leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[35].name",
+        "de":  "Ohrringe III"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[36].description",
+        "de":  "Erhöht Magieresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[36].name",
+        "de":  "Kette III"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[37].description",
+        "de":  "Erhöht HP leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[37].name",
+        "de":  "Abzeichen IV"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[38].description",
+        "de":  "Erhöht Stärke leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[38].name",
+        "de":  "Ring IV"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[39].description",
+        "de":  "Erhöht Abwehr leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[39].name",
+        "de":  "Halskette IV"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[3].description",
+        "de":  "Ein Splitter voll starker Energie. In jeder Welt erhältlich."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[3].name",
+        "de":  "Hellsplitter"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[40].description",
+        "de":  "Erhöht Magie leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[40].name",
+        "de":  "Ohrringe IV"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[41].description",
+        "de":  "Erhöht Magieresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[41].name",
+        "de":  "Kette IV"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[42].description",
+        "de":  "Erhöht HP leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[42].name",
+        "de":  "Abzeichen V"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[43].description",
+        "de":  "Erhöht Stärke leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[43].name",
+        "de":  "Ring V"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[44].description",
+        "de":  "Erhöht Abwehr leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[44].name",
+        "de":  "Halskette V"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[45].description",
+        "de":  "Erhöht Magie leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[45].name",
+        "de":  "Ohrringe V"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[46].description",
+        "de":  "Erhöht Magieresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[46].name",
+        "de":  "Kette V"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[47].description",
+        "de":  "Erhöht Stärke leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[47].name",
+        "de":  "Kürbisband"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[48].description",
+        "de":  "Erhöht Abwehr leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[48].name",
+        "de":  "Bonbon-Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[49].description",
+        "de":  "Erhöht Magie leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[49].name",
+        "de":  "Spinnennetz-Abzeichen"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[4].description",
+        "de":  "Splitter eines Edelsteins voller Kraft und Entschlossenheit. Erhältlich ab Rang ★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[4].name",
+        "de":  "Energiesplitter"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[50].description",
+        "de":  "Erhöht Magieresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[50].name",
+        "de":  "Bonbonkrone"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[51].description",
+        "de":  "Erhältlich von Shiva im Weltkampf-Event."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[51].name",
+        "de":  "Frostsplitter"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[52].description",
+        "de":  "Erhältlich von Shiva im Weltkampf-Event."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[52].name",
+        "de":  "Frostjuwel"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[53].description",
+        "de":  "Erhältlich von Shiva im Weltkampf-Event."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[53].name",
+        "de":  "Froststein"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[54].description",
+        "de":  "Erhöht die Wasserresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[54].name",
+        "de":  "Eis-Ring"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[55].description",
+        "de":  "Erhöht die Wasserresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[55].name",
+        "de":  "Eisra-Ring"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[56].description",
+        "de":  "Erhöht die Wasserresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[56].name",
+        "de":  "Eisga-Ring"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[57].description",
+        "de":  "Erhöht Stärke, Magie und Wasserresistenz leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[57].name",
+        "de":  "Eisga-Ring+"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[58].description",
+        "de":  "Erhöht Stärke und Magie bei Angriffen mit Feuer-Element leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[58].name",
+        "de":  "Feuergürtel"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[59].description",
+        "de":  "Erhöht Stärke und Magie bei Angriffen mit Wasser-Element leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[59].name",
+        "de":  "Eisgürtel"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[5].description",
+        "de":  "Splitter eines Edelsteins voller Ruhe. Erhältlich ab Rang ★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[5].name",
+        "de":  "Ruhesplitter"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[60].description",
+        "de":  "Erhöht Stärke und Magie bei Angriffen mit Wasser-Element leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[60].name",
+        "de":  "Eisra-Gürtel"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[61].description",
+        "de":  "Erhöht Stärke und Magie bei Angriffen mit Wasser-Element leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[61].name",
+        "de":  "Eisga-Gürtel"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[62].description",
+        "de":  "Erhöht Stärke und Magie bei Angriffen mit Blitz-Element leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[62].name",
+        "de":  "Blitzgürtel"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[63].description",
+        "de":  "Erhöht Stärke und Magie bei Angriffen mit Blitz-Element leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[63].name",
+        "de":  "Blitzra-Gürtel"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[64].description",
+        "de":  "Erhöht Stärke und Magie bei Angriffen mit Blitz-Element leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[64].name",
+        "de":  "Blitzga-Gürtel"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[65].description",
+        "de":  "Erhöht Stärke."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[65].name",
+        "de":  "Kraftgürtel"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[66].description",
+        "de":  "Erhöht Stärke und Magie bei Angriffen mit Licht-Element leicht."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[66].name",
+        "de":  "Strahlengürtel"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[6].description",
+        "de":  "Ein Stein voller Dunkelheit. Erhältlich ab Rang ★★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[6].name",
+        "de":  "Windender Stein"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[7].description",
+        "de":  "Ein Stein voller Kraft des Dazwischen. Erhältlich ab Rang ★★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[7].name",
+        "de":  "Zwischenstein"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[8].description",
+        "de":  "Ein aus Mithrilerz gehauener Stein. Von bestimmten Gegnern erhältlich."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[8].name",
+        "de":  "Mithrilstein"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[9].description",
+        "de":  "Ein Stein voller Windkraft. Erhältlich ab Rang ★★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[9].name",
+        "de":  "Sturmstein"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[0].dramaName",
+        "de":  "Ein wiederkehrender Traum"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[10].dramaName",
+        "de":  "Was bin ich?"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[11].dramaName",
+        "de":  "Seltsame Ordnung"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[12].dramaName",
+        "de":  "Herrscherin des Hofes"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[13].dramaName",
+        "de":  "Unwissende Dunkelheit"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[14].dramaName",
+        "de":  "Dunkle Präsenz"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[15].dramaName",
+        "de":  "Korridor der Dunkelheit"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[16].dramaName",
+        "de":  "Nicht zu neugierig"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[17].dramaName",
+        "de":  "Teestunde"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[18].dramaName",
+        "de":  "Zur Wahrheit"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[19].dramaName",
+        "de":  "Die wahre Gestalt der Dunkelheit"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[1].dramaName",
+        "de":  "Über den Ozean"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[20].dramaName",
+        "de":  "Der Zweck der Reise"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[21].dramaName",
+        "de":  "Vor dem Aufbruch"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[22].dramaName",
+        "de":  "Der Schachzug"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[23].dramaName",
+        "de":  "Zauberspiegel"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[24].dramaName",
+        "de":  "Zur Mine"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[25].dramaName",
+        "de":  "Sieben Freunde"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[26].dramaName",
+        "de":  "Auf Spurensuche"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[27].dramaName",
+        "de":  "Den Spiegel fragen"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[28].dramaName",
+        "de":  "Ein bitterer Hinweis"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[29].dramaName",
+        "de":  "Verschiedene Richtungen"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[2].dramaName",
+        "de":  "Ein Schritt nach vorn"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[30].dramaName",
+        "de":  "Ehemalige Freunde"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[31].dramaName",
+        "de":  "Ringen um Antworten"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[32].dramaName",
+        "de":  "Getrennte Wege"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[33].dramaName",
+        "de":  "Wahre Dunkelheit"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[34].dramaName",
+        "de":  "Das unheimliche Schloss"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[35].dramaName",
+        "de":  "Gestohlene Rose"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[36].dramaName",
+        "de":  "Herr des Schlosses"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[37].dramaName",
+        "de":  "Der Schuldige"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[38].dramaName",
+        "de":  "In die Enge getrieben"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[39].dramaName",
+        "de":  "Urd"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[3].dramaName",
+        "de":  "Eine unerwartete Aufgabe"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[40].dramaName",
+        "de":  "Was die Ordnung braucht"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[41].dramaName",
+        "de":  "Die Rose zurückbringen"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[42].dramaName",
+        "de":  "Dunkle Gefühle"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[43].dramaName",
+        "de":  "Ein Fremder im Mantel"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[44].dramaName",
+        "de":  "Entbehrlich"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[45].dramaName",
+        "de":  "Auf der Suche nach der Lampe"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[46].dramaName",
+        "de":  "Wunderhöhle"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[47].dramaName",
+        "de":  "Eraqus\u0027 Verfolgung"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[48].dramaName",
+        "de":  "Dschafars Plan"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[49].dramaName",
+        "de":  "Feuer und Eis"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[4].dramaName",
+        "de":  "Die Welten da draußen"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[50].dramaName",
+        "de":  "Die Tiefen der Höhle"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[51].dramaName",
+        "de":  "Unruhige Ordnung"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[52].dramaName",
+        "de":  "Eine Begegnung"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[53].dramaName",
+        "de":  "Ein würdiges Herz"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[54].dramaName",
+        "de":  "Wiedervereint"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[55].dramaName",
+        "de":  "Der wahren Dunkelheit entgegen"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[56].dramaName",
+        "de":  "Baldrs Rückkehr"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[57].dramaName",
+        "de":  "Ohne Rückfahrschein"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[58].dramaName",
+        "de":  "In die Unterwelt"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[59].dramaName",
+        "de":  "Austausch"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[5].dramaName",
+        "de":  "Die erste Begegnung"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[60].dramaName",
+        "de":  "Torwächter"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[61].dramaName",
+        "de":  "Überlass das Baldr"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[62].dramaName",
+        "de":  "Neu formieren"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[63].dramaName",
+        "de":  "Zerberus besiegt"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[64].dramaName",
+        "de":  "Besorgt"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[65].dramaName",
+        "de":  "Die Verstorbenen"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[66].dramaName",
+        "de":  "Verschwunden"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[67].dramaName",
+        "de":  "Dunkelheit oder Licht"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[68].dramaName",
+        "de":  "Einer muss bleiben"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[69].dramaName",
+        "de":  "Ein hastiger Rückzug"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[6].dramaName",
+        "de":  "Wo Monster umgehen"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[70].dramaName",
+        "de":  "In der Dunkelheit verloren"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[71].dramaName",
+        "de":  "Zerschlagene Hoffnung"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[72].dramaName",
+        "de":  "Zurückgelassen"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[73].dramaName",
+        "de":  "Getarnte Dunkelheit"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[74].dramaName",
+        "de":  "Lohn der Reise"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[75].dramaName",
+        "de":  "Zweifel"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[76].dramaName",
+        "de":  "VS Vidar"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[77].dramaName",
+        "de":  "Baldrs Dunkelheit"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[78].dramaName",
+        "de":  "Zu Vor"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[79].dramaName",
+        "de":  "Der Dunkelheit verfallen"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[7].dramaName",
+        "de":  "Ein harter Kampf"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[80].dramaName",
+        "de":  "Die wahre Geschichte"
+    }
+]

@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/avatarParts|$[1963].name",
+        "de":  "FFRK-Tänzerin: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1964].name",
+        "de":  "FFRK-Tänzerin: Kopfschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1965].name",
+        "de":  "FFRK-Chocobo-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1966].name",
+        "de":  "FFRK-Chocobo-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1967].name",
+        "de":  "FFRK-Mogry-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1968].name",
+        "de":  "FFRK-Mogry-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1969].name",
+        "de":  "FFRK-Kaktor-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[196].name",
+        "de":  "Valentins-Special"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1970].name",
+        "de":  "FFRK-Kaktor-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1971].name",
+        "de":  "Prinz Phillip"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1972].name",
+        "de":  "Prinz Phillip: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1973].name",
+        "de":  "Prinz Phillip: Umhang"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1974].name",
+        "de":  "Prinzessin Aurora"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1975].name",
+        "de":  "Prinzessin Aurora: Haarschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1976].name",
+        "de":  "Prinzessin Aurora: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1977].name",
+        "de":  "Prinz-Phillip-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1978].name",
+        "de":  "Prinzessin-Aurora-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1979].name",
+        "de":  "Flora-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[197].name",
+        "de":  "Irokese"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1980].name",
+        "de":  "Flora-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1981].name",
+        "de":  "Fauna-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1982].name",
+        "de":  "Fauna-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1983].name",
+        "de":  "Sonnenschein-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1984].name",
+        "de":  "Sonnenschein-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1985].name",
+        "de":  "Feen-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1986].name",
+        "de":  "Feen-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1987].name",
+        "de":  "Dornenflamme"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1988].name",
+        "de":  "Dornenflamme"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1989].name",
+        "de":  "Chirithy"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[198].name",
+        "de":  "Riku-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1990].name",
+        "de":  "Chirithy: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1991].name",
+        "de":  "Chirithy: Beutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1992].name",
+        "de":  "Chirithy"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1993].name",
+        "de":  "Chirithy: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1994].name",
+        "de":  "Chirithy: Beutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1995].name",
+        "de":  "Chirithy-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1996].name",
+        "de":  "Chirithy-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1997].name",
+        "de":  "Chirithy-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1998].name",
+        "de":  "Chirithy-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1999].name",
+        "de":  "Chirithy-Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[199].name",
+        "de":  "KH-Chip-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[19].name",
+        "de":  "Mogry-Grün"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1].name",
+        "de":  "Sportlich Gelb"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2000].name",
+        "de":  "Chirithy-Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2001].name",
+        "de":  "Chirithy-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2002].name",
+        "de":  "Chirithy-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2003].name",
+        "de":  "Chirithy-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2004].name",
+        "de":  "Chirithy-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2005].name",
+        "de":  "Mogry-\u0026-Chirithy-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2006].name",
+        "de":  "Mogry-\u0026-Chirithy-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2007].name",
+        "de":  "KH III Sora"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2008].name",
+        "de":  "KH III Sora: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2009].name",
+        "de":  "KH III Kairi"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[200].name",
+        "de":  "KH-Chap-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2010].name",
+        "de":  "KH III Kairi: Armreifen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2011].name",
+        "de":  "KH-III-Sora-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2012].name",
+        "de":  "KH-III-Kairi-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2013].name",
+        "de":  "Simba-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2014].name",
+        "de":  "Simba-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2015].name",
+        "de":  "Simba-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2016].name",
+        "de":  "Simba-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2017].name",
+        "de":  "Nala-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2018].name",
+        "de":  "Nala-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2019].name",
+        "de":  "Timon-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[201].name",
+        "de":  "Roter Flieger: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2020].name",
+        "de":  "Timon-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2021].name",
+        "de":  "Simba-Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2022].name",
+        "de":  "Simba-Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2023].name",
+        "de":  "Zazu-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2024].name",
+        "de":  "Zazu-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2025].name",
+        "de":  "Pumbaa-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2026].name",
+        "de":  "Pumbaa-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2027].name",
+        "de":  "KH II Cloud"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2028].name",
+        "de":  "KH II Cloud: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2029].name",
+        "de":  "KH II Cloud: Schwert"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[202].name",
+        "de":  "Roter Pilot: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2030].name",
+        "de":  "KH II Tifa"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2031].name",
+        "de":  "KH II Tifa: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2032].name",
+        "de":  "KH II Tifa: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2033].name",
+        "de":  "KH-II-Cloud-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2034].name",
+        "de":  "KH-II-Tifa-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2035].name",
+        "de":  "Ewiger Kurzhaarschnitt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2036].name",
+        "de":  "Süßer Dutt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2037].name",
+        "de":  "Lockere Wellen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2038].name",
+        "de":  "Seitlicher Pferdeschwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2039].name",
+        "de":  "Micky-Schirmmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[203].name",
+        "de":  "Gelber Flieger: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2040].name",
+        "de":  "Micky-Schirmmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2041].name",
+        "de":  "Minnie-Schirmmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2042].name",
+        "de":  "Minnie-Schirmmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2043].name",
+        "de":  "Micky-Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2044].name",
+        "de":  "Micky-Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2045].name",
+        "de":  "Minnie-Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2046].name",
+        "de":  "Minnie-Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2047].name",
+        "de":  "Sternen-Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2048].name",
+        "de":  "Sternen-Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2049].name",
+        "de":  "Goldfisch"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[204].name",
+        "de":  "Gelber Pilot: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2050].name",
+        "de":  "Goldfisch"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2051].name",
+        "de":  "Cream Soda"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2052].name",
+        "de":  "Cream Soda"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2053].name",
+        "de":  "KH II Pence"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2054].name",
+        "de":  "KH II Pence: Kopftuch"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2055].name",
+        "de":  "KH II Pence: Kamera"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2056].name",
+        "de":  "KH II Olette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2057].name",
+        "de":  "KH II Olette: Beutel \u0026 Armband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2058].name",
+        "de":  "KH II Olette: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2059].name",
+        "de":  "KH II Hayner"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[205].name",
+        "de":  "Blauer Flieger: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2060].name",
+        "de":  "KH II Hayner: Schweißband \u0026 Schläger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2061].name",
+        "de":  "KH-II-Pence-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2062].name",
+        "de":  "KH-II-Olette-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2063].name",
+        "de":  "KH-II-Hayner-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2064].name",
+        "de":  "Soras Skateboard"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2065].name",
+        "de":  "Soras Skateboard"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2066].name",
+        "de":  "Roxas\u0027 Skateboard"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2067].name",
+        "de":  "Roxas\u0027 Skateboard"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2068].name",
+        "de":  "Struggle-Pokal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2069].name",
+        "de":  "Struggle-Pokal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[206].name",
+        "de":  "Blauer Pilot: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2070].name",
+        "de":  "Meersalzeis"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2071].name",
+        "de":  "Meersalzeis"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2072].name",
+        "de":  "Struggle-Meistergürtel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2073].name",
+        "de":  "Struggle-Meistergürtel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2074].name",
+        "de":  "Stofftasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2075].name",
+        "de":  "Stofftasche: Poster"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2076].name",
+        "de":  "Stofftasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2077].name",
+        "de":  "Stofftasche: Poster"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2078].name",
+        "de":  "Galantes Sternenlicht"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2079].name",
+        "de":  "Galantes Sternenlicht: Stab"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[207].name",
+        "de":  "Schwarzer Flieger: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2080].name",
+        "de":  "Galantes Sternenlicht: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2081].name",
+        "de":  "Galantes Sternenlicht: Saum"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2082].name",
+        "de":  "Prächtiges Sternenlicht"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2083].name",
+        "de":  "Prächtiges Sternenlicht: Stab"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2084].name",
+        "de":  "Prächtiges Sternenlicht: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2085].name",
+        "de":  "Coole Wellen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2086].name",
+        "de":  "Partyfrisur"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2087].name",
+        "de":  "Locker zurückgegelt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2088].name",
+        "de":  "Elegante Locken"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2089].name",
+        "de":  "Sternenlicht-Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[208].name",
+        "de":  "Schwarzer Pilot: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2090].name",
+        "de":  "Sternenlicht-Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2091].name",
+        "de":  "Sternenlicht-Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2092].name",
+        "de":  "Sternenlicht-Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2093].name",
+        "de":  "Sternenlicht-Grinsekatzenhut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2094].name",
+        "de":  "Sternenlicht-Grinsekatzenhut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2095].name",
+        "de":  "Sternenlicht-Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2096].name",
+        "de":  "Sternenlicht-Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2097].name",
+        "de":  "Sternenlicht-Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2098].name",
+        "de":  "Sternenlicht-Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2099].name",
+        "de":  "Sternenlicht-Feenflügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[209].name",
+        "de":  "Oranger Flieger: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[20].name",
+        "de":  "Arabisches Wunder"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2100].name",
+        "de":  "Sternenlicht-Feenflügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2101].name",
+        "de":  "Sternenlicht-Engelsflügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2102].name",
+        "de":  "Sternenlicht-Engelsflügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2103].name",
+        "de":  "Org.-XIII-Mantel (Eis)"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2104].name",
+        "de":  "Org.-XIII-Mantel (Eis): Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2105].name",
+        "de":  "Org.-XIII-Mantel (Eis)"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2106].name",
+        "de":  "Org.-XIII-Mantel (Eis): Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2107].name",
+        "de":  "Halloween-Katze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2108].name",
+        "de":  "Halloween-Katze: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2109].name",
+        "de":  "Halloween-Katze: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[210].name",
+        "de":  "Oranger Pilot: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2110].name",
+        "de":  "Halloween-Katze: Ketten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2111].name",
+        "de":  "Halloween-Katze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2112].name",
+        "de":  "Halloween-Katze: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2113].name",
+        "de":  "Halloween-Katze: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2114].name",
+        "de":  "Halloween-Katze: Ketten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2115].name",
+        "de":  "Halloween-Katze-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2116].name",
+        "de":  "Halloween-Katze-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2117].name",
+        "de":  "Figaro-Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2118].name",
+        "de":  "Figaro-Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2119].name",
+        "de":  "Luzifer-Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[211].name",
+        "de":  "Funky-Afro"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2120].name",
+        "de":  "Luzifer-Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2121].name",
+        "de":  "Figaro-Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2122].name",
+        "de":  "Figaro-Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2123].name",
+        "de":  "Luzifer-Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2124].name",
+        "de":  "Luzifer-Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2125].name",
+        "de":  "Figaro-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2126].name",
+        "de":  "Figaro-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2127].name",
+        "de":  "Luzifer-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2128].name",
+        "de":  "Luzifer-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2129].name",
+        "de":  "Figaro-Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[212].name",
+        "de":  "Funky-Afro \u0026 Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2130].name",
+        "de":  "Figaro-Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2131].name",
+        "de":  "Luzifer-Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2132].name",
+        "de":  "Luzifer-Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2133].name",
+        "de":  "Schwarzer Katzenschwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2134].name",
+        "de":  "Schwarzer Katzenschwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2135].name",
+        "de":  "Figaro-Ballon (männlich)"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2136].name",
+        "de":  "Figaro-Ballon (weiblich)"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2137].name",
+        "de":  "Luzifer-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2138].name",
+        "de":  "Luzifer-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2139].name",
+        "de":  "Halloween-Nacht"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[213].name",
+        "de":  "Riesen-Afro"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2140].name",
+        "de":  "Halloween-Nacht"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2141].name",
+        "de":  "Schwarzer Katzenohren-Haarreif"
+    }
+]

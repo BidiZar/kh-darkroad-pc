@@ -1,0 +1,806 @@
+[
+    {
+        "id":  "main/text/drama/202371001.txt",
+        "de":  "Skuld."
+    },
+    {
+        "id":  "main/text/drama/202371002.txt",
+        "de":  "Was hältst du von Brains\nPlan?"
+    },
+    {
+        "id":  "main/text/drama/202371003.txt",
+        "de":  "Er heißt nicht umsonst Brain."
+    },
+    {
+        "id":  "main/text/drama/202371004.txt",
+        "de":  "Er weiß darüber viel mehr als jeder\nvon uns."
+    },
+    {
+        "id":  "main/text/drama/202371005.txt",
+        "de":  "Ich verstehe nur nicht, warum die Puste-\nblumen vor dem Schlüsselschwertkrieg gerettet\nwerden mussten, wenn wir von Anfang an\fdem Untergang geweiht waren."
+    },
+    {
+        "id":  "main/text/drama/202371006.txt",
+        "de":  "Ich verstehe es auch nicht."
+    },
+    {
+        "id":  "main/text/drama/202371007.txt",
+        "de":  "Sollen wir mit Ephemer reden\nund hören, was er denkt?"
+    },
+    {
+        "id":  "main/text/drama/202371008.txt",
+        "de":  "Ich finde, ja."
+    },
+    {
+        "id":  "main/text/drama/202371009.txt",
+        "de":  "Wo sind eigentlich alle?"
+    },
+    {
+        "id":  "main/text/drama/202371010.txt",
+        "de":  "Hm?"
+    },
+    {
+        "id":  "main/text/drama/202371011.txt",
+        "de":  "Was ist das?"
+    },
+    {
+        "id":  "main/text/drama/202371012.txt",
+        "de":  "Meisterin Ava!?"
+    },
+    {
+        "id":  "main/text/drama/202371013.txt",
+        "de":  "Das sind ... neuen ... kruten."
+    },
+    {
+        "id":  "main/text/drama/202371014.txt",
+        "de":  "Mach ... alle zu Pusteblumen, und ... Zeit kommt ... bring ...\nRollen bei."
+    },
+    {
+        "id":  "main/text/drama/202371015.txt",
+        "de":  "Warum ist ... hier umkreist ...?"
+    },
+    {
+        "id":  "main/text/drama/202371016.txt",
+        "de":  "Volltreffer! ... Träger bekommt ... Gratisexemplar ... Buch ... zeiungen!"
+    },
+    {
+        "id":  "main/text/drama/202371017.txt",
+        "de":  "... Buch?"
+    },
+    {
+        "id":  "main/text/drama/202371018.txt",
+        "de":  "... Tolle ... findest du ... nicht?"
+    },
+    {
+        "id":  "main/text/drama/202371019.txt",
+        "de":  "Oh, und es wird ... auch gebraucht ... um die ...\nWelt zu ... sein soll."
+    },
+    {
+        "id":  "main/text/drama/202371020.txt",
+        "de":  "Was ist hier los? Was ist\ndas?"
+    },
+    {
+        "id":  "main/text/drama/202371021.txt",
+        "de":  "Ist Brain noch hier?"
+    },
+    {
+        "id":  "main/text/drama/202371022.txt",
+        "de":  "Ja, er war auf dem Weg zum Kontrollraum."
+    },
+    {
+        "id":  "main/text/drama/202371023.txt",
+        "de":  "Ich hole ihn!"
+    },
+    {
+        "id":  "main/text/drama/202371101.txt",
+        "de":  "Es hat also schon begonnen."
+    },
+    {
+        "id":  "main/text/drama/202371201.txt",
+        "de":  "Nun, ich sollte mich auf den\nRückweg machen."
+    },
+    {
+        "id":  "main/text/drama/202371202.txt",
+        "de":  "Was ist das!?"
+    },
+    {
+        "id":  "main/text/drama/202371203.txt",
+        "de":  "Sehen wir nach!"
+    },
+    {
+        "id":  "main/text/drama/202371301.txt",
+        "de":  "Was ist hier los!?"
+    },
+    {
+        "id":  "main/text/drama/202371302.txt",
+        "de":  "Sind sie etwa schon hier drin!?"
+    },
+    {
+        "id":  "main/text/drama/202371401.txt",
+        "de":  "Was ist das!?"
+    },
+    {
+        "id":  "main/text/drama/202371402.txt",
+        "de":  "Brain!"
+    },
+    {
+        "id":  "main/text/drama/202371403.txt",
+        "de":  "Brain! Wo bist du?"
+    },
+    {
+        "id":  "main/text/drama/202371501.txt",
+        "de":  "Hey! Du weißt, dass ${PLAYER} hier nicht rein darf."
+    },
+    {
+        "id":  "main/text/drama/202371502.txt",
+        "de":  "Das ist ein Notfall."
+    },
+    {
+        "id":  "main/text/drama/202371503.txt",
+        "de":  "Außerdem vertraue ich ${PLAYER}."
+    },
+    {
+        "id":  "main/text/drama/202371504.txt",
+        "de":  "Gehen wir."
+    },
+    {
+        "id":  "main/text/drama/202371601.txt",
+        "de":  "Ephemer! Gott sei Dank!"
+    },
+    {
+        "id":  "main/text/drama/202371602.txt",
+        "de":  "Ich hätte nicht erwartet, dich\nhier zu sehen, Ven."
+    },
+    {
+        "id":  "main/text/drama/202371603.txt",
+        "de":  "Na ja, wir saßen herum und redeten, als\nplötzlich Meisterin Ava auftauchte ...\f... oder etwas, das ihr verdammt ähnlich\nsah. Und –"
+    },
+    {
+        "id":  "main/text/drama/202371604.txt",
+        "de":  "Das ist mein Freund."
+    },
+    {
+        "id":  "main/text/drama/202371605.txt",
+        "de":  "Oh, freut mich, dich kennenzulernen."
+    },
+    {
+        "id":  "main/text/drama/202371606.txt",
+        "de":  "Und dann?"
+    },
+    {
+        "id":  "main/text/drama/202371607.txt",
+        "de":  "Ach ja. Und ich dachte, Brain weiß\nvielleicht etwas, also habe ich ihn\ngesucht."
+    },
+    {
+        "id":  "main/text/drama/202371608.txt",
+        "de":  "Er ist im Kontrollraum?"
+    },
+    {
+        "id":  "main/text/drama/202371609.txt",
+        "de":  "Jep."
+    },
+    {
+        "id":  "main/text/drama/202371610.txt",
+        "de":  "Nicht ... du."
+    },
+    {
+        "id":  "main/text/drama/202371611.txt",
+        "de":  "Hä!?"
+    },
+    {
+        "id":  "main/text/drama/202371612.txt",
+        "de":  "Sie sind überall um uns herum!"
+    },
+    {
+        "id":  "main/text/drama/202371701.txt",
+        "de":  "Was passiert hier?"
+    },
+    {
+        "id":  "main/text/drama/202371702.txt",
+        "de":  "Wir wissen nicht, was uns\nda drin erwartet."
+    },
+    {
+        "id":  "main/text/drama/202371703.txt",
+        "de":  "Hoffentlich geht es Brain gut."
+    },
+    {
+        "id":  "main/text/drama/202371704.txt",
+        "de":  "Finden wir es heraus."
+    },
+    {
+        "id":  "main/text/drama/202371705.txt",
+        "de":  "Moment mal! ${PLAYER} darf da nicht\nrein!"
+    },
+    {
+        "id":  "main/text/drama/202371706.txt",
+        "de":  "Schon gut."
+    },
+    {
+        "id":  "main/text/drama/202371801.txt",
+        "de":  "Brain!"
+    },
+    {
+        "id":  "main/text/drama/202371802.txt",
+        "de":  "Brain!"
+    },
+    {
+        "id":  "main/text/drama/202371803.txt",
+        "de":  "Ephemer, Ven."
+    },
+    {
+        "id":  "main/text/drama/202371804.txt",
+        "de":  "Und wer bist du?"
+    },
+    {
+        "id":  "main/text/drama/202371805.txt",
+        "de":  "Das ist ${PLAYER}, der Freund,\nvon dem ich erzählt habe."
+    },
+    {
+        "id":  "main/text/drama/202371806.txt",
+        "de":  "Brain, was ist hier los? Draußen\npassieren seltsame Dinge."
+    },
+    {
+        "id":  "main/text/drama/202371807.txt",
+        "de":  "Ich konnte den Befall stoppen.\nVorerst."
+    },
+    {
+        "id":  "main/text/drama/202371808.txt",
+        "de":  "Ich erkläre euch so einfach wie\nmöglich, was los ist."
+    },
+    {
+        "id":  "main/text/drama/202371809.txt",
+        "de":  "Vor dem Schlüsselschwertkrieg konnten wir\nin der Welt, die wir Stadt des Tagesanbruchs\nnennen, über das Buch der Prophezeiungen"
+    },
+    {
+        "id":  "main/text/drama/202371810.txt",
+        "de":  "Welten aus der Zukunft besuchen."
+    },
+    {
+        "id":  "main/text/drama/202371811.txt",
+        "de":  "Es war so eine Art Pop-up-Buch."
+    },
+    {
+        "id":  "main/text/drama/202371812.txt",
+        "de":  "Es projizierte die Zukunft von Welten –"
+    },
+    {
+        "id":  "main/text/drama/202371813.txt",
+        "de":  "Welten, die zu der Zeit existierten."
+    },
+    {
+        "id":  "main/text/drama/202371814.txt",
+        "de":  "Eigentlich musste man sich nicht auf das\nBuch verlassen, um in diese Welten zu kommen,\ndenn sie waren alle über Land mit der"
+    },
+    {
+        "id":  "main/text/drama/202371815.txt",
+        "de":  "Stadt des Tagesanbruchs verbunden. Man\nhätte die gegenwärtigen Versionen dieser\nWelten besuchen können, wenn man wollte."
+    },
+    {
+        "id":  "main/text/drama/202371816.txt",
+        "de":  "Wir hätten an all diese Orte\ngehen können?"
+    },
+    {
+        "id":  "main/text/drama/202371817.txt",
+        "de":  "Na ja, so einfach wäre es\nnicht gewesen."
+    },
+    {
+        "id":  "main/text/drama/202371818.txt",
+        "de":  "Die Welt ist schließlich\nziemlich groß."
+    },
+    {
+        "id":  "main/text/drama/202371819.txt",
+        "de":  "Nach dem Schlüsselschwertkrieg brachen die\nWelten alle voneinander ab;"
+    },
+    {
+        "id":  "main/text/drama/202371820.txt",
+        "de":  "sie waren nicht mehr verbunden."
+    },
+    {
+        "id":  "main/text/drama/202371821.txt",
+        "de":  "Im Buch stand, dass das passieren würde,\ndeshalb wurden alle Welten vorsorglich\nals Daten neu erschaffen, um"
+    },
+    {
+        "id":  "main/text/drama/202371822.txt",
+        "de":  "sicherzustellen, dass die Welten und ihre\nZukunft auch ohne das Buch über eine\nvirtuelle Umgebung erreichbar bleiben."
+    },
+    {
+        "id":  "main/text/drama/202371823.txt",
+        "de":  "Kommt ihr so weit mit?"
+    },
+    {
+        "id":  "main/text/drama/202371824.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/202371825.txt",
+        "de":  "Wie vor dem Krieg haben wir Pusteblumen\ndiese Welten weiter besucht, und zwar über\ndie virtuelle Stadt des Tagesanbruchs."
+    },
+    {
+        "id":  "main/text/drama/202371826.txt",
+        "de":  "Von der realen Stadt des Tagesanbruchs\ngelangen wir in die virtuelle und von dort\nin die Welt unserer Wahl."
+    },
+    {
+        "id":  "main/text/drama/202371827.txt",
+        "de":  "Immer noch dabei?"
+    },
+    {
+        "id":  "main/text/drama/202371828.txt",
+        "de":  "I-ich glaube schon."
+    },
+    {
+        "id":  "main/text/drama/202371829.txt",
+        "de":  "Bitte, mach weiter."
+    },
+    {
+        "id":  "main/text/drama/202371830.txt",
+        "de":  "Frage:"
+    },
+    {
+        "id":  "main/text/drama/202371831.txt",
+        "de":  "Ist die Stadt des Tagesanbruchs, in der wir gerade sind ..."
+    },
+    {
+        "id":  "main/text/drama/202371832.txt",
+        "de":  "... real oder virtuell?"
+    },
+    {
+        "id":  "main/text/drama/202371833.txt",
+        "de":  "Hmm."
+    },
+    {
+        "id":  "main/text/drama/202371834.txt",
+        "de":  "Am meisten Sinn ergäbe es,\nwenn das hier die reale\nWelt wäre."
+    },
+    {
+        "id":  "main/text/drama/202371835.txt",
+        "de":  "Richtig?"
+    },
+    {
+        "id":  "main/text/drama/202371836.txt",
+        "de":  "Aber hier passieren Dinge,\ndie nicht passieren\ndürften."
+    },
+    {
+        "id":  "main/text/drama/202371837.txt",
+        "de":  "Wir sind also in der virtuellen\nWelt?"
+    },
+    {
+        "id":  "main/text/drama/202371838.txt",
+        "de":  "Ich wünschte, es wäre so eindeutig."
+    },
+    {
+        "id":  "main/text/drama/202371839.txt",
+        "de":  "Wie Ephemer sagte, das hier sollte die\nreale Welt sein ..."
+    },
+    {
+        "id":  "main/text/drama/202371840.txt",
+        "de":  "... und doch gehören diese Störungen\neindeutig zur virtuellen\nWelt."
+    },
+    {
+        "id":  "main/text/drama/202371841.txt",
+        "de":  "Was ist dann los?"
+    },
+    {
+        "id":  "main/text/drama/202371842.txt",
+        "de":  "Wisst ihr noch, dass ich anfangs erklärt\nhabe, diese Welt sei wie ein Portal zur\nZukunft von Welten, die"
+    },
+    {
+        "id":  "main/text/drama/202371843.txt",
+        "de":  "bereits existieren? Das war bis jetzt\nauch so."
+    },
+    {
+        "id":  "main/text/drama/202371844.txt",
+        "de":  "Irgendwie ist sie mit einem Ort verbunden, der in dieser Welt oder Zeit nicht existiert."
+    },
+    {
+        "id":  "main/text/drama/202371845.txt",
+        "de":  "Was? Wie!?"
+    },
+    {
+        "id":  "main/text/drama/202371846.txt",
+        "de":  "Da weißt du so viel wie ich. Ich weiß nicht,\nob das alles zum Plan gehört\noder was."
+    },
+    {
+        "id":  "main/text/drama/202371847.txt",
+        "de":  "Ich weiß nur, dass wir praktisch nichts über diesen neuen Ort wissen."
+    },
+    {
+        "id":  "main/text/drama/202371848.txt",
+        "de":  "Verstehe."
+    },
+    {
+        "id":  "main/text/drama/202371849.txt",
+        "de":  "Ich weiß auch, dass die Störungen auftraten, als wir uns mit diesem\nOrt verbunden haben."
+    },
+    {
+        "id":  "main/text/drama/202371850.txt",
+        "de":  "Die Verbindung ganz zu trennen ist\nunmöglich, aber ich konnte sie\nstabilisieren."
+    },
+    {
+        "id":  "main/text/drama/202371851.txt",
+        "de":  "Wir müssen uns umsehen, um Antworten zu bekommen."
+    },
+    {
+        "id":  "main/text/drama/202371852.txt",
+        "de":  "Wir sollen da hingehen?"
+    },
+    {
+        "id":  "main/text/drama/202371853.txt",
+        "de":  "Nur so finden wir heraus, was los ist."
+    },
+    {
+        "id":  "main/text/drama/202371854.txt",
+        "de":  "Also gut. Ich bin dabei."
+    },
+    {
+        "id":  "main/text/drama/202371855.txt",
+        "de":  "Was!?"
+    },
+    {
+        "id":  "main/text/drama/202371856.txt",
+        "de":  "Ich dachte mir, dass du das sagst, und ich\nweiß die Geste zu schätzen, aber der Anführer\nsollte bleiben, falls etwas passiert."
+    },
+    {
+        "id":  "main/text/drama/202371857.txt",
+        "de":  "Ich finde, wir sollten eine Pusteblume schicken."
+    },
+    {
+        "id":  "main/text/drama/202371858.txt",
+        "de":  "Es ist schließlich wie jede andere\nMission."
+    },
+    {
+        "id":  "main/text/drama/202371859.txt",
+        "de":  "!?"
+    },
+    {
+        "id":  "main/text/drama/202371860.txt",
+        "de":  "Aber das ist –"
+    },
+    {
+        "id":  "main/text/drama/202371861.txt",
+        "de":  "Aber das ist viel zu gefährlich!"
+    },
+    {
+        "id":  "main/text/drama/202371862.txt",
+        "de":  "Was meinst du?"
+    },
+    {
+        "id":  "main/text/drama/202371863.txt",
+        "de":  "Ich gehe."
+    },
+    {
+        "id":  "main/text/drama/202371864.txt",
+        "de":  "${PLAYER}!"
+    },
+    {
+        "id":  "main/text/drama/202371865.txt",
+        "de":  "Was!?"
+    },
+    {
+        "id":  "main/text/drama/202371866.txt",
+        "de":  "Das wird schon."
+    },
+    {
+        "id":  "main/text/drama/202371867.txt",
+        "de":  "Du musst nur die Route sichern, dann\nsollte ich sie stabilisieren können, sodass\nwir von hier aus nach Belieben"
+    },
+    {
+        "id":  "main/text/drama/202371868.txt",
+        "de":  "kommen und gehen können. So können\ndie anderen später zu dir stoßen."
+    },
+    {
+        "id":  "main/text/drama/202371869.txt",
+        "de":  "Ich sollte auch gehen."
+    },
+    {
+        "id":  "main/text/drama/202371870.txt",
+        "de":  "Aber, ${PLAYER} ..."
+    },
+    {
+        "id":  "main/text/drama/202371871.txt",
+        "de":  "Na gut. Zwei Köpfe sind sowieso besser als einer."
+    },
+    {
+        "id":  "main/text/drama/202371872.txt",
+        "de":  "Freundschaft ist etwas Schönes."
+    },
+    {
+        "id":  "main/text/drama/202371873.txt",
+        "de":  "Denkt nur daran: Kommt sofort zurück,\nwenn ihr Gefahr spürt."
+    },
+    {
+        "id":  "main/text/drama/202371874.txt",
+        "de":  "Sie ist noch instabil. Beeilt euch."
+    },
+    {
+        "id":  "main/text/drama/202371901.txt",
+        "de":  "Das sieht aber nicht aus wie\ndie anderen."
+    },
+    {
+        "id":  "main/text/drama/202371902.txt",
+        "de":  "Vielleicht sind wir schon da."
+    },
+    {
+        "id":  "main/text/drama/202371903.txt",
+        "de":  "Ack! Wo kommen die denn\nher!?"
+    },
+    {
+        "id":  "main/text/drama/202371904.txt",
+        "de":  "Wir müssen an ihnen vorbei!"
+    },
+    {
+        "id":  "main/text/drama/202372001.txt",
+        "de":  "Nicht ... du."
+    },
+    {
+        "id":  "main/text/drama/202372002.txt",
+        "de":  "Nicht schon wieder!"
+    },
+    {
+        "id":  "main/text/drama/202372003.txt",
+        "de":  "Mach dich bereit!"
+    },
+    {
+        "id":  "main/text/drama/202372101.txt",
+        "de":  "Hinterher!"
+    },
+    {
+        "id":  "main/text/drama/202372201.txt",
+        "de":  "Das muss es sein."
+    },
+    {
+        "id":  "main/text/drama/202380101.txt",
+        "de":  "Ist das ... die Welt, die wir gesucht haben?"
+    },
+    {
+        "id":  "main/text/drama/202380102.txt",
+        "de":  "Ich glaube schon. Ich frage mich,\nwohin all diese Eingänge führen."
+    },
+    {
+        "id":  "main/text/drama/202380103.txt",
+        "de":  "Sieh mal! Da drüben!"
+    },
+    {
+        "id":  "main/text/drama/202380104.txt",
+        "de":  "Moment, nicht so schnell."
+    },
+    {
+        "id":  "main/text/drama/202380105.txt",
+        "de":  "Und da drüben!"
+    },
+    {
+        "id":  "main/text/drama/202380106.txt",
+        "de":  "Wir müssen herausfinden, was die Störungen verursacht und\nwarum die Darklinge hier sind."
+    },
+    {
+        "id":  "main/text/drama/202380107.txt",
+        "de":  "Teilen wir uns auf."
+    },
+    {
+        "id":  "main/text/drama/202380108.txt",
+        "de":  "Ich übernehme die Darklinge."
+    },
+    {
+        "id":  "main/text/drama/202380109.txt",
+        "de":  "${PLAYER}, kann ich mich darauf verlassen,\ndass du die Störungen untersuchst?"
+    },
+    {
+        "id":  "main/text/drama/202390101.txt",
+        "de":  "Mist, wir haben sie verloren."
+    },
+    {
+        "id":  "main/text/drama/202390102.txt",
+        "de":  "Wir müssen sie finden und aufhalten, was auch immer sie in dieser Welt vorhaben!"
+    },
+    {
+        "id":  "main/text/drama/202390103.txt",
+        "de":  "Hier gibt es auch\nHerzlose!?"
+    },
+    {
+        "id":  "main/text/drama/202390104.txt",
+        "de":  "Du weißt wohl, was zu tun ist."
+    },
+    {
+        "id":  "main/text/drama/202390301.txt",
+        "de":  "Moment – wer bist du?"
+    },
+    {
+        "id":  "main/text/drama/202390302.txt",
+        "de":  "Ah, verstehe. Du machst einen auf Turbo!"
+    },
+    {
+        "id":  "main/text/drama/202390303.txt",
+        "de":  "Aber nicht in meinem Spiel!"
+    },
+    {
+        "id":  "main/text/drama/202390401.txt",
+        "de":  "Ralph?"
+    },
+    {
+        "id":  "main/text/drama/202390402.txt",
+        "de":  "Ralph!"
+    },
+    {
+        "id":  "main/text/drama/202390403.txt",
+        "de":  "Nein! Das kann er doch nicht\nsein, oder ...?"
+    },
+    {
+        "id":  "main/text/drama/202390404.txt",
+        "de":  "Oh nein!"
+    },
+    {
+        "id":  "main/text/drama/202390405.txt",
+        "de":  "Was glaubst du eigentlich,\nwas du da tust?"
+    },
+    {
+        "id":  "main/text/drama/202390406.txt",
+        "de":  "Du kannst nicht in unser Spiel\nkommen und so was machen."
+    },
+    {
+        "id":  "main/text/drama/202390407.txt",
+        "de":  "Ja, Ralph IST der Bösewicht,\naber wir brauchen ihn."
+    },
+    {
+        "id":  "main/text/drama/202390408.txt",
+        "de":  "Er zerstört das Gebäude, und\nich repariere es."
+    },
+    {
+        "id":  "main/text/drama/202390409.txt",
+        "de":  "Ich soll ihn besiegen. Ich – Felix!"
+    },
+    {
+        "id":  "main/text/drama/202390410.txt",
+        "de":  "Die Spieler haben nichts gemerkt, aber\npass auf! Wenn sie denken, unser Spiel ist\nkaputt, wird uns der Stecker gezogen."
+    },
+    {
+        "id":  "main/text/drama/202390411.txt",
+        "de":  "Na, ich muss mich für die Party fertig\nmachen, Freund. Bis dann!"
+    },
+    {
+        "id":  "main/text/drama/202390601.txt",
+        "de":  "Die Nettländer laden mich nie zu ihren\nPartys ein. Ich weiß, ich bin ein Bösewicht,\naber eigentlich bin ich kein „böser“ Kerl."
+    },
+    {
+        "id":  "main/text/drama/202390701.txt",
+        "de":  "Hm, keine Spur von\nStörungen."
+    },
+    {
+        "id":  "main/text/drama/202390702.txt",
+        "de":  "Aber wir können sie nicht hier\nlassen, damit sie Ärger machen."
+    },
+    {
+        "id":  "main/text/drama/202390703.txt",
+        "de":  "Hey. Erinnerst du dich an den Mann von vorhin? Ralph?"
+    },
+    {
+        "id":  "main/text/drama/202390704.txt",
+        "de":  "Wir sollten mit ihm reden. Vielleicht weiß er etwas."
+    },
+    {
+        "id":  "main/text/drama/202390705.txt",
+        "de":  "Schließlich gibt es eine Art Verbindung\nzwischen Bösewichten und Dunkelheit."
+    },
+    {
+        "id":  "main/text/drama/202390801.txt",
+        "de":  "Ooh, Feuerwerk! Wie hübsch!"
+    },
+    {
+        "id":  "main/text/drama/202390802.txt",
+        "de":  "Moment, was machen wir eigentlich?"
+    },
+    {
+        "id":  "main/text/drama/202390803.txt",
+        "de":  "Wir müssen Ralph finden!"
+    },
+    {
+        "id":  "main/text/drama/202390804.txt",
+        "de":  "Da ist er!"
+    },
+    {
+        "id":  "main/text/drama/202390805.txt",
+        "de":  "Moment, du wusstest die ganze Zeit, wo er\nist? Warum hast du nicht früher\nwas gesagt?"
+    },
+    {
+        "id":  "main/text/drama/202390806.txt",
+        "de":  "Und worauf wartest du?"
+    },
+    {
+        "id":  "main/text/drama/202390901.txt",
+        "de":  "Ich glaube nicht, dass es Zufall ist, dass du\nauf Herzlose gestoßen bist, während du\nRalph verfolgt hast."
+    },
+    {
+        "id":  "main/text/drama/202390902.txt",
+        "de":  "Er muss irgendwie mit der Dunkelheit verbunden sein."
+    },
+    {
+        "id":  "main/text/drama/202390903.txt",
+        "de":  "Jetzt bist du einfach nur\nlächerlich."
+    },
+    {
+        "id":  "main/text/drama/202390904.txt",
+        "de":  "Nur gute Kerle gewinnen Medaillen,\nund du, mein Herr, bist kein\nguter Kerl!"
+    },
+    {
+        "id":  "main/text/drama/202390905.txt",
+        "de":  "Ich könnte ein guter Kerl sein, wenn ich wollte, und ich könnte eine Medaille gewinnen!"
+    },
+    {
+        "id":  "main/text/drama/202390906.txt",
+        "de":  "Aha. Und wenn du das schaffst, komm\nwieder und rede mit uns."
+    },
+    {
+        "id":  "main/text/drama/202390907.txt",
+        "de":  "Aber das wird nie passieren, denn du bist\nnur der Bösewicht, der das Gebäude\nzerstört."
+    },
+    {
+        "id":  "main/text/drama/202390908.txt",
+        "de":  "Wisst ihr was?"
+    },
+    {
+        "id":  "main/text/drama/202390909.txt",
+        "de":  "Ich werde eine Medaille gewinnen."
+    },
+    {
+        "id":  "main/text/drama/202390910.txt",
+        "de":  "Oh ja, ich werde eine Medaille gewinnen!"
+    },
+    {
+        "id":  "main/text/drama/202390911.txt",
+        "de":  "Die glänzendste Medaille, die\ndieser Ort je gesehen hat!"
+    },
+    {
+        "id":  "main/text/drama/202390912.txt",
+        "de":  "Oh, hallo ..."
+    },
+    {
+        "id":  "main/text/drama/202390913.txt",
+        "de":  "Bist du wegen der Party hier?"
+    },
+    {
+        "id":  "main/text/drama/202390914.txt",
+        "de":  "Es ist die Party zum 30. Jubiläum unseres Spiels, Fix-It Felix, Jr."
+    },
+    {
+        "id":  "main/text/drama/202390915.txt",
+        "de":  "Zumindest war sie das, bis Ralph auftauchte\nund alles ruiniert hat, auch die\nTorte."
+    },
+    {
+        "id":  "main/text/drama/202390916.txt",
+        "de":  "Na, ich gehe besser rein und\nrepariere alles."
+    },
+    {
+        "id":  "main/text/drama/202390917.txt",
+        "de":  "Armer Ralph. Er will eine Medaille gewinnen und beweisen, dass er ein guter Kerl ist."
+    },
+    {
+        "id":  "main/text/drama/202390918.txt",
+        "de":  "Aber ich weiß nicht, wie, denn Bösewichte\nbekommen keine Medaillen."
+    },
+    {
+        "id":  "main/text/drama/202390919.txt",
+        "de":  "Die Herzlosen sind weg, aber\nich mache mir Sorgen um Ralph."
+    },
+    {
+        "id":  "main/text/drama/202390920.txt",
+        "de":  "Bleiben wir noch eine Weile\nund sehen, ob wir herausfinden,\nwas los ist."
+    },
+    {
+        "id":  "main/text/drama/202391001.txt",
+        "de":  "Sag mal, Freund, hast du Ralph gesehen?"
+    },
+    {
+        "id":  "main/text/drama/202391002.txt",
+        "de":  "Er ist verschwunden, und unser\nSpiel funktioniert nicht ohne ihn."
+    },
+    {
+        "id":  "main/text/drama/202391003.txt",
+        "de":  "Moment, sind das Freunde von dir? Tja,\nich fürchte, ihr müsst alle gehen."
+    },
+    {
+        "id":  "main/text/drama/202391004.txt",
+        "de":  "Wenn die Spieler hier Figuren bemerken,\ndie nicht zu Fix-It Felix, Jr. gehören,\ngibt es Ärger."
+    },
+    {
+        "id":  "main/text/drama/202391005.txt",
+        "de":  "Äh, ich meine, wir haben schon\nunseren eigenen Bösewicht. Aber danke\nfür den Besuch!"
+    }
+]

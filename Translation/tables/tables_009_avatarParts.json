@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/avatarParts|$[2502].name",
+        "de":  "Butler"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2503].name",
+        "de":  "Butler: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2504].name",
+        "de":  "Butler: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2505].name",
+        "de":  "Butler: Frackschöße"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2506].name",
+        "de":  "Hausmädchen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2507].name",
+        "de":  "Hausmädchen: Armbinden"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2508].name",
+        "de":  "Hausmädchen: Haube"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2509].name",
+        "de":  "Hausmädchen: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[250].name",
+        "de":  "Roter Pilot: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2510].name",
+        "de":  "Butler-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2511].name",
+        "de":  "Hausmädchen-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2512].name",
+        "de":  "Schwanenhalskessel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2513].name",
+        "de":  "Schwanenhalskessel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2514].name",
+        "de":  "Anzug mit Ziernaht"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2515].name",
+        "de":  "Anzug mit Ziernaht: Uhr"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2516].name",
+        "de":  "Anzug mit Ziernaht: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2517].name",
+        "de":  "Nadelstreifenanzug"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2518].name",
+        "de":  "Nadelstreifenanzug: Uhr"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2519].name",
+        "de":  "Nadelstreifenanzug: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[251].name",
+        "de":  "Gelber Flieger: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2520].name",
+        "de":  "Nadelstreifenanzug: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2521].name",
+        "de":  "Lockerer Pferdeschwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2522].name",
+        "de":  "Weiche Stacheln"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2523].name",
+        "de":  "Kaffee zum Mitnehmen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2524].name",
+        "de":  "Kaffee zum Mitnehmen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2525].name",
+        "de":  "Aluminiumkoffer"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2526].name",
+        "de":  "Aluminiumkoffer"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2527].name",
+        "de":  "Mitarbeiterausweis"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2528].name",
+        "de":  "Mitarbeiterausweis"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2529].name",
+        "de":  "Wecker"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[252].name",
+        "de":  "Gelber Pilot: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2530].name",
+        "de":  "Wecker"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2531].name",
+        "de":  "Funk-Headset"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2532].name",
+        "de":  "Funk-Headset"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2533].name",
+        "de":  "Toast"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2534].name",
+        "de":  "Toast"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2535].name",
+        "de":  "Brauner Papierbeutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2536].name",
+        "de":  "Brauner Papierbeutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2537].name",
+        "de":  "Baguette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2538].name",
+        "de":  "Baguette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2539].name",
+        "de":  "Hotdog"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[253].name",
+        "de":  "Blauer Flieger: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2540].name",
+        "de":  "Hotdog"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2541].name",
+        "de":  "Ukulele"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2542].name",
+        "de":  "Ukulele"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2543].name",
+        "de":  "Chirithy-Flasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2544].name",
+        "de":  "Chirithy-Flasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2545].name",
+        "de":  "Monstropolis-Goofy"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2546].name",
+        "de":  "Monstropolis-Goofy: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2547].name",
+        "de":  "Monstropolis-Goofy: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2548].name",
+        "de":  "Monstropolis-Goofy"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2549].name",
+        "de":  "Monstropolis-Goofy: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[254].name",
+        "de":  "Blauer Pilot: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2550].name",
+        "de":  "Monstropolis-Goofy: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2551].name",
+        "de":  "Monstropolis-Donald"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2552].name",
+        "de":  "Monstropolis-Donald: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2553].name",
+        "de":  "Monstropolis-Donald: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2554].name",
+        "de":  "Monstropolis-Donald: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2555].name",
+        "de":  "Monstropolis-Donald"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2556].name",
+        "de":  "Monstropolis-Donald: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2557].name",
+        "de":  "Monstropolis-Donald: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2558].name",
+        "de":  "Monstropolis-Donald: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2559].name",
+        "de":  "Donald-Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[255].name",
+        "de":  "Schwarzer Flieger: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2560].name",
+        "de":  "Donald-Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2561].name",
+        "de":  "Daisy-Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2562].name",
+        "de":  "Daisy-Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2563].name",
+        "de":  "Sommer-Donald-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2564].name",
+        "de":  "Sommer-Donald-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2565].name",
+        "de":  "Sommer-Daisy-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2566].name",
+        "de":  "Sommer-Daisy-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2567].name",
+        "de":  "Atlantica-Donald-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2568].name",
+        "de":  "Atlantica-Donald-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2569].name",
+        "de":  "Donald-Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[256].name",
+        "de":  "Schwarzer Pilot: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2570].name",
+        "de":  "Donald-Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2571].name",
+        "de":  "Daisy-Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2572].name",
+        "de":  "Daisy-Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2573].name",
+        "de":  "Donald-Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2574].name",
+        "de":  "Donald-Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2575].name",
+        "de":  "Daisy-Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2576].name",
+        "de":  "Daisy-Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2577].name",
+        "de":  "Roxas-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2578].name",
+        "de":  "Roxas-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2579].name",
+        "de":  "Roxas-Schmuck A"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[257].name",
+        "de":  "Oranger Flieger: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2580].name",
+        "de":  "Roxas-Schmuck A"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2581].name",
+        "de":  "Roxas-Schmuck B"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2582].name",
+        "de":  "Roxas-Schmuck B"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2583].name",
+        "de":  "Roxas-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2584].name",
+        "de":  "Roxas-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2585].name",
+        "de":  "Roxas-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2586].name",
+        "de":  "Roxas-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2587].name",
+        "de":  "Herzkönigin 2"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2588].name",
+        "de":  "Herzkönigin 2: Saum"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2589].name",
+        "de":  "Herzkönigin 2: Krone"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[258].name",
+        "de":  "Oranger Pilot: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2590].name",
+        "de":  "Herzkönigin 2: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2591].name",
+        "de":  "Herzkönigin 2: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2592].name",
+        "de":  "Herzkönigin 2"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2593].name",
+        "de":  "Herzkönigin 2: Krone"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2594].name",
+        "de":  "Herzkönigin 2: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2595].name",
+        "de":  "Herzkönigin 2: Ohrklemmen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2596].name",
+        "de":  "Königlicher Pony"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2597].name",
+        "de":  "Königliche Seitenzöpfe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2598].name",
+        "de":  "Naminé-Schmuck A"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2599].name",
+        "de":  "Naminé-Schmuck A"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[259].name",
+        "de":  "Funky-Afro"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[25].name",
+        "de":  "Arabische Rose"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2600].name",
+        "de":  "Naminé-Schmuck B"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2601].name",
+        "de":  "Naminé-Schmuck B"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2602].name",
+        "de":  "Naminé-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2603].name",
+        "de":  "Naminé-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2604].name",
+        "de":  "Naminé-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2605].name",
+        "de":  "Naminé-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2606].name",
+        "de":  "Naminé-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2607].name",
+        "de":  "Naminé-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2608].name",
+        "de":  "Fabergé-Ei-Rüstung"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2609].name",
+        "de":  "Fabergé-Ei-Rüstung: Saum"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[260].name",
+        "de":  "Funky-Afro \u0026 Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2610].name",
+        "de":  "Fabergé-Ei-Rüstung: Diadem"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2611].name",
+        "de":  "Fabergé-Ei-Rüstung: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2612].name",
+        "de":  "Fabergé-Ei-Kleid"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2613].name",
+        "de":  "Fabergé-Ei-Kleid: Saum"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2614].name",
+        "de":  "Fabergé-Ei-Kleid: Diadem"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2615].name",
+        "de":  "Fabergé-Ei-Kleid: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2616].name",
+        "de":  "Fabergé-Ei-Kleid: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2617].name",
+        "de":  "Fabergé-Ei-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2618].name",
+        "de":  "Fabergé-Ei-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2619].name",
+        "de":  "Fabergé-Ei-Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[261].name",
+        "de":  "Riesen-Afro"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2620].name",
+        "de":  "Fabergé-Ei-Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2621].name",
+        "de":  "Fabergé-Ei-Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2622].name",
+        "de":  "Fabergé-Ei-Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2623].name",
+        "de":  "Fabergé-Ei-Schild"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2624].name",
+        "de":  "Fabergé-Ei-Schild"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2625].name",
+        "de":  "Fabergé-Ei-Bogen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2626].name",
+        "de":  "Fabergé-Ei-Bogen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2627].name",
+        "de":  "Fabergé-Ei-Schwert"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2628].name",
+        "de":  "Fabergé-Ei-Schwert"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2629].name",
+        "de":  "Fabergé-Ei-Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[262].name",
+        "de":  "Riesen-Afro \u0026 Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2630].name",
+        "de":  "Fabergé-Ei-Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2631].name",
+        "de":  "Anubis"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2632].name",
+        "de":  "Anubis: Halsschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2633].name",
+        "de":  "Anubis: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2634].name",
+        "de":  "Anubis: Kopfschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2635].name",
+        "de":  "Anubis: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2636].name",
+        "de":  "Anubis"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2637].name",
+        "de":  "Anubis: Halsschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2638].name",
+        "de":  "Anubis: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2639].name",
+        "de":  "Anubis: Haarschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[263].name",
+        "de":  "Galaktischer Afro"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2640].name",
+        "de":  "Anubis: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2641].name",
+        "de":  "Anubis-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2642].name",
+        "de":  "Anubis-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2643].name",
+        "de":  "Kobra-Diadem"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2644].name",
+        "de":  "Kobra-Diadem"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2645].name",
+        "de":  "Goldgerahmte Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2646].name",
+        "de":  "Goldgerahmte Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2647].name",
+        "de":  "Waagen-Umhängetasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2648].name",
+        "de":  "Waagen-Umhängetasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2649].name",
+        "de":  "Goldgerahmte Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[264].name",
+        "de":  "Regenbogen-Afro \u0026 Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2650].name",
+        "de":  "Goldgerahmte Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2651].name",
+        "de":  "Anubis-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2652].name",
+        "de":  "Anubis-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2653].name",
+        "de":  "Rosa Bommelhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2654].name",
+        "de":  "Rosa Bommelhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2655].name",
+        "de":  "Blaue Bommelhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2656].name",
+        "de":  "Blaue Bommelhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2657].name",
+        "de":  "Chirithy-Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2658].name",
+        "de":  "Chirithy-Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2659].name",
+        "de":  "Marineblaue Fliegermütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[265].name",
+        "de":  "Shiki-Misaki-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2660].name",
+        "de":  "Marineblaue Fliegermütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2661].name",
+        "de":  "Beige Fliegermütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2662].name",
+        "de":  "Beige Fliegermütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2663].name",
+        "de":  "Rote Strickmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2664].name",
+        "de":  "Rote Strickmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2665].name",
+        "de":  "Lux-Muster-Strickmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2666].name",
+        "de":  "Lux-Muster-Strickmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2667].name",
+        "de":  "Festliches Gold"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2668].name",
+        "de":  "Festliches Gold: Saum"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2669].name",
+        "de":  "Festliches Gold: Halstuch"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[266].name",
+        "de":  "Mr. Mew: Kapuze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2670].name",
+        "de":  "Festliches Gold: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2671].name",
+        "de":  "Festliches Gold: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2672].name",
+        "de":  "Festliches Gold: Umhang"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2673].name",
+        "de":  "Festliches Gold"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2674].name",
+        "de":  "Festliches Gold: Brosche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2675].name",
+        "de":  "Festliches Gold: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2676].name",
+        "de":  "Festliches Gold: Kopfschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2677].name",
+        "de":  "Festliches Gold: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2678].name",
+        "de":  "Festliches-Gold-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2679].name",
+        "de":  "Festliches-Gold-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[267].name",
+        "de":  "Kürbiskopf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2680].name",
+        "de":  "Sternschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2681].name",
+        "de":  "Sternschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[2682].name",
+        "de":  "Sternenlicht-Kopfschmuck"
+    }
+]

@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/103830012.txt",
+        "de":  "Spieler nicht gefunden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830013.txt",
+        "de":  "Diesem Spieler eine Einladung senden?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830014.txt",
+        "de":  "Tritt unserer Gruppe bei!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830015.txt",
+        "de":  "Einladung gesendet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830016.txt",
+        "de":  "Spieler existiert nicht."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830018.txt",
+        "de":  "Du kannst derzeit keine weiteren\nEinladungen senden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830019.txt",
+        "de":  "Dieser Spieler hat bereits\neine Einladung erhalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830020.txt",
+        "de":  "Gib die ID des Spielers ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830021.txt",
+        "de":  "Ungültige ID."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830022.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830023.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830024.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103840001.txt",
+        "de":  "Zum Administrator befördern?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103840002.txt",
+        "de":  "Spieler ist nun Administrator."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103840003.txt",
+        "de":  "Als Administrator entfernen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103840004.txt",
+        "de":  "Spieler ist kein Administrator mehr."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103840005.txt",
+        "de":  "Spieler aus der Gruppe entfernen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103840006.txt",
+        "de":  "Spieler wurde aus der Gruppe entfernt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103840007.txt",
+        "de":  "Zum Gruppenanführer befördern?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103840008.txt",
+        "de":  "Spieler ist nun Gruppenanführer."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850001.txt",
+        "de":  "Ein Gruppen-Administrator kann Anfragen\nannehmen und ablehnen sowie\nEinladungen zurückziehen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850002.txt",
+        "de":  "Einladung zurückziehen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850003.txt",
+        "de":  "Einladung zurückgezogen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850004.txt",
+        "de":  "Anfrage annehmen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850007.txt",
+        "de":  "Deine Gruppe hat bereits die maximale Spielerzahl."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850008.txt",
+        "de":  "Anfrage angenommen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850009.txt",
+        "de":  "Diese Anfrage ablehnen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850010.txt",
+        "de":  "Anfrage abgelehnt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850011.txt",
+        "de":  "Gruppe verlassen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850012.txt",
+        "de":  "Der Anführer kann die Gruppe nicht verlassen.\nBestimme zuerst einen neuen Anführer."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850013.txt",
+        "de":  "Du hast die Gruppe verlassen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850014.txt",
+        "de":  "Du bist bereits in einer Gruppe."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850015.txt",
+        "de":  "Ein Gruppen-Administrator kann Anfragen\nannehmen und ablehnen sowie\nEinladungen zurückziehen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850016.txt",
+        "de":  "Du kannst bis zu %d Einladungen senden. Unbeantwortete Einladungen\nwerden nach %d Stunden automatisch storniert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850017.txt",
+        "de":  "Ein Gruppen-Administrator kann Anfragen\nannehmen und ablehnen sowie\nEinladungen zurückziehen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103850018.txt",
+        "de":  "Wenn du eine Gruppeneinladung erhältst,\nkannst du die Gruppeninfos ansehen und\ndie Einladung annehmen oder löschen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103860001.txt",
+        "de":  "Die Gruppe hat einen neuen Anführer!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103860002.txt",
+        "de":  "Ein neuer Spieler ist der Gruppe beigetreten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103860003.txt",
+        "de":  "Beigetreten am %02d/%02d/%04d %02d:%02d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103860004.txt",
+        "de":  "Beigetreten: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103861003.txt",
+        "de":  "${3:%02d}.${2:%02d}.${1:%4d} ${4:%02d}:${5:%02d}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870001.txt",
+        "de":  "Alle Bedingungen müssen erfüllt sein, um beizutreten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870002.txt",
+        "de":  "Ihr müsst derselben Union angehören."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870003.txt",
+        "de":  "Die Gruppe muss weniger als %d Mitglieder haben."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870004.txt",
+        "de":  "Die Aufnahme der Gruppe muss „Automatisch“ oder „Manuell“ sein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870005.txt",
+        "de":  "Du musst weniger als %d offene Anfragen haben."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870101.txt",
+        "de":  "Alle Bedingungen müssen erfüllt sein, um einzuladen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870102.txt",
+        "de":  "Ihr müsst derselben Union angehören."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870103.txt",
+        "de":  "Deine Gruppe muss weniger als %d Mitglieder haben."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870104.txt",
+        "de":  "Du musst Gruppen-Administrator sein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870105.txt",
+        "de":  "Deine Gruppe muss weniger als %d offene Einladungen haben."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870106.txt",
+        "de":  "Der Eingeladene darf in keiner Gruppe sein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870201.txt",
+        "de":  "Du kannst dieser Gruppe nicht beitreten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870202.txt",
+        "de":  "Ihr müsst derselben Union angehören."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870203.txt",
+        "de":  "Die Gruppe muss weniger als %d Mitglieder haben."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103870204.txt",
+        "de":  "Du bist bereits in einer Gruppe."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900001.txt",
+        "de":  "Monatl. Solo-Rangliste:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900002.txt",
+        "de":  "Wöchentl. Solo-Rangliste:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900003.txt",
+        "de":  "Gruppen-Rang:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900004.txt",
+        "de":  "Kolosseum-(PVE)-Rangliste:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900005.txt",
+        "de":  "Top 10"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900006.txt",
+        "de":  "Ich"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900007.txt",
+        "de":  "Gruppe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900008.txt",
+        "de":  "Monatlich"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900009.txt",
+        "de":  "Wöchentlich"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900010.txt",
+        "de":  "Belohnungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900011.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900012.txt",
+        "de":  "Letzter Monat"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900013.txt",
+        "de":  "Letzte Woche"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900014.txt",
+        "de":  "Aktueller Rang"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900015.txt",
+        "de":  "Ranglistendaten werden geladen ..."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900016.txt",
+        "de":  "Belohnung: monatl. Solo-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900017.txt",
+        "de":  "Belohnung: wöchentl. Solo-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900018.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900019.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900020.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900021.txt",
+        "de":  "Ergebnis: monatl. Solo-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900022.txt",
+        "de":  "Ergebnis: wöchentl. Solo-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900023.txt",
+        "de":  "Ergebnis: Gruppen-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900024.txt",
+        "de":  "Ergebnis: Kolosseum-(PVE)-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900025.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900026.txt",
+        "de":  "Dein Rang"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900027.txt",
+        "de":  "Du hast nicht an der Rangliste teilgenommen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900028.txt",
+        "de":  "Schließe Kolosseum-Runden ab, um an\nder Kolosseum-Rangliste teilzunehmen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900029.txt",
+        "de":  "Ranglisten-Belohnungen dieses Monats"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900030.txt",
+        "de":  "Wegen Fehlverhaltens kannst du nicht\nan den Ranglisten teilnehmen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900031.txt",
+        "de":  "Aktualisiert:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900032.txt",
+        "de":  "Nächstes Update:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900033.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900034.txt",
+        "de":  "Die Gruppe braucht mindestens 1 Lux für\ndie Teilnahme an der Gruppen-Rangliste."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900035.txt",
+        "de":  "Gruppenrang"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900036.txt",
+        "de":  "Sammle Lux, um die Belohnung zu erhalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900037.txt",
+        "de":  "Die Ranglisten sind noch nicht einsehbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900038.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900039.txt",
+        "de":  "Daten des letzten Monats werden geladen ..."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900040.txt",
+        "de":  "Daten der letzten Woche werden geladen ..."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900041.txt",
+        "de":  "Frühere Daten werden geladen ..."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900042.txt",
+        "de":  "Belohnungen: Gruppen-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900043.txt",
+        "de":  "Belohnungen: Kolosseum-(PVE)-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900044.txt",
+        "de":  "Union-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900046.txt",
+        "de":  "Platz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900047.txt",
+        "de":  "Für deinen Rang gibt es keine Belohnungen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900048.txt",
+        "de":  "Union-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900050.txt",
+        "de":  "Nicht berechtigt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900051.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900052.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900053.txt",
+        "de":  "Vorheriger Rang"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900054.txt",
+        "de":  "Derzeit läuft keine Monatsrangliste."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900055.txt",
+        "de":  "Derzeit läuft keine Wochenrangliste."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900056.txt",
+        "de":  "Derzeit läuft keine Gruppenrangliste."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900057.txt",
+        "de":  "Derzeit läuft keine Kolosseum-Rangliste."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900058.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900059.txt",
+        "de":  "Solo-Rangliste:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900060.txt",
+        "de":  "Belohnung: Solo-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900061.txt",
+        "de":  "Ergebnis: Solo-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900062.txt",
+        "de":  "Derzeit läuft keine Solo-Rangliste."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900063.txt",
+        "de":  "Solo"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900064.txt",
+        "de":  "Gruppe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900065.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900066.txt",
+        "de":  "Tritt einer Gruppe bei, um an den Gruppen-Ranglisten teilzunehmen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900067.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900068.txt",
+        "de":  "Endet in %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103900069.txt",
+        "de":  "Täglich aktual."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103901038.txt",
+        "de":  "${3:%02d}.${2:%02d}.${1:%4d} - ${6:%02d}.${5:%02d}.${4:%4d}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103901058.txt",
+        "de":  "${3:%02d}.${2:%02d}.${1:%4d} ${4:%02d}:${5:%02d}:${6:%02d}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103901065.txt",
+        "de":  "${3:%02d}.${2:%02d}.${1:%4d} ${4:%02d}:${5:%02d}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104000001.txt",
+        "de":  "Senden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104000002.txt",
+        "de":  "Seriencode eingeben."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104000006.txt",
+        "de":  "Ablaufdatum"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104000007.txt",
+        "de":  "Du hast mit einem Seriencode ein Item\nerhalten. Hole es unter „Geschenke“ ab!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104000008.txt",
+        "de":  "Seriencodes"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104000009.txt",
+        "de":  "Folgende Seriencodes sind gültig."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104000010.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104000011.txt",
+        "de":  "Keine gültigen Seriencodes vorhanden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104010001.txt",
+        "de":  "Lade mit diesem Einladungscode einen Freund in deine Gruppe ein.\nIhr erhaltet beide %d Juwelen, wenn er beitritt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104010002.txt",
+        "de":  "Einladungscode kopiert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104010003.txt",
+        "de":  "Dein Einladungscode"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104010004.txt",
+        "de":  "Du hast %d/%d-mal Juwelen erhalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104010005.txt",
+        "de":  "Kopieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104010006.txt",
+        "de":  "Du wurdest zu Kingdom Hearts Unchained χ eingeladen!\nEinladungscode: %s\nMit diesem Code erhältst du %d Juwelen.\n(Mit dem Code trittst du automatisch derselben Union und Gruppe bei wie die einladende Person.)\n\nHier herunterladen:\n・AppStore: URL\n・GooglePlay: URL"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104010007.txt",
+        "de":  "Du kannst den Einladungscode auch nutzen, wenn du keine Juwelen mehr erhältst."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104020001.txt",
+        "de":  "Mit einer Registrierung bei SQEX BRIDGE kannst du auf deine Daten zugreifen, selbst wenn:\n\n- dein Gerät kaputtgeht\n- du das Gerät wechselst\n- du auf einem anderen Gerät/OS spielst\n- du die App versehentlich löschst"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104020002.txt",
+        "de":  "Registrierungsseite öffnen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104030001.txt",
+        "de":  "Supportseite öffnen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104040001.txt",
+        "de":  "Nutzungsbed."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104040002.txt",
+        "de":  "Zahlungsdienste/Handelsgesetz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104040003.txt",
+        "de":  "Lizenz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104100003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104100004.txt",
+        "de":  "Belohnungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200001.txt",
+        "de":  "Senden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200002.txt",
+        "de":  "Sticker"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200003.txt",
+        "de":  "Löschen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200004.txt",
+        "de":  "Blockieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200005.txt",
+        "de":  "Blockierliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200006.txt",
+        "de":  "Speichern"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200007.txt",
+        "de":  "Blockierliste gespeichert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200008.txt",
+        "de":  "Melden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200009.txt",
+        "de":  "Nachricht löschen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200010.txt",
+        "de":  "Nachricht gelöscht."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200011.txt",
+        "de":  "Die Blockierliste ist leer."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200012.txt",
+        "de":  "Diesen Spieler blockieren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200013.txt",
+        "de":  "Wenn du jemanden blockierst, siehst\ndu seine Nachrichten nicht mehr."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200014.txt",
+        "de":  "Nachricht melden?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200015.txt",
+        "de":  "Kategorie"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200016.txt",
+        "de":  "Inhalt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200017.txt",
+        "de":  "Nachricht gemeldet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200018.txt",
+        "de":  "Stempel freigeschaltet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200019.txt",
+        "de":  "Löschen fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200020.txt",
+        "de":  "Spieler ist nicht in deiner Gruppe."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200021.txt",
+        "de":  "Blockieren fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200022.txt",
+        "de":  "Speichern fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200023.txt",
+        "de":  "Nachricht konnte nicht gemeldet werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200024.txt",
+        "de":  "Daten konnten nicht abgerufen werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200025.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200026.txt",
+        "de":  "Nachricht"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200027.txt",
+        "de":  "Blockiert am %02d/%02d/%04d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200028.txt",
+        "de":  "Chat-Update fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200029.txt",
+        "de":  "Senden fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200030.txt",
+        "de":  "Entblocken?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200031.txt",
+        "de":  "Max. %d Zeichen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200032.txt",
+        "de":  "Gib eine Nachricht ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200033.txt",
+        "de":  "Gib Details zur Meldung ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104200034.txt",
+        "de":  "Blockiert: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104201025.txt",
+        "de":  "${2:%02d}.${1:%02d}. ${3:%02d}:${4:%02d}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104201027.txt",
+        "de":  "${3:%02d}.${2:%02d}.${1:%04d}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104210001.txt",
+        "de":  "Obszönität oder Anstößigkeit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104210002.txt",
+        "de":  "Gefährliches Verhalten (Suizid, kriminelle Absicht usw.)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104210003.txt",
+        "de":  "Gesetzesverstoß"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104210004.txt",
+        "de":  "Verleumdung (Rufschädigung, üble Nachrede)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104210005.txt",
+        "de":  "Belästigung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104210006.txt",
+        "de":  "Werbung für unangemessene Websites"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104210007.txt",
+        "de":  "Sonstiges"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104400001.txt",
+        "de":  "Zurück zur Liste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104410002.txt",
+        "de":  "(Hinweise)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104410003.txt",
+        "de":  "Wichtig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104410004.txt",
+        "de":  "Updates"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104410005.txt",
+        "de":  "Wartung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104410006.txt",
+        "de":  "Events"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104410007.txt",
+        "de":  "Sonstiges"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104500001.txt",
+        "de":  "Täglicher Login-Bonus"
+    }
+]

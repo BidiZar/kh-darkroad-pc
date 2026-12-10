@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/darkTheater|$[81].dramaName",
+        "de":  "Nach oben"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[82].dramaName",
+        "de":  "Ein Ort zum Zurückkehren"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[83].dramaName",
+        "de":  "Lichter und Dunkelheiten"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[84].dramaName",
+        "de":  "Zwei Arten von Menschen"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[85].dramaName",
+        "de":  "Trost im Licht"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[86].dramaName",
+        "de":  "Bragis wahre Gestalt"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[87].dramaName",
+        "de":  "Kind des Schicksals"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[8].dramaName",
+        "de":  "Eine gefährliche Mission"
+    },
+    {
+        "id":  "extra_mp4/darkTheater|$[9].dramaName",
+        "de":  "Der Aufbruch"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[0].name",
+        "de":  "未入力"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[10].name",
+        "de":  "Vervollständige dein Album"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[11].name",
+        "de":  "Stell dich einem harten Gegner"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[1].name",
+        "de":  "未入力"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[2].name",
+        "de":  "未入力"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[3].name",
+        "de":  "未入力"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[4].name",
+        "de":  "未入力"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[5].name",
+        "de":  "未入力"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[6].name",
+        "de":  "未入力"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[7].name",
+        "de":  "未入力"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[8].name",
+        "de":  "未入力"
+    },
+    {
+        "id":  "extra_mp4/darkWorldStage|$[9].name",
+        "de":  "未入力"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[0].flavor",
+        "de":  "Magischer Schaden wirkt gut gegen diesen Herzlosen, der oft in Gruppen unterwegs ist. Erledige einen Schwarm schnell mit einem Flächen- oder Spezialangriff!"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[0].name",
+        "de":  "Schatten"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[10].flavor",
+        "de":  "Dieser Maulwurf ist nicht zu unterschätzen!\nEr hat mehr HP als ein Schatten und landet manchmal kritische Treffer. Achte gut auf deine HP!"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[10].name",
+        "de":  "Neugieriger Maulwurf"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[11].flavor",
+        "de":  "Dieser Gegner steigert vor seinem Angriff kurzzeitig seine Stärke. Erledige ihn mit Tempo-Medaillen im Handumdrehen!"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[11].name",
+        "de":  "Gelbe Oper"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[1].flavor",
+        "de":  "Magischer Schaden wirkt gut gegen diesen Herzlosen, der oft in Gruppen unterwegs ist. Erledige einen Schwarm schnell mit einem Flächen- oder Spezialangriff!"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[1].name",
+        "de":  "Schatten"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[2].flavor",
+        "de":  "Magischer Schaden wirkt gut gegen diesen Herzlosen, der oft in Gruppen unterwegs ist. Erledige einen Schwarm schnell mit einem Flächen- oder Spezialangriff!"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[2].name",
+        "de":  "Schatten"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[3].flavor",
+        "de":  "Kraft-Medaillen wirken am besten gegen diesen Gegner. Besiege ihn, bevor er einen starken Angriff entfesselt."
+    },
+    {
+        "id":  "extra_mp4/enemy|$[3].name",
+        "de":  "Soldat"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[4].flavor",
+        "de":  "Kraft-Medaillen wirken am besten gegen diesen Gegner. Besiege ihn, bevor er einen starken Angriff entfesselt."
+    },
+    {
+        "id":  "extra_mp4/enemy|$[4].name",
+        "de":  "Soldat"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[5].flavor",
+        "de":  "Mit hohen HP und hoher Abwehr ist\ndieser übergroße Gegner eine\nkolossale Herausforderung. Füll\nvorher deine Spezialangriffsleiste!"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[5].name",
+        "de":  "Dickwanst"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[6].flavor",
+        "de":  "Besiege dieses Mega-Monster schnell, bevor es eine Mega-Ladung Schaden austeilt!"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[6].name",
+        "de":  "Mega-Schatten"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[7].flavor",
+        "de":  "Hat hohe Stärke und Spezialangriffe mit Heilwirkung. Pack das Problem mit einer starken Offensive an der Wurzel!"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[7].name",
+        "de":  "Schreckenspflanze"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[8].flavor",
+        "de":  "Dieses Monster in glänzender Rüstung hat hohe Stärke und HP. Magie-Medaillen sind der Schlüssel zum Sieg!"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[8].name",
+        "de":  "Panzerritter"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[9].flavor",
+        "de":  "Dieser Maulwurf ist nicht zu unterschätzen!\nEr hat mehr HP als ein Schatten und landet manchmal kritische Treffer. Achte gut auf deine HP!"
+    },
+    {
+        "id":  "extra_mp4/enemy|$[9].name",
+        "de":  "Neugieriger Maulwurf"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[0].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[10].name",
+        "de":  "DEF um 1 Stufe erhöhen + Angriff"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[11].name",
+        "de":  "Mäßiger Angriff, der Glück erfordert"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[12].name",
+        "de":  "STR um 1 Stufe erhöhen"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[1].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[2].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[3].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[4].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[5].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[6].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[7].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[8].name",
+        "de":  "Mäßiger Angriff"
+    },
+    {
+        "id":  "extra_mp4/enemyAttack|$[9].name",
+        "de":  "Starker Angriff"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[0].description",
+        "de":  "Erhöht erhaltene EP leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[0].name",
+        "de":  "Sternenlicht"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[10].description",
+        "de":  "Erhöht die Bewegungsgeschwindigkeit leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[10].name",
+        "de":  "Glücksfee +12"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[11].description",
+        "de":  "Erhöht die Bewegungsgeschwindigkeit leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[11].name",
+        "de":  "Glücksfee +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[12].description",
+        "de":  "Erhöht erhaltenes Munny leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[12].name",
+        "de":  "Drei Wünsche"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[13].description",
+        "de":  "Erhöht erhaltenes Munny leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[13].name",
+        "de":  "Drei Wünsche +4"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[14].description",
+        "de":  "Erhöht erhaltenes Munny leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[14].name",
+        "de":  "Drei Wünsche +15"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[15].description",
+        "de":  "Erhöht erhaltenes Munny leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[15].name",
+        "de":  "Drei Wünsche +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[16].description",
+        "de":  "Erhöht maximale HP leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[16].name",
+        "de":  "Olympia"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[17].description",
+        "de":  "Erhöht maximale HP leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[17].name",
+        "de":  "Olympia +3"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[18].description",
+        "de":  "Erhöht maximale HP leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[18].name",
+        "de":  "Olympia +17"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[19].description",
+        "de":  "Erhöht maximale HP leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[19].name",
+        "de":  "Olympia +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[1].description",
+        "de":  "Erhöht erhaltene EP leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[1].name",
+        "de":  "Sternenlicht +4"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[20].description",
+        "de":  "sKbe_lavi"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[20].name",
+        "de":  "Göttliche Rose"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[21].description",
+        "de":  "sKbe_lavi"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[21].name",
+        "de":  "Göttliche Rose +5"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[22].description",
+        "de":  "sKbe_lavi"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[22].name",
+        "de":  "Göttliche Rose +8"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[23].description",
+        "de":  "sKbe_lavi"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[23].name",
+        "de":  "Göttliche Rose +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[24].description",
+        "de":  "sKbe_mogl"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[24].name",
+        "de":  "Mogry-Ruhm"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[25].description",
+        "de":  "sKbe_mogl"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[25].name",
+        "de":  "Mogry-Ruhm +3"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[26].description",
+        "de":  "sKbe_mogl"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[26].name",
+        "de":  "Mogry-Ruhm +6"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[27].description",
+        "de":  "sKbe_mogl"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[27].name",
+        "de":  "Mogry-Ruhm +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[28].description",
+        "de":  "sKbe_lion"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[28].name",
+        "de":  "Schlafender Löwe"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[29].description",
+        "de":  "sKbe_lion"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[29].name",
+        "de":  "Schlafender Löwe +20"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[2].description",
+        "de":  "Erhöht erhaltene EP leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[2].name",
+        "de":  "Sternenlicht +11"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[30].description",
+        "de":  "sKbe_lion"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[30].name",
+        "de":  "Schlafender Löwe +25"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[31].description",
+        "de":  "sKbe_lion"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[31].name",
+        "de":  "Schlafender Löwe +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[32].description",
+        "de":  "sKbe_fnts"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[32].name",
+        "de":  "Kontrapunkt"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[33].description",
+        "de":  "sKbe_fnts"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[33].name",
+        "de":  "Kontrapunkt +20"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[34].description",
+        "de":  "sKbe_fnts"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[34].name",
+        "de":  "Kontrapunkt +25"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[35].description",
+        "de":  "sKbe_fnts"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[35].name",
+        "de":  "Kontrapunkt +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[36].description",
+        "de":  "sKbe_crys"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[36].name",
+        "de":  "Mitternachtsschlag"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[37].description",
+        "de":  "sKbe_crys"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[37].name",
+        "de":  "Mitternachtsschlag +20"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[38].description",
+        "de":  "sKbe_crys"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[38].name",
+        "de":  "Mitternachtsschlag +25"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[39].description",
+        "de":  "sKbe_crys"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[39].name",
+        "de":  "Mitternachtsschlag +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[3].description",
+        "de":  "Erhöht erhaltene EP leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[3].name",
+        "de":  "Sternenlicht +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[40].description",
+        "de":  "Fenrir"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[40].name",
+        "de":  "Fenrir"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[41].description",
+        "de":  "Fenrir"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[41].name",
+        "de":  "Fenrir +20"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[42].description",
+        "de":  "Fenrir"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[42].name",
+        "de":  "Fenrir +25"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[43].description",
+        "de":  "Fenrir"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[43].name",
+        "de":  "Fenrir +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[44].description",
+        "de":  "Dunkelbiss"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[44].name",
+        "de":  "Dunkelbiss"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[45].description",
+        "de":  "Dunkelbiss"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[45].name",
+        "de":  "Dunkelbiss +20"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[46].description",
+        "de":  "Dunkelbiss"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[46].name",
+        "de":  "Dunkelbiss +25"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[47].description",
+        "de":  "Dunkelbiss"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[47].name",
+        "de":  "Dunkelbiss +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[48].description",
+        "de":  "Verlorener Schmerz"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[48].name",
+        "de":  "Verlorener Schmerz"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[49].description",
+        "de":  "Verlorener Schmerz"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[49].name",
+        "de":  "Verlorener Schmerz +20"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[4].description",
+        "de":  "Erhöht gesammelte Materialien leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[4].name",
+        "de":  "Schatzkammer"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[50].description",
+        "de":  "Verlorener Schmerz"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[50].name",
+        "de":  "Verlorener Schmerz +25"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[51].description",
+        "de":  "Verlorener Schmerz"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[51].name",
+        "de":  "Verlorener Schmerz +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[52].description",
+        "de":  "Feensterne"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[52].name",
+        "de":  "Feensterne"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[53].description",
+        "de":  "Feensterne"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[53].name",
+        "de":  "Feensterne +20"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[54].description",
+        "de":  "Feensterne"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[54].name",
+        "de":  "Feensterne +25"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[55].description",
+        "de":  "Feensterne"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[55].name",
+        "de":  "Feensterne +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[56].description",
+        "de":  "Diamantstaub"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[56].name",
+        "de":  "Diamantstaub"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[57].description",
+        "de":  "Diamantstaub"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[57].name",
+        "de":  "Diamantstaub +20"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[58].description",
+        "de":  "Diamantstaub"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[58].name",
+        "de":  "Diamantstaub +25"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[59].description",
+        "de":  "Diamantstaub"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[59].name",
+        "de":  "Diamantstaub +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[5].description",
+        "de":  "Erhöht gesammelte Materialien leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[5].name",
+        "de":  "Schatzkammer +5"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[60].description",
+        "de":  "Bösewicht-Brecher"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[60].name",
+        "de":  "Bösewicht-Brecher"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[61].description",
+        "de":  "Bösewicht-Brecher"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[61].name",
+        "de":  "Bösewicht-Brecher +15"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[62].description",
+        "de":  "Bösewicht-Brecher"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[62].name",
+        "de":  "Bösewicht-Brecher +31"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[63].description",
+        "de":  "Bösewicht-Brecher"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[63].name",
+        "de":  "Bösewicht-Brecher +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[6].description",
+        "de":  "Erhöht gesammelte Materialien leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[6].name",
+        "de":  "Schatzkammer +17"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[7].description",
+        "de":  "Erhöht gesammelte Materialien leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[7].name",
+        "de":  "Schatzkammer +35"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[8].description",
+        "de":  "Erhöht die Bewegungsgeschwindigkeit leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[8].name",
+        "de":  "Glücksfee"
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[9].description",
+        "de":  "Erhöht die Bewegungsgeschwindigkeit leicht."
+    },
+    {
+        "id":  "extra_mp4/keyblade|$[9].name",
+        "de":  "Glücksfee +4"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[0].explanation",
+        "de":  "Fang viele Fische und weiche dabei Gefahren aus!"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[0].name",
+        "de":  "Angelfieber"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[1].explanation",
+        "de":  "Entkomme mit Micky aus dem Zimmer des Riesen!"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[1].name",
+        "de":  "Giantland"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[2].explanation",
+        "de":  "Dreh die Rohre und lass die Eier in die Kisten fallen!"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[2].modeName",
+        "de":  "Spiel A"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[2].name",
+        "de":  "Musical Farmer"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[3].explanation",
+        "de":  "未入力"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[3].modeName",
+        "de":  "Spiel B"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[3].name",
+        "de":  "Musical Farmer"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[4].explanation",
+        "de":  "Erfülle die Essensbestellungen der Kunden!"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[4].name",
+        "de":  "The Karnival Kid"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[5].explanation",
+        "de":  "Besiege mit Micky die feindlichen Soldaten!"
+    },
+    {
+        "id":  "extra_mp4/lsiGame|$[5].name",
+        "de":  "The Barnyard Battle"
+    }
+]

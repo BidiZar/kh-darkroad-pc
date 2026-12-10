@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/avatarParts|$[1556].name",
+        "de":  "Luxord-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1557].name",
+        "de":  "Luxord-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1558].name",
+        "de":  "Marluxia-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1559].name",
+        "de":  "Marluxia-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1560].name",
+        "de":  "Pelzmantel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1561].name",
+        "de":  "Pelzmantel: Kapuze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1562].name",
+        "de":  "Pelzmantel: Beutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1563].name",
+        "de":  "Pelzmantel: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1564].name",
+        "de":  "Pelzmantel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1565].name",
+        "de":  "Pelzmantel: Kapuze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1566].name",
+        "de":  "Pelzmantel: Bommel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1567].name",
+        "de":  "Pelzmantel: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1568].name",
+        "de":  "Pegasusritter"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1569].name",
+        "de":  "Pegasusritter: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1570].name",
+        "de":  "Pegasusritter: Schweif"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1571].name",
+        "de":  "Pegasusritter: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1572].name",
+        "de":  "Pegasusritter: Schild \u0026 Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1573].name",
+        "de":  "Pegasusritter"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1574].name",
+        "de":  "Pegasusritter: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1575].name",
+        "de":  "Pegasusritter: Schweif"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1576].name",
+        "de":  "Pegasusritter: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1577].name",
+        "de":  "Pegasusritter: Schild \u0026 Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1578].name",
+        "de":  "Pegasus-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1579].name",
+        "de":  "Pegasus-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1580].name",
+        "de":  "Larxene-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1581].name",
+        "de":  "Larxene-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1582].name",
+        "de":  "Vaiana"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1583].name",
+        "de":  "Vaiana: Haarschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1584].name",
+        "de":  "Vaiana: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1585].name",
+        "de":  "Vaiana-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1586].name",
+        "de":  "Terra"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1587].name",
+        "de":  "Terra: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1588].name",
+        "de":  "Terra-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1589].name",
+        "de":  "Aqua"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1590].name",
+        "de":  "Aqua: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1591].name",
+        "de":  "Aqua: Ärmel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1592].name",
+        "de":  "Aqua-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1593].name",
+        "de":  "Gerüsteter Terra"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1594].name",
+        "de":  "Gerüsteter Terra: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1595].name",
+        "de":  "Gerüsteter Terra: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1596].name",
+        "de":  "Gerüstete Aqua"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1597].name",
+        "de":  "Gerüstete Aqua: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1598].name",
+        "de":  "Gerüstete Aqua: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1599].name",
+        "de":  "Meow Wow"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[15].name",
+        "de":  "Viktorianischer Herbst"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1600].name",
+        "de":  "Meow Wow: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1601].name",
+        "de":  "Meow Wow: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1602].name",
+        "de":  "Flowbermeow"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1603].name",
+        "de":  "Flowbermeow: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1604].name",
+        "de":  "Flowbermeow: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1605].name",
+        "de":  "Meow-Wow-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1606].name",
+        "de":  "Meow-Wow-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1607].name",
+        "de":  "Meow-Wow-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1608].name",
+        "de":  "Meow-Wow-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1609].name",
+        "de":  "Xemnas-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1610].name",
+        "de":  "Xemnas-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1611].name",
+        "de":  "Magitek-Rüstung"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1612].name",
+        "de":  "Magitek-Rüstung: Rucksack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1613].name",
+        "de":  "Magitek-Rüstung"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1614].name",
+        "de":  "Magitek-Rüstung: Rucksack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1615].name",
+        "de":  "Lann \u0026 Tama gestapelt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1616].name",
+        "de":  "Lann \u0026 Tama gestapelt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1617].name",
+        "de":  "Reynn \u0026 Serafie gestapelt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1618].name",
+        "de":  "Reynn \u0026 Serafie gestapelt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1619].name",
+        "de":  "Cowboy-Goth"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1620].name",
+        "de":  "Cowboy-Goth: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1621].name",
+        "de":  "Cowboy-Goth: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1622].name",
+        "de":  "Cowboy-Goth: Futter"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1623].name",
+        "de":  "Cowboy-Goth: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1624].name",
+        "de":  "Cowgirl-Goth"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1625].name",
+        "de":  "Cowgirl-Goth: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1626].name",
+        "de":  "Cowgirl-Goth: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1627].name",
+        "de":  "Cowgirl-Goth: Futter"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1628].name",
+        "de":  "Cowgirl-Goth: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1629].name",
+        "de":  "Xigbar-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1630].name",
+        "de":  "Xigbar-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1651].name",
+        "de":  "Frühlings-Donald"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1652].name",
+        "de":  "Frühlings-Donald: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1653].name",
+        "de":  "Frühlings-Donald: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1654].name",
+        "de":  "Frühlings-Donald: Armband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1655].name",
+        "de":  "Frühlings-Daisy"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1656].name",
+        "de":  "Frühlings-Daisy: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1657].name",
+        "de":  "Frühlings-Daisy: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1658].name",
+        "de":  "Frühlings-Daisy: Armband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1659].name",
+        "de":  "Frühlings-Donald-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1660].name",
+        "de":  "Frühlings-Daisy-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1661].name",
+        "de":  "Flauschiges Herz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1662].name",
+        "de":  "Flauschiges Herz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1663].name",
+        "de":  "Entenmaske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1664].name",
+        "de":  "Entenmaske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1665].name",
+        "de":  "Donald-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1666].name",
+        "de":  "Donald-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1667].name",
+        "de":  "Daisy-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1668].name",
+        "de":  "Daisy-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1669].name",
+        "de":  "Donald-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1670].name",
+        "de":  "Donald-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1671].name",
+        "de":  "Daisy-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1672].name",
+        "de":  "Daisy-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1673].name",
+        "de":  "Donald-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1674].name",
+        "de":  "Donald-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1675].name",
+        "de":  "Daisy-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1676].name",
+        "de":  "Daisy-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1677].name",
+        "de":  "König Micky"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1678].name",
+        "de":  "König Micky: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1679].name",
+        "de":  "König Micky: Monokel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1681].name",
+        "de":  "Königin Minnie"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1682].name",
+        "de":  "Königin Minnie: Haarreif"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1683].name",
+        "de":  "Königin Minnie: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1684].name",
+        "de":  "König-Micky-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1685].name",
+        "de":  "Königin-Minnie-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1686].name",
+        "de":  "Königlicher Ritter"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1687].name",
+        "de":  "Königlicher Ritter: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1688].name",
+        "de":  "Königlicher Ritter: Umhang"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1689].name",
+        "de":  "Königlicher Ritter: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1690].name",
+        "de":  "Königlicher Ritter"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1691].name",
+        "de":  "Königlicher Ritter: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1692].name",
+        "de":  "Königlicher Ritter: Umhang"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1693].name",
+        "de":  "Königlicher Ritter: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1694].name",
+        "de":  "Xaldin-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1695].name",
+        "de":  "Xaldin-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1696].name",
+        "de":  "Mogry-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1697].name",
+        "de":  "Mogry-Schmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1698].name",
+        "de":  "Mogry-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1699].name",
+        "de":  "Mogry-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[16].name",
+        "de":  "Erfahrener Entdecker"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1700].name",
+        "de":  "Mogry-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1701].name",
+        "de":  "Mogry-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1702].name",
+        "de":  "Vexen-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1703].name",
+        "de":  "Vexen-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1704].name",
+        "de":  "Lexaeus-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1705].name",
+        "de":  "Lexaeus-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1706].name",
+        "de":  "Micky Tsum \u0026 Freunde"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1707].name",
+        "de":  "Micky Tsum \u0026 Freunde"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1708].name",
+        "de":  "Grinsekatze-Tsum-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1709].name",
+        "de":  "Grinsekatze-Tsum-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1710].name",
+        "de":  "Dumbo-Tsum-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1711].name",
+        "de":  "Dumbo-Tsum-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1712].name",
+        "de":  "Pluto-Tsum-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1713].name",
+        "de":  "Pluto-Tsum-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1714].name",
+        "de":  "Chip-\u0026-Chap-Tsum-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1715].name",
+        "de":  "Chip-\u0026-Chap-Tsum-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1716].name",
+        "de":  "Puuh-\u0026-Ferkel-Tsum-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1717].name",
+        "de":  "Puuh-\u0026-Ferkel-Tsum-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1718].name",
+        "de":  "Kronenrüstung"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1719].name",
+        "de":  "Kronenrüstung: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1720].name",
+        "de":  "Kronenrüstung: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1721].name",
+        "de":  "Kronenrüstung: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1722].name",
+        "de":  "Kronenrüstung"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1723].name",
+        "de":  "Kronenrüstung: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1724].name",
+        "de":  "Kronenrüstung: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1725].name",
+        "de":  "Kronenrüstung: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1726].name",
+        "de":  "Neues Biest"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1727].name",
+        "de":  "Neues Biest: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1728].name",
+        "de":  "Neues Biest: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1729].name",
+        "de":  "Neues Biest: Hörner"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1730].name",
+        "de":  "Neues Biest: Hörner"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1731].name",
+        "de":  "Neue Belle"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1732].name",
+        "de":  "Neue Belle: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1733].name",
+        "de":  "Neues-Biest-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1734].name",
+        "de":  "Neue-Belle-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1735].name",
+        "de":  "Zauberspiegel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1736].name",
+        "de":  "Zauberspiegel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1737].name",
+        "de":  "Belles Buch"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1738].name",
+        "de":  "Belles Buch"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1739].name",
+        "de":  "Starker Krieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1740].name",
+        "de":  "Starker Krieger: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1741].name",
+        "de":  "Starker Krieger: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1742].name",
+        "de":  "Starker Krieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1743].name",
+        "de":  "Starker Krieger: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1744].name",
+        "de":  "Starker Krieger: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1745].name",
+        "de":  "Soldatenzopf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1746].name",
+        "de":  "Soldatenzopf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1747].name",
+        "de":  "Drachen-Malefiz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1748].name",
+        "de":  "Drachen-Malefiz: Klauen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1749].name",
+        "de":  "Drachen-Malefiz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1750].name",
+        "de":  "Drachen-Malefiz: Klauen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1751].name",
+        "de":  "Drachen-Malefiz-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1752].name",
+        "de":  "Drachen-Malefiz-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1753].name",
+        "de":  "Drachen-Malefiz-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1754].name",
+        "de":  "Drachen-Malefiz-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1755].name",
+        "de":  "Drachen-Malefiz-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1756].name",
+        "de":  "Drachen-Malefiz-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1757].name",
+        "de":  "Drachen-Malefiz-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1758].name",
+        "de":  "Drachen-Malefiz-Kuscheltier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1759].name",
+        "de":  "Zexion-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1760].name",
+        "de":  "Zexion-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1761].name",
+        "de":  "Jack Sparrow"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1762].name",
+        "de":  "Jack Sparrow: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1763].name",
+        "de":  "Jack Sparrow: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1764].name",
+        "de":  "Carina Smyth"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1765].name",
+        "de":  "Carina Smyth: Buch"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1766].name",
+        "de":  "Jack-Sparrow-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1767].name",
+        "de":  "Carina-Smyth-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1768].name",
+        "de":  "Herkules"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1769].name",
+        "de":  "Herkules: Armbänder"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1770].name",
+        "de":  "Herkules: Umhang"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1771].name",
+        "de":  "Megara"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1772].name",
+        "de":  "Megara: Blume"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1773].name",
+        "de":  "Megara: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1774].name",
+        "de":  "Herkules-Stil"
+    }
+]

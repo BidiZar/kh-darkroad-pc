@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/avatarParts|$[69].name",
+        "de":  "Feuer-Samurai"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[6].name",
+        "de":  "Cool Schwarz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[700].name",
+        "de":  "Süßer Baron: Krone"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[701].name",
+        "de":  "Süße Baronin: Diadem"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[702].name",
+        "de":  "Süßer Prinz: Krone"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[703].name",
+        "de":  "Süße Prinzessin: Diadem"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[704].name",
+        "de":  "Der Prinz: Königlicher Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[705].name",
+        "de":  "Schneewittchen: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[706].name",
+        "de":  "Klassenfahrt: Stirnband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[707].name",
+        "de":  "Klassenfahrt: Stirnband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[708].name",
+        "de":  "Spielkarte: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[709].name",
+        "de":  "Alice in Schwarz: Haarreif"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[70].name",
+        "de":  "Wasser-Samurai"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[710].name",
+        "de":  "Schokoladentorte: Chapeau"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[711].name",
+        "de":  "Schokoladentorte: Chapeau"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[712].name",
+        "de":  "Erdbeer-Sahnetorte: Chapeau"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[713].name",
+        "de":  "Erdbeer-Sahnetorte: Chapeau"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[714].name",
+        "de":  "Winnie Puuh: Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[715].name",
+        "de":  "Winnie Puuh: Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[716].name",
+        "de":  "Haus des Weißen Kaninchens"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[717].name",
+        "de":  "Haus des Weißen Kaninchens"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[718].name",
+        "de":  "Grinsekatze: Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[719].name",
+        "de":  "Grinsekatze: Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[71].name",
+        "de":  "Wasser-Samurai"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[720].name",
+        "de":  "Papier-Kabuto"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[721].name",
+        "de":  "Papier-Kabuto"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[722].name",
+        "de":  "Karpfen-Kabuto"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[723].name",
+        "de":  "Karpfen-Kabuto"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[724].name",
+        "de":  "Klassensprecher: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[725].name",
+        "de":  "Klassensprecher: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[726].name",
+        "de":  "Karpfen-Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[727].name",
+        "de":  "Karpfen-Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[728].name",
+        "de":  "Karpfen-Schutzbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[729].name",
+        "de":  "Karpfen-Schutzbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[72].name",
+        "de":  "KH Riku"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[730].name",
+        "de":  "Süße Prinzessin: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[731].name",
+        "de":  "Ninja: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[732].name",
+        "de":  "Kunoichi: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[733].name",
+        "de":  "Maske des Raben"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[734].name",
+        "de":  "Maske des Nebels"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[735].name",
+        "de":  "Alice in Schwarz: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[736].name",
+        "de":  "Sporttaschenriemen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[737].name",
+        "de":  "Sporttaschenriemen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[738].name",
+        "de":  "Klassenfahrt: Tasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[739].name",
+        "de":  "Klassenfahrt: Tasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[73].name",
+        "de":  "KH Riku"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[740].name",
+        "de":  "Hinterlistige Herzogin: Pelz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[741].name",
+        "de":  "Hinterlistige Lady: Halsband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[742].name",
+        "de":  "Süße Baronin: Halsband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[743].name",
+        "de":  "Süße Prinzessin: Halsband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[744].name",
+        "de":  "Der Prinz: Apfel-Halstuch"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[745].name",
+        "de":  "Schneewittchen: Apfelbrosche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[746].name",
+        "de":  "Schal des Raben"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[747].name",
+        "de":  "Schal des Nebels"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[748].name",
+        "de":  "Hinterlistiger Herzog: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[749].name",
+        "de":  "Hinterlistige Herzogin: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[74].name",
+        "de":  "KH 3D Riku"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[750].name",
+        "de":  "Hinterlistiger Gentleman: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[751].name",
+        "de":  "Hinterlistige Lady: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[752].name",
+        "de":  "Sportass: Strickjacke"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[753].name",
+        "de":  "Sportass: Strickjacke"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[754].name",
+        "de":  "Spielkarte: Umhang"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[755].name",
+        "de":  "Alice in Schwarz: Band"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[756].name",
+        "de":  "Konditor: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[757].name",
+        "de":  "Konditor: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[758].name",
+        "de":  "Konditorin: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[759].name",
+        "de":  "Konditorin: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[75].name",
+        "de":  "KH 3D Riku"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[760].name",
+        "de":  "Hinterlistiger Herzog: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[761].name",
+        "de":  "Hinterlistige Herzogin: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[762].name",
+        "de":  "Hinterlistiger Gentleman: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[763].name",
+        "de":  "Hinterlistige Lady: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[764].name",
+        "de":  "Amor: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[765].name",
+        "de":  "Amor: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[766].name",
+        "de":  "Cherub: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[767].name",
+        "de":  "Cherub: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[768].name",
+        "de":  "Süßer Prinz: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[769].name",
+        "de":  "Der Prinz: Königlicher Umhang"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[76].name",
+        "de":  "Weiße Hortensie"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[770].name",
+        "de":  "Schneewittchen: Umhang"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[771].name",
+        "de":  "Sporttasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[772].name",
+        "de":  "Sporttasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[773].name",
+        "de":  "Spielzeug-Katana"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[774].name",
+        "de":  "Spielzeug-Katana"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[775].name",
+        "de":  "Spielzeug-Katana des Raben"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[776].name",
+        "de":  "Spielzeug-Katana des Nebels"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[777].name",
+        "de":  "Konditor: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[778].name",
+        "de":  "Konditor: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[779].name",
+        "de":  "Konditorin: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[77].name",
+        "de":  "Himmelblaue Hortensie"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[780].name",
+        "de":  "Konditorin: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[781].name",
+        "de":  "Hinterlistige Herzogin: Schleifenmanschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[782].name",
+        "de":  "Hinterlistige Lady: Schleifenmanschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[783].name",
+        "de":  "Amor: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[784].name",
+        "de":  "Cherub: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[785].name",
+        "de":  "Süßer Baron: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[786].name",
+        "de":  "Süße Baronin: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[787].name",
+        "de":  "Süßer Prinz: Saum"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[788].name",
+        "de":  "Süße Prinzessin: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[789].name",
+        "de":  "Der Prinz: Königliche Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[78].name",
+        "de":  "Schwarze Hortensie"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[790].name",
+        "de":  "Schneewittchen: Bänder"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[791].name",
+        "de":  "Sportarmband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[792].name",
+        "de":  "Sportarmband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[793].name",
+        "de":  "Ninja: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[794].name",
+        "de":  "Kunoichi: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[795].name",
+        "de":  "Panzerhandschuhe des Raben"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[796].name",
+        "de":  "Panzerhandschuhe des Nebels"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[797].name",
+        "de":  "Spielkarte: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[798].name",
+        "de":  "Alice in Schwarz: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[799].name",
+        "de":  "Hasentrompeter"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[79].name",
+        "de":  "Rosa Hortensie"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[7].name",
+        "de":  "Cool Rot"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[800].name",
+        "de":  "Hasentrompeter"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[801].name",
+        "de":  "Herzkönig"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[802].name",
+        "de":  "Herzkönigin"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[803].name",
+        "de":  "Hortensien-Junge"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[804].name",
+        "de":  "Hortensien-Mädchen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[805].name",
+        "de":  "Hortensien-Schuluniform"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[806].name",
+        "de":  "Hortensien-Gala"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[807].name",
+        "de":  "KH II Roxas"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[808].name",
+        "de":  "KH II Naminé"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[809].name",
+        "de":  "Mogry"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[80].name",
+        "de":  "KH II König Micky"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[810].name",
+        "de":  "Mogry"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[811].name",
+        "de":  "Goofy"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[812].name",
+        "de":  "Goofy"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[813].name",
+        "de":  "Badeshorts"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[814].name",
+        "de":  "Badeanzug"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[815].name",
+        "de":  "Sommer-Micky"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[816].name",
+        "de":  "Sommer-Minnie"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[817].name",
+        "de":  "Donald"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[818].name",
+        "de":  "Donald"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[819].name",
+        "de":  "KH Cloud"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[81].name",
+        "de":  "KH II König Micky"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[820].name",
+        "de":  "KH Yuffie"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[821].name",
+        "de":  "Hades"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[822].name",
+        "de":  "Hades"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[823].name",
+        "de":  "Herzkönig: Krone"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[824].name",
+        "de":  "Herzkönigin: Krone"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[825].name",
+        "de":  "Hortensien-Junge: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[826].name",
+        "de":  "Hortensien-Mädchen: Kopfschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[827].name",
+        "de":  "Hortensien-Schuluniform: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[828].name",
+        "de":  "Hortensien-Gala: Krone"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[829].name",
+        "de":  "Goofy: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[82].name",
+        "de":  "KH CoM König Micky"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[830].name",
+        "de":  "Goofy: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[831].name",
+        "de":  "Kappe \u0026 Schutzbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[832].name",
+        "de":  "Kappe \u0026 Schutzbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[833].name",
+        "de":  "Sommer-Micky: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[834].name",
+        "de":  "Sommer-Minnie: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[835].name",
+        "de":  "Donald: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[836].name",
+        "de":  "Donald: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[837].name",
+        "de":  "Weißer Blumenkranz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[838].name",
+        "de":  "Grüne Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[839].name",
+        "de":  "Grüne Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[83].name",
+        "de":  "KH CoM König Micky"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[840].name",
+        "de":  "Sternenlicht-Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[841].name",
+        "de":  "Sternenlicht-Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[842].name",
+        "de":  "Gelbe Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[843].name",
+        "de":  "Gelbe Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[844].name",
+        "de":  "Schatzkammer-Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[845].name",
+        "de":  "Schatzkammer-Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[846].name",
+        "de":  "Lila Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[847].name",
+        "de":  "Lila Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[848].name",
+        "de":  "Glücksfee-Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[849].name",
+        "de":  "Glücksfee-Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[84].name",
+        "de":  "KH Chip"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[850].name",
+        "de":  "Rosa Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[851].name",
+        "de":  "Rosa Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[852].name",
+        "de":  "Drei-Wünsche-Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[853].name",
+        "de":  "Drei-Wünsche-Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[854].name",
+        "de":  "Blaue Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[855].name",
+        "de":  "Blaue Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[856].name",
+        "de":  "Olympia-Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[857].name",
+        "de":  "Olympia-Froschmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[858].name",
+        "de":  "Mogry: Haarreif"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[859].name",
+        "de":  "Mogry: Haarreif"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[85].name",
+        "de":  "KH Chip"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[860].name",
+        "de":  "Goofy: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[861].name",
+        "de":  "Goofy: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[862].name",
+        "de":  "Ananas-Haarreif"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[863].name",
+        "de":  "Ananas-Haarreif"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[864].name",
+        "de":  "Hibiskus-Haarschmuckstück"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[865].name",
+        "de":  "Hibiskus-Haarschmuckstück"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[866].name",
+        "de":  "Donald: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[867].name",
+        "de":  "Donald: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[868].name",
+        "de":  "Pech: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[869].name",
+        "de":  "Pech: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[86].name",
+        "de":  "KH Chap"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[870].name",
+        "de":  "Schwefel: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[871].name",
+        "de":  "Schwefel: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[872].name",
+        "de":  "Hasentrompeter: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[873].name",
+        "de":  "Hasentrompeter: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[874].name",
+        "de":  "Herzkönig: Schnurrbart"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[875].name",
+        "de":  "Hortensien-Schuluniform: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[876].name",
+        "de":  "Sommer-Micky: Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[877].name",
+        "de":  "Sommer-Minnie: Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[878].name",
+        "de":  "Herzförmige Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[879].name",
+        "de":  "Herzkönigin: Ohrringe"
+    }
+]

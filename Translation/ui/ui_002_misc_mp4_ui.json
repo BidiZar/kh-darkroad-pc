@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/100620049.txt",
+        "de":  "Spiele eine Story-Quest. Wähle unten eine Quest aus, um zu beginnen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620050.txt",
+        "de":  "Spezial-Quests bringen Items zum Verbessern von Schlüsselschwertern, Medaillen und mehr!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620051.txt",
+        "de":  "Wähle ein Event. Jedes Event bietet andere Belohnungen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620052.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620053.txt",
+        "de":  "Deine Punkte-Rangliste."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620054.txt",
+        "de":  "Items, die du mit einer hohen Punktzahl erhalten kannst."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620055.txt",
+        "de":  "Im Profi-Modus sind Spezialangriffe begrenzt und jede Quest hat ein festes Schlüsselschwert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620056.txt",
+        "de":  "Vervollständige die Tafeln, solange das Event läuft! Alle Spezial-Münzen verfallen am Eventende."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620057.txt",
+        "de":  "Ranglisten-Belohnungen ansehen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620058.txt",
+        "de":  "Schalte mit VIP-Münzen Felder auf der Tafel frei."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620059.txt",
+        "de":  "Wähle eine Kategorie: Story, Spezial (Ausrüstung verbessern), Events (zeitlich begrenzt), Union Cross (Mehrspieler), Kolosseum (PVE) (teste deine Stärke) und Kolosseum (PVP) (kämpfe gegen Spieler)."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620060.txt",
+        "de":  "Bestreite Quests mit anderen Spielern deiner Union. Erfülle Missionen während der Quests für verschiedene Belohnungen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620061.txt",
+        "de":  "Spieler, mit denen du kürzlich unterwegs warst. Ihr könnt euch gegenseitig in eure Gruppen einladen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620062.txt",
+        "de":  "Vervollständige die Tafeln, solange das Event läuft! Alle Cross-Münzen verfallen am Eventende."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620063.txt",
+        "de":  "Geschichten abgeschlossener Quests ansehen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620064.txt",
+        "de":  "Vervollständige die Tafeln, solange das Event läuft! Alle Missions-Münzen verfallen am Eventende."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620065.txt",
+        "de":  "Schalte mit befristeten VIP-Münzen Felder frei. Sie verfallen alle am Eventende."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620066.txt",
+        "de":  "Rüste ein vorgegebenes Schlüsselschwert aus und kämpfe gegen andere Spieler. Besiege Höherplatzierte, um mit ihnen zu tauschen. Sammle Punkte für Belohnungen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620067.txt",
+        "de":  "Rüste Medaillen für dein Kolosseum-(PVP)-Schwert aus."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620068.txt",
+        "de":  "Deine Rangliste und dein Fortschritt im Kolosseum (PVP)."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620069.txt",
+        "de":  "Belohnungen für gesammelte Punkte ansehen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000002.txt",
+        "de":  "News"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000003.txt",
+        "de":  "Spielerinfo"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000004.txt",
+        "de":  "Gruppe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000005.txt",
+        "de":  "Album"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000007.txt",
+        "de":  "Hilfe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000008.txt",
+        "de":  "Optionen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000009.txt",
+        "de":  "Seriencodes"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000011.txt",
+        "de":  "Datentransfer"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000012.txt",
+        "de":  "Anfragen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000013.txt",
+        "de":  "Rechtliches"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000014.txt",
+        "de":  "Credits"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000015.txt",
+        "de":  "Chat"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000016.txt",
+        "de":  "Union wechseln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000017.txt",
+        "de":  "Fortschritt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000018.txt",
+        "de":  "Gesamtstärke"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000019.txt",
+        "de":  "Wöchentl. Lux-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000020.txt",
+        "de":  "Monatl. Lux-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000021.txt",
+        "de":  "Gruppensuche"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000022.txt",
+        "de":  "Tritt einer Gruppe bei und\nfinde neue Freunde!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000023.txt",
+        "de":  "Tritt einer Gruppe bei für Juwelen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000024.txt",
+        "de":  "1 AP auffüllen:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000025.txt",
+        "de":  "Alle heilen:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000026.txt",
+        "de":  "Quest"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000027.txt",
+        "de":  "Du musst in einer Gruppe sein,\num den Chat zu nutzen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000028.txt",
+        "de":  "Geschenke"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000029.txt",
+        "de":  "Avatar-Link"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000030.txt",
+        "de":  "Eröffnungsfilm"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000031.txt",
+        "de":  "Eigene Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000032.txt",
+        "de":  "Hilfeanfrage"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000033.txt",
+        "de":  "Avatar-Tafeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000034.txt",
+        "de":  "Event"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000035.txt",
+        "de":  "Kolosseum"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000036.txt",
+        "de":  "Album"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000037.txt",
+        "de":  "Freunde einladen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000038.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000039.txt",
+        "de":  "Quest %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000040.txt",
+        "de":  "Lux-Boost"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000042.txt",
+        "de":  "%d%% Lux-Boost!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000044.txt",
+        "de":  "Anfragen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000045.txt",
+        "de":  "Einladungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000046.txt",
+        "de":  "Theater"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101000047.txt",
+        "de":  "Statistik"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101003041.txt",
+        "de":  "Gruppenmitglieder erhalten ${2:%d}% mehr Lux\nfür die nächsten ${1:%d} Minuten.\n\n\u003cimportant\u003eDer Button wird um Mitternacht zurückgesetzt.\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101100004.txt",
+        "de":  "Medaillen verkaufen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101100006.txt",
+        "de":  "Materialien verkaufen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101100010.txt",
+        "de":  "Keine Medaillen verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101100011.txt",
+        "de":  "Keine Materialien verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200003.txt",
+        "de":  "Optimieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200006.txt",
+        "de":  "LV"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200007.txt",
+        "de":  "STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200008.txt",
+        "de":  "DEF"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200009.txt",
+        "de":  "Kosten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200014.txt",
+        "de":  "Medaillen tauschen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200015.txt",
+        "de":  "Schwert LV UP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200019.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200020.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200021.txt",
+        "de":  "Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200022.txt",
+        "de":  "Überschreitet die Ausrüstungs-\nkosten von %s."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200023.txt",
+        "de":  "Keine Medaillen in %s."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200024.txt",
+        "de":  "Freischalten +%d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200025.txt",
+        "de":  "Diese Medaille teilen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200026.txt",
+        "de":  "Freunde können sich diese Medaille\nnun für Quests ausleihen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200027.txt",
+        "de":  "Medaillenliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200028.txt",
+        "de":  "Info"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200029.txt",
+        "de":  "Teilen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200030.txt",
+        "de":  "Die Ausrüstungskosten werden überschritten.\nTrotzdem fortfahren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200031.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200032.txt",
+        "de":  "Gesamt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200033.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200034.txt",
+        "de":  "Gesperrt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200035.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200036.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200037.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200040.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200041.txt",
+        "de":  "Benötigt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200042.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200044.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200045.txt",
+        "de":  "Diese Medaille teilen?\n\n\u003cimportant\u003eDie Musik im Home-Bildschirm ändert sich.\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200046.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200047.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200048.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200049.txt",
+        "de":  "Überschreitet die Ausrüstungskosten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101200050.txt",
+        "de":  "Plätze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101210001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101210002.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101210003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101210004.txt",
+        "de":  "Ausgerüstet"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101210005.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101210006.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101210007.txt",
+        "de":  "LV %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101210008.txt",
+        "de":  "Kosten: %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101210009.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101210010.txt",
+        "de":  "Nebenplatz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101210011.txt",
+        "de":  "PVP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300001.txt",
+        "de":  "Level Up"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300002.txt",
+        "de":  "EXP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300003.txt",
+        "de":  "Nächstes LV"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300004.txt",
+        "de":  "Spezialangriff"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300014.txt",
+        "de":  "Fusionieren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300020.txt",
+        "de":  "Skill ersetzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300021.txt",
+        "de":  "Erfolgsrate %d%%"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300023.txt",
+        "de":  "Enthält Medaillen mit Fähigkeiten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300024.txt",
+        "de":  "Enthält Medaillen mit anderen Fähigkeiten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300025.txt",
+        "de":  "Enthält wirkungslose Medaillen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300026.txt",
+        "de":  "Versuchen, dieser Medaille\n\u003cimportant\u003e%s\u003c/important\u003e zu verleihen?\n\nErfolgsrate: \u003cimportant\u003e%d%%\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300027.txt",
+        "de":  "\u003cimportant\u003e%s\u003c/important\u003e mit\n\u003cimportant\u003e%s\u003c/important\u003e überschreiben?\n\nErfolgsrate: \u003cimportant\u003e%d%%\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300028.txt",
+        "de":  "Skill ersetzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300029.txt",
+        "de":  "Enthält Medaillen mit verstärkten Spezialangriffen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300030.txt",
+        "de":  "Enthält Medaillen mit Werte-Boosts."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300031.txt",
+        "de":  "„Skill ersetzen“ ist AUS. Skills gehen verloren!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300032.txt",
+        "de":  "Fähigkeiten der Material-Medaillen gehen verloren."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300033.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300034.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300035.txt",
+        "de":  "Spezialangriffsbonus von\n\u003cimportant\u003e+%d%%\u003c/important\u003e erhöhen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300036.txt",
+        "de":  "Bonusbereich: \u003cimportant\u003e+%d - %d%%\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300037.txt",
+        "de":  "Der aktuelle Bonus (%) sinkt nicht."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300038.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300039.txt",
+        "de":  "LV"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300040.txt",
+        "de":  "EXP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300041.txt",
+        "de":  "STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300042.txt",
+        "de":  "DEF"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300043.txt",
+        "de":  "+STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300044.txt",
+        "de":  "+DEF"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300045.txt",
+        "de":  "KOSTEN"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300046.txt",
+        "de":  "Spezialangriff"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300047.txt",
+        "de":  "Spezialangriffsbonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300048.txt",
+        "de":  "Skill ersetzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300049.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300050.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300051.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300052.txt",
+        "de":  "Fehler"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300053.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300054.txt",
+        "de":  "Bonusbereich:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300055.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300056.txt",
+        "de":  "Neuer Bonusbereich"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300057.txt",
+        "de":  "Plätze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300064.txt",
+        "de":  "Fusioniere gleiche Medaillen für\neinen Spezialangriffs-Boost!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101300065.txt",
+        "de":  "Fusioniere noch eine gleiche Medaille\nfür den Spezialangriffsbonus!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101302058.txt",
+        "de":  "Spezialangriffsbonus von\n%s freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101302059.txt",
+        "de":  "Spezialangriffsbonus von\n%s maximiert!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310001.txt",
+        "de":  "Eigenschaft"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310002.txt",
+        "de":  "Eigenschaft"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310003.txt",
+        "de":  "Wähle eine Eigenschaft zum Ersetzen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310004.txt",
+        "de":  "Skip"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310007.txt",
+        "de":  "Eigenschaft"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310008.txt",
+        "de":  "Keine Änderung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310009.txt",
+        "de":  "Eigenschaften"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310010.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310011.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310012.txt",
+        "de":  "Einige Eigenschaften sind nicht gesetzt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310013.txt",
+        "de":  "Keine Eigenschaften."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310014.txt",
+        "de":  "Nur eine Eigenschaft gleichzeitig möglich."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310015.txt",
+        "de":  "${1:#Platz:#Plätze} %d%s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101310016.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101312006.txt",
+        "de":  "\u003cimportant\u003e%s\u003c/important\u003e\ngeht verloren. OK?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101313005.txt",
+        "de":  "\u003cimportant\u003e%s\u003c/important\u003e durch\n\u003cimportant\u003e%s\u003c/important\u003e ersetzen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101320001.txt",
+        "de":  "Max. Leisten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101320002.txt",
+        "de":  "Max. HP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101320003.txt",
+        "de":  "Giftresistenz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101320004.txt",
+        "de":  "Lähmungsresistenz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101320005.txt",
+        "de":  "Schlaf-Res."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101320006.txt",
+        "de":  "DEF gg. Bodengegner"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101320007.txt",
+        "de":  "DEF gg. Luftgegner"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101320008.txt",
+        "de":  "Schaden in Raids"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101320009.txt",
+        "de":  "Extra-Angriff"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101320010.txt",
+        "de":  "STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101320011.txt",
+        "de":  "DEF"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101400001.txt",
+        "de":  "Entwickeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101400002.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101400003.txt",
+        "de":  "Diese Medaille entwickeln?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101400004.txt",
+        "de":  "Die Medaille muss auf max. Level sein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101400005.txt",
+        "de":  "Dir fehlen die benötigten Medaillen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101400007.txt",
+        "de":  "Das Fähigkeitslevel wird übernommen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101400008.txt",
+        "de":  "Enthält"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101400009.txt",
+        "de":  "Medaillen oder höher."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101500002.txt",
+        "de":  "${1:%d :#Medaille:#Medaillen} verkaufen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101500003.txt",
+        "de":  "Verkauft für:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101500004.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101500005.txt",
+        "de":  "Besitz"
+    }
+]

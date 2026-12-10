@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/102600056.txt",
+        "de":  "Speicher erweitern"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600057.txt",
+        "de":  "Vergünstigtes\n3.000-Juwelen-Paket!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600058.txt",
+        "de":  "Skip-Ticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600059.txt",
+        "de":  "Skip-Ticket+ x %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600060.txt",
+        "de":  "Du hast ${1:%d :#Skip-Ticket:#Skip-Tickets} erhalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600062.txt",
+        "de":  "Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600063.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600065.txt",
+        "de":  "Skip-Ticket+"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600066.txt",
+        "de":  "VIP-Münze x %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600067.txt",
+        "de":  "Details"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600068.txt",
+        "de":  "Chancen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600071.txt",
+        "de":  "Gekauft"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600072.txt",
+        "de":  "Gekaufte Juwelen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600073.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600075.txt",
+        "de":  "Gekaufte Juwelen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600106.txt",
+        "de":  "%d Juwelen für 1 Medaille!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600107.txt",
+        "de":  "%d Juwelen für %d Medaillen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102601006.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102601007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102601069.txt",
+        "de":  "${1:%d} gekaufte Juwelen für\n1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102601070.txt",
+        "de":  "${1:%d} gekaufte Juwelen für\n${2:%d :#Medaille:#Medaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102601206.txt",
+        "de":  "${1:%d} Juwelen für\n1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102601207.txt",
+        "de":  "${1:%d :#Juwel:#Juwelen} für\n${2:%d :#Medaille:#Medaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102601306.txt",
+        "de":  "${1:%d} Medaille\ngratis!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102601307.txt",
+        "de":  "${1:%d} Medaillen\ngratis!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102602049.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eJuwel:#\u003c/important\u003eJuwelen}\nfür ${2:%d :#Medaille:#Medaillen} ausgeben?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102602060.txt",
+        "de":  "Du hast außerdem \u003cimportant\u003e${1:%d :#\u003c/important\u003eGratis-Skip-Ticket+:#\u003c/important\u003eGratis-Skip-Tickets+} erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102602069.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e \u003cimportant\u003egekaufte\u003c/important\u003e Juwelen\nfür \u003cimportant\u003e1\u003c/important\u003e Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102602070.txt",
+        "de":  "\u003cimportant\u003e${1:%d} gekaufte Juwelen\u003c/important\u003e\nfür ${2:%d :#Medaille:#Medaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102602074.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e gekaufte Juwelen\nfür \u003cimportant\u003e${2:%d :#Medaille:#Medaillen}\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102602206.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e Juwelen\nfür 1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102602207.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eJuwel:#\u003c/important\u003eJuwelen} für\n${2:%d :#Medaille:#Medaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102602306.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e Medaille\ngratis!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102602307.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e Medaillen\ngratis!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102603064.txt",
+        "de":  "\u003cimportant\u003e${2:%s}\u003c/important\u003e garantiert innerhalb von ${1:%d} Runden!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102603066.txt",
+        "de":  "\u003cimportant\u003e${2:%s}\u003c/important\u003e garantiert in der nächsten Runde!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102610001.txt",
+        "de":  "Diese Quest erfordert höhere max. AP."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102610002.txt",
+        "de":  "Du hast deine Speicherkapazität überschritten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102610003.txt",
+        "de":  "Du kannst deine Speicherkapazität nicht überschreiten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102610004.txt",
+        "de":  "Bitte erweitere deinen Speicher oder\nfusioniere bzw. verkaufe Medaillen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102610005.txt",
+        "de":  "Dein Medaillen-Speicher ist voll,\ndu kannst keine Medaillen freischalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102610006.txt",
+        "de":  "Dein Speicher ist voll."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102610007.txt",
+        "de":  "Speicher\nerweitern"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102610008.txt",
+        "de":  "Erweitere den Medaillen-Speicher mit\nJuwelen oder level/verkaufe Medaillen,\num Platz zu schaffen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102620005.txt",
+        "de":  "Kaufen für $XX"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102620006.txt",
+        "de":  "Kaufen für %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700001.txt",
+        "de":  "Attribut"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700002.txt",
+        "de":  "Level"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700003.txt",
+        "de":  "Seltenheit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700004.txt",
+        "de":  "Kosten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700005.txt",
+        "de":  "Stärke"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700006.txt",
+        "de":  "Abwehr"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700007.txt",
+        "de":  "Neueste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700009.txt",
+        "de":  "Preis"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700011.txt",
+        "de":  "Niedrigste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700012.txt",
+        "de":  "Höchste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700013.txt",
+        "de":  "EXP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700014.txt",
+        "de":  "Fähigkeit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700015.txt",
+        "de":  "Spezialangriff"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700016.txt",
+        "de":  "Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700115.txt",
+        "de":  "Spezialangriff"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102700116.txt",
+        "de":  "Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800001.txt",
+        "de":  "Rückgängig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800002.txt",
+        "de":  "Kraft"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800003.txt",
+        "de":  "Tempo"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800004.txt",
+        "de":  "Magie"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800005.txt",
+        "de":  "Licht"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800006.txt",
+        "de":  "Dunkelheit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800007.txt",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800008.txt",
+        "de":  "Kosten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800009.txt",
+        "de":  "EXP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800010.txt",
+        "de":  "Boost"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800011.txt",
+        "de":  "Verkaufen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800012.txt",
+        "de":  "Entwickeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800013.txt",
+        "de":  "Favorit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800014.txt",
+        "de":  "Fähigkeit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800015.txt",
+        "de":  "Keine"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800016.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800017.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800018.txt",
+        "de":  "SP-Angriffsbonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800019.txt",
+        "de":  "Kein Bonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800020.txt",
+        "de":  "Einzeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800021.txt",
+        "de":  "Alle"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800022.txt",
+        "de":  "Zufällig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800023.txt",
+        "de":  "Heilung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800024.txt",
+        "de":  "Spezial"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800025.txt",
+        "de":  "Verstärkung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800026.txt",
+        "de":  "Nur Angriff"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800027.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800028.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800029.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800030.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800031.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800032.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800033.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800034.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800035.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800036.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800037.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800038.txt",
+        "de":  "Eigenschaft"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800039.txt",
+        "de":  "Imitation"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800040.txt",
+        "de":  "Entwickelbar"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102800041.txt",
+        "de":  "Supernova"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102810001.txt",
+        "de":  "Typen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102810002.txt",
+        "de":  "Treffer"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102810003.txt",
+        "de":  "Leisten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102810004.txt",
+        "de":  "Spezialangriffe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102810005.txt",
+        "de":  "Fähigkeiten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102810006.txt",
+        "de":  "Supernova"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102850009.txt",
+        "de":  "Schließe Quest %d ab,\num freizuschalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102850010.txt",
+        "de":  "Verfügbare Quests!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102850012.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102850013.txt",
+        "de":  "Union Cross"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900001.txt",
+        "de":  "Start"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900002.txt",
+        "de":  "Start"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900003.txt",
+        "de":  "Start"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900008.txt",
+        "de":  "Hilfe-\nanfrage"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900010.txt",
+        "de":  "Ziele"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900011.txt",
+        "de":  "Lux-Rekord:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900012.txt",
+        "de":  "Lux"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900014.txt",
+        "de":  "Stufe %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900015.txt",
+        "de":  "Runde %d / %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900016.txt",
+        "de":  "Runde\n%d / %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900017.txt",
+        "de":  "Die Kosten für %s sind überschritten.\nBitte ändere deine Ausrüstung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900018.txt",
+        "de":  "In %s sind keine Medaillen gesetzt.\nBitte ändere deine Ausrüstung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900019.txt",
+        "de":  "Bestätigen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900020.txt",
+        "de":  "Nr. %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900021.txt",
+        "de":  "Karte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900022.txt",
+        "de":  "LV %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900023.txt",
+        "de":  "Das Event ist derzeit nicht verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900024.txt",
+        "de":  "Dieses Event ist nicht verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900025.txt",
+        "de":  "Keine AP!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900026.txt",
+        "de":  "Keine Events verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900028.txt",
+        "de":  "Alle erledigt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900029.txt",
+        "de":  "Unvollständig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900030.txt",
+        "de":  "Mit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900031.txt",
+        "de":  "Ohne"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900032.txt",
+        "de":  "Die neueste Quest wird immer angezeigt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900036.txt",
+        "de":  "STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900037.txt",
+        "de":  "Skip"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900038.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900039.txt",
+        "de":  "Alle freischalten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900040.txt",
+        "de":  "Verfügbar"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900041.txt",
+        "de":  "Standard-\nModus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900042.txt",
+        "de":  "Profi-\nModus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900044.txt",
+        "de":  "Details"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900045.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900046.txt",
+        "de":  "Skip erzwingen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900047.txt",
+        "de":  "Ausrüstung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900048.txt",
+        "de":  "%d%% Lux-Boost!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900049.txt",
+        "de":  "Start"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900050.txt",
+        "de":  "Details"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102900051.txt",
+        "de":  "Frühere\nMitglieder"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102910001.txt",
+        "de":  "Tagesanbruch"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102910002.txt",
+        "de":  "Zwergenwald"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102910003.txt",
+        "de":  "Wunderland"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102910004.txt",
+        "de":  "Agrabah"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102910005.txt",
+        "de":  "Olymp-Kolosseum"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102920001.txt",
+        "de":  "(Geschafft!)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102920002.txt",
+        "de":  "Events"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102920003.txt",
+        "de":  "Kolosseum"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102920004.txt",
+        "de":  "Avatar-\nTafeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102920005.txt",
+        "de":  "Event-\nTafeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102920006.txt",
+        "de":  "Raid-\nTafeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102920007.txt",
+        "de":  "Spezial-\nTafeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102920008.txt",
+        "de":  "Cross-\nTafel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102930004.txt",
+        "de":  "Belohnungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102933001.txt",
+        "de":  "Aktuell: ${1:%d:o}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102933002.txt",
+        "de":  "Ziel: ---"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102933003.txt",
+        "de":  "Ziel: ${1:%d:o}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000002.txt",
+        "de":  "+%d Freundespkt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000003.txt",
+        "de":  "Freund"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000004.txt",
+        "de":  "Tauschen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000005.txt",
+        "de":  "Ausrüstung\nändern"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000006.txt",
+        "de":  "Wähle ein Schlüsselschwert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000007.txt",
+        "de":  "Wähle eine Freundes-Medaille, dann „Start“."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000008.txt",
+        "de":  "Ausrüstung ändern?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000009.txt",
+        "de":  "Bestätigen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000010.txt",
+        "de":  "Start"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000011.txt",
+        "de":  "Leiste füllen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000012.txt",
+        "de":  "\u003cimportant\u003e%d\u003c/important\u003e Juwelen ausgeben, um die Spezial-\nangriffsleiste dieses Schlüsselschwerts zu füllen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000013.txt",
+        "de":  "Leiste gefüllt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000014.txt",
+        "de":  "Max. Ausrüstungskosten überschritten. Bitte ändere deine Medaillen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000015.txt",
+        "de":  "x %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000016.txt",
+        "de":  "Nur mit diesem Schwert spielbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000017.txt",
+        "de":  "„Fortsetzen“ ist in diesem\nModus nicht verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000018.txt",
+        "de":  "Du brauchst dieses Schlüssel-\nschwert für diese Quest."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000020.txt",
+        "de":  "Überschreitet die Ausrüstungskosten.\nBitte ändere deine Medaillen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000021.txt",
+        "de":  "Jetzt starten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000022.txt",
+        "de":  "Mit Gruppe\nstarten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103000023.txt",
+        "de":  "Chat-Phrasen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010001.txt",
+        "de":  "Quest geschafft!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010002.txt",
+        "de":  "Ziel erreicht!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010003.txt",
+        "de":  "Sieg"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010004.txt",
+        "de":  "MVP/Host"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010005.txt",
+        "de":  "Alle Punkte besiegt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010006.txt",
+        "de":  "Belohnung für Runde %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010007.txt",
+        "de":  "Stufe %d abgeschlossen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010008.txt",
+        "de":  "Du hast einen Titel erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010009.txt",
+        "de":  "Stufe %d, Runde %d abgeschlossen!"
+    }
+]

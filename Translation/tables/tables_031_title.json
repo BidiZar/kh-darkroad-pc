@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/title|$[1610].title",
+        "de":  "Drache"
+    },
+    {
+        "id":  "extra_mp4/title|$[1611].description",
+        "de":  "SP-Avatartafel-Belohnung 74"
+    },
+    {
+        "id":  "extra_mp4/title|$[1611].title",
+        "de":  "Schlafend"
+    },
+    {
+        "id":  "extra_mp4/title|$[1612].description",
+        "de":  "SP-Avatartafel-Belohnung 75"
+    },
+    {
+        "id":  "extra_mp4/title|$[1612].title",
+        "de":  "-Leiter"
+    },
+    {
+        "id":  "extra_mp4/title|$[1613].description",
+        "de":  "SP-Avatartafel-Belohnung 76"
+    },
+    {
+        "id":  "extra_mp4/title|$[1613].title",
+        "de":  "A-hyuck"
+    },
+    {
+        "id":  "extra_mp4/title|$[1614].description",
+        "de":  "SP-Avatartafel-Belohnung 77"
+    },
+    {
+        "id":  "extra_mp4/title|$[1614].title",
+        "de":  "Zauberer"
+    },
+    {
+        "id":  "extra_mp4/title|$[1615].description",
+        "de":  "SP-Avatartafel-Belohnung 78"
+    },
+    {
+        "id":  "extra_mp4/title|$[1615].title",
+        "de":  "Wak"
+    },
+    {
+        "id":  "extra_mp4/title|$[1616].description",
+        "de":  "SP-Avatartafel-Belohnung 79"
+    },
+    {
+        "id":  "extra_mp4/title|$[1616].title",
+        "de":  "Allmächtig"
+    },
+    {
+        "id":  "extra_mp4/title|$[1617].description",
+        "de":  "SP-Avatartafel-Belohnung 80"
+    },
+    {
+        "id":  "extra_mp4/title|$[1617].title",
+        "de":  "Erbe von"
+    },
+    {
+        "id":  "extra_mp4/title|$[1618].description",
+        "de":  "SP-Avatartafel-Belohnung 81"
+    },
+    {
+        "id":  "extra_mp4/title|$[1618].title",
+        "de":  "Souvenir"
+    },
+    {
+        "id":  "extra_mp4/title|$[1619].description",
+        "de":  "SP-Avatartafel-Belohnung 82"
+    },
+    {
+        "id":  "extra_mp4/title|$[1619].title",
+        "de":  "Kissenschlacht"
+    },
+    {
+        "id":  "extra_mp4/title|$[161].description",
+        "de":  "LV 50 erreicht"
+    },
+    {
+        "id":  "extra_mp4/title|$[161].title",
+        "de":  "Heiße Aktie"
+    },
+    {
+        "id":  "extra_mp4/title|$[1620].description",
+        "de":  "SP-Avatartafel-Belohnung 83"
+    },
+    {
+        "id":  "extra_mp4/title|$[1620].title",
+        "de":  "Pirat"
+    },
+    {
+        "id":  "extra_mp4/title|$[1621].description",
+        "de":  "SP-Avatartafel-Belohnung 84"
+    },
+    {
+        "id":  "extra_mp4/title|$[1621].title",
+        "de":  "Piraten"
+    },
+    {
+        "id":  "extra_mp4/title|$[1622].description",
+        "de":  "SP-Avatartafel-Belohnung 85"
+    },
+    {
+        "id":  "extra_mp4/title|$[1622].title",
+        "de":  "Wunderland"
+    },
+    {
+        "id":  "extra_mp4/title|$[1623].description",
+        "de":  "SP-Avatartafel-Belohnung 86"
+    },
+    {
+        "id":  "extra_mp4/title|$[1623].title",
+        "de":  "der Herzen"
+    },
+    {
+        "id":  "extra_mp4/title|$[1624].description",
+        "de":  "SP-Avatartafel-Belohnung 87"
+    },
+    {
+        "id":  "extra_mp4/title|$[1624].title",
+        "de":  "Baseball"
+    },
+    {
+        "id":  "extra_mp4/title|$[1625].description",
+        "de":  "SP-Avatartafel-Belohnung 88"
+    },
+    {
+        "id":  "extra_mp4/title|$[1625].title",
+        "de":  "Fußball"
+    },
+    {
+        "id":  "extra_mp4/title|$[1626].description",
+        "de":  "SP-Avatartafel-Belohnung 89"
+    },
+    {
+        "id":  "extra_mp4/title|$[1626].title",
+        "de":  "Ohana"
+    },
+    {
+        "id":  "extra_mp4/title|$[1627].description",
+        "de":  "SP-Avatartafel-Belohnung 90"
+    },
+    {
+        "id":  "extra_mp4/title|$[1627].title",
+        "de":  "Aloha"
+    },
+    {
+        "id":  "extra_mp4/title|$[1628].description",
+        "de":  "SP-Avatartafel-Belohnung 91"
+    },
+    {
+        "id":  "extra_mp4/title|$[1628].title",
+        "de":  "Feuerwerk"
+    },
+    {
+        "id":  "extra_mp4/title|$[1629].description",
+        "de":  "SP-Avatartafel-Belohnung 92"
+    },
+    {
+        "id":  "extra_mp4/title|$[1629].title",
+        "de":  "Wassereis"
+    },
+    {
+        "id":  "extra_mp4/title|$[162].description",
+        "de":  "LV 75 erreicht"
+    },
+    {
+        "id":  "extra_mp4/title|$[162].title",
+        "de":  "Erfolgreichster"
+    },
+    {
+        "id":  "extra_mp4/title|$[1630].description",
+        "de":  "SP-Avatartafel-Belohnung 93"
+    },
+    {
+        "id":  "extra_mp4/title|$[1630].title",
+        "de":  "Erinnerungen"
+    },
+    {
+        "id":  "extra_mp4/title|$[1631].description",
+        "de":  "SP-Avatartafel-Belohnung 94"
+    },
+    {
+        "id":  "extra_mp4/title|$[1631].title",
+        "de":  "Charme"
+    },
+    {
+        "id":  "extra_mp4/title|$[1632].description",
+        "de":  "SP-Avatartafel-Belohnung 95"
+    },
+    {
+        "id":  "extra_mp4/title|$[1632].title",
+        "de":  "Schwarzes Loch"
+    },
+    {
+        "id":  "extra_mp4/title|$[1633].description",
+        "de":  "SP-Avatartafel-Belohnung 96"
+    },
+    {
+        "id":  "extra_mp4/title|$[1633].title",
+        "de":  "Verbleibend"
+    },
+    {
+        "id":  "extra_mp4/title|$[1634].description",
+        "de":  "SP-Avatartafel-Belohnung 97"
+    },
+    {
+        "id":  "extra_mp4/title|$[1634].title",
+        "de":  "Dr."
+    },
+    {
+        "id":  "extra_mp4/title|$[1635].description",
+        "de":  "SP-Avatartafel-Belohnung 98"
+    },
+    {
+        "id":  "extra_mp4/title|$[1635].title",
+        "de":  "Krankenschwester"
+    },
+    {
+        "id":  "extra_mp4/title|$[1636].description",
+        "de":  "SP-Avatartafel-Belohnung 99"
+    },
+    {
+        "id":  "extra_mp4/title|$[1636].title",
+        "de":  "Werwolf"
+    },
+    {
+        "id":  "extra_mp4/title|$[1637].description",
+        "de":  "SP-Avatartafel-Belohnung 100"
+    },
+    {
+        "id":  "extra_mp4/title|$[1637].title",
+        "de":  "Gestaltwandler"
+    },
+    {
+        "id":  "extra_mp4/title|$[1638].description",
+        "de":  "SP-Avatartafel-Belohnung 101"
+    },
+    {
+        "id":  "extra_mp4/title|$[1638].title",
+        "de":  "Rehkitz"
+    },
+    {
+        "id":  "extra_mp4/title|$[1639].description",
+        "de":  "SP-Avatartafel-Belohnung 102"
+    },
+    {
+        "id":  "extra_mp4/title|$[1639].title",
+        "de":  "Häschen"
+    },
+    {
+        "id":  "extra_mp4/title|$[163].description",
+        "de":  "LV 90 erreicht"
+    },
+    {
+        "id":  "extra_mp4/title|$[163].title",
+        "de":  "Anführer"
+    },
+    {
+        "id":  "extra_mp4/title|$[1640].description",
+        "de":  "SP-Avatartafel-Belohnung 103"
+    },
+    {
+        "id":  "extra_mp4/title|$[1640].title",
+        "de":  "Herbstlaub"
+    },
+    {
+        "id":  "extra_mp4/title|$[1641].description",
+        "de":  "SP-Avatartafel-Belohnung 104"
+    },
+    {
+        "id":  "extra_mp4/title|$[1641].title",
+        "de":  "Herbst"
+    },
+    {
+        "id":  "extra_mp4/title|$[1642].description",
+        "de":  "SP-Avatartafel-Belohnung 105"
+    },
+    {
+        "id":  "extra_mp4/title|$[1642].title",
+        "de":  "Besonderer Tag"
+    },
+    {
+        "id":  "extra_mp4/title|$[1643].description",
+        "de":  "SP-Avatartafel-Belohnung 106"
+    },
+    {
+        "id":  "extra_mp4/title|$[1643].title",
+        "de":  "Geburtstagsparty"
+    },
+    {
+        "id":  "extra_mp4/title|$[1644].description",
+        "de":  "SP-Avatartafel-Belohnung 107"
+    },
+    {
+        "id":  "extra_mp4/title|$[1644].title",
+        "de":  "Fröhlich"
+    },
+    {
+        "id":  "extra_mp4/title|$[1645].description",
+        "de":  "SP-Avatartafel-Belohnung 108"
+    },
+    {
+        "id":  "extra_mp4/title|$[1645].title",
+        "de":  "Festnacht"
+    },
+    {
+        "id":  "extra_mp4/title|$[1646].description",
+        "de":  "SP-Avatartafel-Belohnung 109"
+    },
+    {
+        "id":  "extra_mp4/title|$[1646].title",
+        "de":  "Brandneues Jahr"
+    },
+    {
+        "id":  "extra_mp4/title|$[1647].description",
+        "de":  "SP-Avatartafel-Belohnung 110"
+    },
+    {
+        "id":  "extra_mp4/title|$[1647].title",
+        "de":  "Frohes 2018"
+    },
+    {
+        "id":  "extra_mp4/title|$[1648].description",
+        "de":  "SP-Avatartafel-Belohnung 111"
+    },
+    {
+        "id":  "extra_mp4/title|$[1648].title",
+        "de":  "Gladiator"
+    },
+    {
+        "id":  "extra_mp4/title|$[1649].description",
+        "de":  "SP-Avatartafel-Belohnung 112"
+    },
+    {
+        "id":  "extra_mp4/title|$[1649].title",
+        "de":  "Raufbold"
+    },
+    {
+        "id":  "extra_mp4/title|$[164].description",
+        "de":  "LV 100 erreicht"
+    },
+    {
+        "id":  "extra_mp4/title|$[164].title",
+        "de":  "Veteran"
+    },
+    {
+        "id":  "extra_mp4/title|$[1650].description",
+        "de":  "SP-Avatartafel-Belohnung 113"
+    },
+    {
+        "id":  "extra_mp4/title|$[1650].title",
+        "de":  "Verlorener Junge"
+    },
+    {
+        "id":  "extra_mp4/title|$[1651].description",
+        "de":  "SP-Avatartafel-Belohnung 114"
+    },
+    {
+        "id":  "extra_mp4/title|$[1651].title",
+        "de":  "Verlorenes Mädchen"
+    },
+    {
+        "id":  "extra_mp4/title|$[1652].description",
+        "de":  "SP-Avatartafel-Belohnung 115"
+    },
+    {
+        "id":  "extra_mp4/title|$[1652].title",
+        "de":  "Schokolade"
+    },
+    {
+        "id":  "extra_mp4/title|$[1653].description",
+        "de":  "SP-Avatartafel-Belohnung 116"
+    },
+    {
+        "id":  "extra_mp4/title|$[1653].title",
+        "de":  "Johannisbrot"
+    },
+    {
+        "id":  "extra_mp4/title|$[1654].description",
+        "de":  "SP-Avatartafel-Belohnung 117"
+    },
+    {
+        "id":  "extra_mp4/title|$[1654].title",
+        "de":  "Der Rotmagier"
+    },
+    {
+        "id":  "extra_mp4/title|$[1655].description",
+        "de":  "SP-Avatartafel-Belohnung 118"
+    },
+    {
+        "id":  "extra_mp4/title|$[1655].title",
+        "de":  "Der Schwarzmagier"
+    },
+    {
+        "id":  "extra_mp4/title|$[1656].description",
+        "de":  "SP-Avatartafel-Belohnung 119"
+    },
+    {
+        "id":  "extra_mp4/title|$[1656].title",
+        "de":  "Der Dragoon"
+    },
+    {
+        "id":  "extra_mp4/title|$[1657].description",
+        "de":  "SP-Avatartafel-Belohnung 120"
+    },
+    {
+        "id":  "extra_mp4/title|$[1657].title",
+        "de":  "Die Tänzerin"
+    },
+    {
+        "id":  "extra_mp4/title|$[1658].description",
+        "de":  "SP-Avatartafel-Belohnung 121"
+    },
+    {
+        "id":  "extra_mp4/title|$[1658].title",
+        "de":  "Herrscher der Dunkelheit"
+    },
+    {
+        "id":  "extra_mp4/title|$[1659].description",
+        "de":  "SP-Avatartafel-Belohnung 122"
+    },
+    {
+        "id":  "extra_mp4/title|$[1659].title",
+        "de":  "Adept der Dunkelheit"
+    },
+    {
+        "id":  "extra_mp4/title|$[165].description",
+        "de":  "LV 120 erreicht"
+    },
+    {
+        "id":  "extra_mp4/title|$[165].title",
+        "de":  "Ass"
+    },
+    {
+        "id":  "extra_mp4/title|$[1660].description",
+        "de":  "SP-Avatartafel-Belohnung 123"
+    },
+    {
+        "id":  "extra_mp4/title|$[1660].title",
+        "de":  "Keine Katze"
+    },
+    {
+        "id":  "extra_mp4/title|$[1661].description",
+        "de":  "SP-Avatartafel-Belohnung 124"
+    },
+    {
+        "id":  "extra_mp4/title|$[1661].title",
+        "de":  "Ich bin"
+    },
+    {
+        "id":  "extra_mp4/title|$[1662].description",
+        "de":  "SP-Avatartafel-Belohnung 125"
+    },
+    {
+        "id":  "extra_mp4/title|$[1662].title",
+        "de":  "Der Eine"
+    },
+    {
+        "id":  "extra_mp4/title|$[1663].description",
+        "de":  "SP-Avatartafel-Belohnung 126"
+    },
+    {
+        "id":  "extra_mp4/title|$[1663].title",
+        "de":  "Licht der Morgendämmerung"
+    },
+    {
+        "id":  "extra_mp4/title|$[1664].description",
+        "de":  "SP-Avatartafel-Belohnung 127"
+    },
+    {
+        "id":  "extra_mp4/title|$[1664].title",
+        "de":  "Omnischlag"
+    },
+    {
+        "id":  "extra_mp4/title|$[1665].description",
+        "de":  "SP-Avatartafel-Belohnung 128"
+    },
+    {
+        "id":  "extra_mp4/title|$[1665].title",
+        "de":  "Final Heaven"
+    },
+    {
+        "id":  "extra_mp4/title|$[1666].description",
+        "de":  "SP-Avatartafel-Belohnung 129"
+    },
+    {
+        "id":  "extra_mp4/title|$[1666].title",
+        "de":  "Sieben Wunder"
+    },
+    {
+        "id":  "extra_mp4/title|$[1667].description",
+        "de":  "SP-Avatartafel-Belohnung 130"
+    },
+    {
+        "id":  "extra_mp4/title|$[1667].title",
+        "de":  "Munny-Beutel"
+    },
+    {
+        "id":  "extra_mp4/title|$[1668].description",
+        "de":  "SP-Avatartafel-Belohnung 131"
+    },
+    {
+        "id":  "extra_mp4/title|$[1668].title",
+        "de":  "Rabauke"
+    },
+    {
+        "id":  "extra_mp4/title|$[1669].description",
+        "de":  "SP-Avatartafel-Belohnung 132"
+    },
+    {
+        "id":  "extra_mp4/title|$[1669].title",
+        "de":  "Schiffskapitän"
+    },
+    {
+        "id":  "extra_mp4/title|$[166].description",
+        "de":  "LV 150 erreicht"
+    },
+    {
+        "id":  "extra_mp4/title|$[166].title",
+        "de":  "Held"
+    },
+    {
+        "id":  "extra_mp4/title|$[1670].description",
+        "de":  "SP-Avatartafel-Belohnung 133"
+    },
+    {
+        "id":  "extra_mp4/title|$[1670].title",
+        "de":  "Seekapitän"
+    },
+    {
+        "id":  "extra_mp4/title|$[1671].description",
+        "de":  "SP-Avatartafel-Belohnung 134"
+    },
+    {
+        "id":  "extra_mp4/title|$[1671].title",
+        "de":  "Sternenlicht"
+    },
+    {
+        "id":  "extra_mp4/title|$[1672].description",
+        "de":  "SP-Avatartafel-Belohnung 135"
+    },
+    {
+        "id":  "extra_mp4/title|$[1672].title",
+        "de":  "Nachthimmel"
+    },
+    {
+        "id":  "extra_mp4/title|$[1673].description",
+        "de":  "SP-Avatartafel-Belohnung 136"
+    },
+    {
+        "id":  "extra_mp4/title|$[1673].title",
+        "de":  "Der Beladene"
+    },
+    {
+        "id":  "extra_mp4/title|$[1674].description",
+        "de":  "SP-Avatartafel-Belohnung 137"
+    },
+    {
+        "id":  "extra_mp4/title|$[1674].title",
+        "de":  "Weißmaskiert"
+    },
+    {
+        "id":  "extra_mp4/title|$[1675].description",
+        "de":  "SP-Avatartafel-Belohnung 138"
+    },
+    {
+        "id":  "extra_mp4/title|$[1675].title",
+        "de":  "Verkleidet"
+    },
+    {
+        "id":  "extra_mp4/title|$[1676].description",
+        "de":  "SP-Avatartafel-Belohnung 139"
+    },
+    {
+        "id":  "extra_mp4/title|$[1676].title",
+        "de":  "Katzenträumer"
+    },
+    {
+        "id":  "extra_mp4/title|$[1677].description",
+        "de":  "SP-Avatartafel-Belohnung 140"
+    },
+    {
+        "id":  "extra_mp4/title|$[1677].title",
+        "de":  "Schüler"
+    },
+    {
+        "id":  "extra_mp4/title|$[1678].description",
+        "de":  "SP-Avatartafel-Belohnung 141"
+    },
+    {
+        "id":  "extra_mp4/title|$[1678].title",
+        "de":  "Wasserjunge"
+    },
+    {
+        "id":  "extra_mp4/title|$[1679].description",
+        "de":  "SP-Avatartafel-Belohnung 142"
+    },
+    {
+        "id":  "extra_mp4/title|$[1679].title",
+        "de":  "Lasst uns bauen"
+    },
+    {
+        "id":  "extra_mp4/title|$[167].description",
+        "de":  "LV 200 erreicht"
+    },
+    {
+        "id":  "extra_mp4/title|$[167].title",
+        "de":  "Meister"
+    },
+    {
+        "id":  "extra_mp4/title|$[1680].description",
+        "de":  "SP-Avatartafel-Belohnung 143"
+    },
+    {
+        "id":  "extra_mp4/title|$[1680].title",
+        "de":  "Einen Schneemann"
+    },
+    {
+        "id":  "extra_mp4/title|$[1681].description",
+        "de":  "SP-Avatartafel-Belohnung 144"
+    },
+    {
+        "id":  "extra_mp4/title|$[1681].title",
+        "de":  "Lass es schmelzen"
+    },
+    {
+        "id":  "extra_mp4/title|$[1682].description",
+        "de":  "SP-Avatartafel-Belohnung 145"
+    },
+    {
+        "id":  "extra_mp4/title|$[1682].title",
+        "de":  "Löwenherz"
+    },
+    {
+        "id":  "extra_mp4/title|$[1683].description",
+        "de":  "SP-Avatartafel-Belohnung 146"
+    },
+    {
+        "id":  "extra_mp4/title|$[1683].title",
+        "de":  "Gesamte Schöpfung"
+    },
+    {
+        "id":  "extra_mp4/title|$[1684].description",
+        "de":  "SP-Avatartafel-Belohnung 147"
+    },
+    {
+        "id":  "extra_mp4/title|$[1684].title",
+        "de":  "Highwind"
+    },
+    {
+        "id":  "extra_mp4/title|$[1685].description",
+        "de":  "SP-Avatartafel-Belohnung 148"
+    },
+    {
+        "id":  "extra_mp4/title|$[1685].title",
+        "de":  "Große Botschaft"
+    },
+    {
+        "id":  "extra_mp4/title|$[1686].description",
+        "de":  "SP-Avatartafel-Belohnung 149"
+    },
+    {
+        "id":  "extra_mp4/title|$[1686].title",
+        "de":  "Neuer Stil"
+    },
+    {
+        "id":  "extra_mp4/title|$[1687].description",
+        "de":  "SP-Avatartafel-Belohnung 150"
+    },
+    {
+        "id":  "extra_mp4/title|$[1687].title",
+        "de":  "Cowboy"
+    },
+    {
+        "id":  "extra_mp4/title|$[1688].description",
+        "de":  "SP-Avatartafel-Belohnung 151"
+    },
+    {
+        "id":  "extra_mp4/title|$[1688].title",
+        "de":  "Schafhirte"
+    },
+    {
+        "id":  "extra_mp4/title|$[1689].description",
+        "de":  "SP-Avatartafel-Belohnung 152"
+    },
+    {
+        "id":  "extra_mp4/title|$[1689].title",
+        "de":  "Zuckersüß"
+    },
+    {
+        "id":  "extra_mp4/title|$[168].description",
+        "de":  "Fremden Raid-Boss 1-mal angegriffen"
+    },
+    {
+        "id":  "extra_mp4/title|$[168].title",
+        "de":  "Jungspund"
+    },
+    {
+        "id":  "extra_mp4/title|$[1690].description",
+        "de":  "SP-Avatartafel-Belohnung 153"
+    },
+    {
+        "id":  "extra_mp4/title|$[1690].title",
+        "de":  "Dessert"
+    },
+    {
+        "id":  "extra_mp4/title|$[1691].description",
+        "de":  "SP-Avatartafel-Belohnung 153"
+    },
+    {
+        "id":  "extra_mp4/title|$[1691].title",
+        "de":  "Rundlich"
+    },
+    {
+        "id":  "extra_mp4/title|$[1692].description",
+        "de":  "SP-Avatartafel-Belohnung 153"
+    },
+    {
+        "id":  "extra_mp4/title|$[1692].title",
+        "de":  "Watschelnd"
+    },
+    {
+        "id":  "extra_mp4/title|$[1693].description",
+        "de":  "SP-Avatartafel-Belohnung 153"
+    },
+    {
+        "id":  "extra_mp4/title|$[1693].title",
+        "de":  "Genie"
+    },
+    {
+        "id":  "extra_mp4/title|$[1694].description",
+        "de":  "SP-Avatartafel-Belohnung 153"
+    },
+    {
+        "id":  "extra_mp4/title|$[1694].title",
+        "de":  "Wissenschaft"
+    },
+    {
+        "id":  "extra_mp4/title|$[1695].description",
+        "de":  "SP-Avatartafel-Belohnung 153"
+    },
+    {
+        "id":  "extra_mp4/title|$[1695].title",
+        "de":  "Bandit"
+    },
+    {
+        "id":  "extra_mp4/title|$[1696].description",
+        "de":  "SP-Avatartafel-Belohnung 153"
+    },
+    {
+        "id":  "extra_mp4/title|$[1696].title",
+        "de":  "Prachtmähne"
+    },
+    {
+        "id":  "extra_mp4/title|$[1697].description",
+        "de":  "SP-Avatartafel-Belohnung 153"
+    },
+    {
+        "id":  "extra_mp4/title|$[1697].title",
+        "de":  "Ängstlich"
+    },
+    {
+        "id":  "extra_mp4/title|$[1698].description",
+        "de":  "SP-Avatartafel-Belohnung 153"
+    },
+    {
+        "id":  "extra_mp4/title|$[1698].title",
+        "de":  "Lebendig"
+    },
+    {
+        "id":  "extra_mp4/title|$[1699].description",
+        "de":  "SP-Avatartafel-Belohnung 153"
+    },
+    {
+        "id":  "extra_mp4/title|$[1699].title",
+        "de":  "Erschrecker"
+    },
+    {
+        "id":  "extra_mp4/title|$[169].description",
+        "de":  "Fremden Raid-Boss 10-mal angegriffen"
+    },
+    {
+        "id":  "extra_mp4/title|$[169].title",
+        "de":  "Helfer"
+    },
+    {
+        "id":  "extra_mp4/title|$[16].description",
+        "de":  "Avatartafel-Belohnung 9"
+    },
+    {
+        "id":  "extra_mp4/title|$[16].title",
+        "de":  "Gleitend"
+    },
+    {
+        "id":  "extra_mp4/title|$[1700].description",
+        "de":  "SP-Avatartafel-Belohnung 153"
+    }
+]

@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/106130305.txt",
+        "de":  "Du hast die maximale Juwelenzahl für\neinen Verkauf überschritten.\nNicht alle Medaillen wurden verkauft."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130306.txt",
+        "de":  "Fertig!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106130307.txt",
+        "de":  "Juwelen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140002.txt",
+        "de":  "Befristete\nVIP-Münze +%d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140003.txt",
+        "de":  "Befristete VIP-Tafel freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140011.txt",
+        "de":  "Optimieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140012.txt",
+        "de":  "Medaillen für %s optimieren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140081.txt",
+        "de":  "Rang S"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140082.txt",
+        "de":  "Rang A"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140083.txt",
+        "de":  "Rang B"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140084.txt",
+        "de":  "Rang C"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140085.txt",
+        "de":  "Rang D"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140086.txt",
+        "de":  "Rang E"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140087.txt",
+        "de":  "Rang F"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140088.txt",
+        "de":  "Rang G"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140090.txt",
+        "de":  "Oberer Grenzrang\n%s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140091.txt",
+        "de":  "Unterer Grenzrang\n%s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140092.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140100.txt",
+        "de":  "PVE"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140101.txt",
+        "de":  "PVP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140102.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140105.txt",
+        "de":  "Derzeit findet kein Event statt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140106.txt",
+        "de":  "Ranglistendaten werden geladen ..."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140107.txt",
+        "de":  "Du kannst noch nicht teilnehmen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140108.txt",
+        "de":  "Wähle einen Modus."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140110.txt",
+        "de":  "Tägliche Versuche: \u003cimportant\u003e%d\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140111.txt",
+        "de":  "Details"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140112.txt",
+        "de":  "Start"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140113.txt",
+        "de":  "Ranglisten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140114.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140115.txt",
+        "de":  "Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140116.txt",
+        "de":  "Punkte bis zum Top-Rang"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140117.txt",
+        "de":  "\u003cimportant\u003eTop-Rang\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140118.txt",
+        "de":  "Du schaffst das!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140119.txt",
+        "de":  "Hält sich!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140120.txt",
+        "de":  "Vorsicht!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140121.txt",
+        "de":  "Punkte-\nbelohnungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140124.txt",
+        "de":  "3.000-Juwelen-Paket = +%d Versuche"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140130.txt",
+        "de":  "Wähle einen Gegner und starte den Kampf."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140131.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140132.txt",
+        "de":  "Punkte x%01.1f"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140133.txt",
+        "de":  "DURCHSCHNITT"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140134.txt",
+        "de":  "Start"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140136.txt",
+        "de":  "PVP-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140137.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140140.txt",
+        "de":  "Schwert-Reihenfolge wählen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140141.txt",
+        "de":  "Ausrüstung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140142.txt",
+        "de":  "Medaillen\noptimieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140143.txt",
+        "de":  "Bestätigen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140144.txt",
+        "de":  "Tägliche Versuche: \u003cimportant\u003e${1:%d}\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140145.txt",
+        "de":  "Du verlierst einen Versuch."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140146.txt",
+        "de":  "Optimieren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140147.txt",
+        "de":  "Überschreitet die Ausrüstungskosten.\nBitte ändere deine Medaillen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140148.txt",
+        "de":  "Keine Medaillen im Schwert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140149.txt",
+        "de":  "Heute keine Versuche mehr übrig."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140150.txt",
+        "de":  "Belohnung: Kolosseum-(PVP)-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140151.txt",
+        "de":  "Punkte-Lohn"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140152.txt",
+        "de":  "Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140153.txt",
+        "de":  "%d Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140155.txt",
+        "de":  "Kolosseum-(PVP)-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140156.txt",
+        "de":  "Rang"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140184.txt",
+        "de":  "Aufgeben und den Kampf verlieren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140201.txt",
+        "de":  "Punkte erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140202.txt",
+        "de":  "Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140203.txt",
+        "de":  "Du bist im Rang aufgestiegen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140204.txt",
+        "de":  "Der Kampf hat das Zeitlimit überschritten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140210.txt",
+        "de":  "Ergebnis: Kolosseum-(PVP)-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140211.txt",
+        "de":  "Neuer Rang: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140212.txt",
+        "de":  "Neuer Rang: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140213.txt",
+        "de":  "Aktueller Rang: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140221.txt",
+        "de":  "Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140312.txt",
+        "de":  "Kämpfe mit mehreren Schlüsselschwertern!\nZiel ist die Spitze!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140325.txt",
+        "de":  "Rüste 7★-Medaillen mit passenden Attributen aus!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140330.txt",
+        "de":  "\u003cimportant\u003e%s\u003c/important\u003e gekauft."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140331.txt",
+        "de":  "Du hast \u003cimportant\u003e${1:%d}\u003c/important\u003e Juwelen erhalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140340.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140341.txt",
+        "de":  "PVP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140342.txt",
+        "de":  "PVE"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140350.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140351.txt",
+        "de":  "Nebenplatz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140352.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140360.txt",
+        "de":  "Supernova"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140371.txt",
+        "de":  "Multiplikator"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140372.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140374.txt",
+        "de":  "Belegte Plätze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140375.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140376.txt",
+        "de":  "Keine Medaillen verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140377.txt",
+        "de":  "Medaillen müssen der Reihe\nnach gesetzt werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140390.txt",
+        "de":  "Bronze-Ticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140391.txt",
+        "de":  "Silber-Ticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140392.txt",
+        "de":  "Gold-Ticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140399.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140400.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eBronze-Ticket:#\u003c/important\u003eBronze-Tickets}\nfür 1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140401.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eBronze-Ticket:#\u003c/important\u003eBronze-Tickets}\nfür \u003cimportant\u003e${2:%d :#\u003c/important\u003eMedaille:#\u003c/important\u003eMedaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140402.txt",
+        "de":  "${1:%d :#Bronze-Ticket:#Bronze-Tickets}\nfür 1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140403.txt",
+        "de":  "${1:%d :#Bronze-Ticket:#Bronze-Tickets}\nfür ${2:%d :#Medaille:#Medaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140404.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eBronze-Ticket:#\u003c/important\u003eBronze-Tickets}\nfür ${2:%d :#Medaille:#Medaillen} einlösen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140405.txt",
+        "de":  "Bronze-Tickets"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140410.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eSilber-Ticket:#\u003c/important\u003eSilber-Tickets}\nfür 1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140411.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eSilber-Ticket:#\u003c/important\u003eSilber-Tickets}\nfür \u003cimportant\u003e${2:%d :#\u003c/important\u003eMedaille:#\u003c/important\u003eMedaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140412.txt",
+        "de":  "${1:%d :#Silber-Ticket:#Silber-Tickets}\nfür 1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140413.txt",
+        "de":  "${1:%d :#Silber-Ticket:#Silber-Tickets}\nfür ${2:%d :#Medaille:#Medaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140414.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eSilber-Ticket:#\u003c/important\u003eSilber-Tickets}\nfür ${2:%d :#Medaille:#Medaillen} einlösen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140415.txt",
+        "de":  "Silber-Tickets"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140420.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eGold-Ticket:#\u003c/important\u003eGold-Tickets}\nfür 1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140421.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eGold-Ticket:#\u003c/important\u003eGold-Tickets}\nfür \u003cimportant\u003e${2:%d :#\u003c/important\u003eMedaille:#\u003c/important\u003eMedaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140422.txt",
+        "de":  "${1:%d :#Gold-Ticket:#Gold-Tickets}\nfür 1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140423.txt",
+        "de":  "${1:%d :#Gold-Ticket:#Gold-Tickets}\nfür ${2:%d :#Medaille:#Medaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140424.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eGold-Ticket:#\u003c/important\u003eGold-Tickets}\nfür ${2:%d :#Medaille:#Medaillen} einlösen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106140425.txt",
+        "de":  "Gold-Tickets"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106150100.txt",
+        "de":  "Der verursachte Schaden bleibt erhalten.\n\nKampf verlassen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106150190.txt",
+        "de":  "Teilnehmer"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106150201.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106150310.txt",
+        "de":  "Raid-Hilfe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106150311.txt",
+        "de":  "PVE-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106150312.txt",
+        "de":  "PVP-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106150320.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106150321.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106150400.txt",
+        "de":  "Alle müssen gemeinsam bestehen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106150500.txt",
+        "de":  "(Überschreitet allg. Ausrüstungskosten)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106150501.txt",
+        "de":  "(Überschreitet PVP-Ausrüstungskosten)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160001.txt",
+        "de":  "Lass uns KINGDOM HEARTS Union Cross spielen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160101.txt",
+        "de":  "Website"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160102.txt",
+        "de":  "Offizieller Twitter"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160103.txt",
+        "de":  "Der Weg zu KH III"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160104.txt",
+        "de":  "Community"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160105.txt",
+        "de":  "Classic Kingdom"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160106.txt",
+        "de":  "Zeitlich begrenzte Herausforderung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160107.txt",
+        "de":  "Home"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160108.txt",
+        "de":  "Optionen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160110.txt",
+        "de":  "Ausgabe in ${1:%d :#Tag:#Tagen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160111.txt",
+        "de":  "Ausgabe in ${1:%d :#Stunde:#Stunden}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160112.txt",
+        "de":  "Ausgabe in ${1:%d :#Minute:#Minuten}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160120.txt",
+        "de":  "Läuft ab in ${1:%d :#Tag:#Tagen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160121.txt",
+        "de":  "Läuft ab in ${1:%d :#Stunde:#Stunden}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160122.txt",
+        "de":  "Läuft ab in ${1:%d :#Minute:#Minuten}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160201.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160301.txt",
+        "de":  "DEMNÄCHST"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160401.txt",
+        "de":  "Zum Titelbildschirm zurückkehren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160501.txt",
+        "de":  "χ3 [ex tres]"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160502.txt",
+        "de":  "χ3 [ex tres]"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160611.txt",
+        "de":  "Chatraum erstellen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160612.txt",
+        "de":  "Chatraum"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160613.txt",
+        "de":  "Vorschaubild"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160614.txt",
+        "de":  "Aufnahme"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160615.txt",
+        "de":  "Auto"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160616.txt",
+        "de":  "Manuell"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160617.txt",
+        "de":  "Kapazität"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160618.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160619.txt",
+        "de":  "Mitglieder"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160620.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160621.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160622.txt",
+        "de":  "Max. %d Zeichen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160623.txt",
+        "de":  "Follower"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160624.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160625.txt",
+        "de":  "Folgen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160626.txt",
+        "de":  "Folge ich"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160627.txt",
+        "de":  "Chaträume"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160628.txt",
+        "de":  "Folge ich/Follower"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160629.txt",
+        "de":  "Chaträume"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160630.txt",
+        "de":  "Folge ich"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160631.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160632.txt",
+        "de":  "Chaträume"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160633.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160634.txt",
+        "de":  "Verlassen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160635.txt",
+        "de":  "Mitglieder"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160636.txt",
+        "de":  "Anfrage zurückz."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160637.txt",
+        "de":  "Annehmen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160638.txt",
+        "de":  "Löschen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160639.txt",
+        "de":  "Entfernen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160640.txt",
+        "de":  "Du bist dem Chatraum beigetreten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160641.txt",
+        "de":  "Du kannst keinen weiteren Chaträumen beitreten.\nVerlasse zuerst einen anderen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160642.txt",
+        "de":  "Der Chatraum ist voll."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160643.txt",
+        "de":  "Anfrage an diesen Chatraum senden?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160644.txt",
+        "de":  "Anfrage gesendet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160645.txt",
+        "de":  "Diesem Spieler folgen?\n\nDu wirst über neu erstellte\nChaträume benachrichtigt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160646.txt",
+        "de":  "Diesem Spieler nicht mehr folgen?\n\nDu wirst nicht mehr über neue\nChaträume benachrichtigt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160647.txt",
+        "de":  "Chatraum verlassen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160648.txt",
+        "de":  "Chatraum verlassen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160649.txt",
+        "de":  "Beitrittsanfrage für diesen Chatraum zurückziehen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160650.txt",
+        "de":  "Anfrage zurückgezogen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160651.txt",
+        "de":  "Anfrage annehmen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160652.txt",
+        "de":  "Anfrage angenommen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160653.txt",
+        "de":  "Aus dem Chatraum entfernen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160654.txt",
+        "de":  "Aus dem Chatraum entfernt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160655.txt",
+        "de":  "Du bist keinem Chatraum beigetreten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160656.txt",
+        "de":  "Du folgst niemandem."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160657.txt",
+        "de":  "Chatraum auflösen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160658.txt",
+        "de":  "Der Chatraum wird gelöscht.\n\nAuflösen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160659.txt",
+        "de":  "Chatraum aufgelöst."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160660.txt",
+        "de":  "Anfrage löschen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160661.txt",
+        "de":  "Anfrage gelöscht."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160662.txt",
+        "de":  "%s ..."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160663.txt",
+        "de":  "Eine Anfrage wurde bereits gesendet.\nDu kannst beitreten, sobald\nsie angenommen wurde."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160664.txt",
+        "de":  "Sticker"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160665.txt",
+        "de":  "Zitate"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160666.txt",
+        "de":  "BGM"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160667.txt",
+        "de":  "Max. %d Zeichen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160668.txt",
+        "de":  "Der Chatraum braucht einen Namen."
+    }
+]

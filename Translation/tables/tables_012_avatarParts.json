@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/avatarParts|$[519].name",
+        "de":  "Halloween-Sora: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[51].name",
+        "de":  "Furisode"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[520].name",
+        "de":  "Weihnachts-Sora: Sack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[521].name",
+        "de":  "Weihnachts-Sora: Sack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[522].name",
+        "de":  "Ernteschärpe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[523].name",
+        "de":  "Wohlstandsschärpe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[524].name",
+        "de":  "Sportlich Blau: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[525].name",
+        "de":  "Sportlich Gelb: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[526].name",
+        "de":  "Weiße Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[527].name",
+        "de":  "Khaki-Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[528].name",
+        "de":  "Klassische Schuluniform: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[529].name",
+        "de":  "Moderne Schuluniform: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[52].name",
+        "de":  "Shishimai"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[530].name",
+        "de":  "Cool Schwarz: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[531].name",
+        "de":  "Cool Rot: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[532].name",
+        "de":  "Lässig Grau: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[533].name",
+        "de":  "Lässig Blau: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[534].name",
+        "de":  "Action-Rosa: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[535].name",
+        "de":  "Action-Schwarz: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[536].name",
+        "de":  "Kosmischer Himmel: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[537].name",
+        "de":  "Kosmischer Bernstein: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[538].name",
+        "de":  "Viktorianischer Frühling: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[539].name",
+        "de":  "Viktorianischer Herbst: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[53].name",
+        "de":  "Hibakama"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[540].name",
+        "de":  "Erfahrener Entdecker: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[541].name",
+        "de":  "Neuling-Entdecker: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[542].name",
+        "de":  "Mogry-Blau: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[543].name",
+        "de":  "Mogry-Grün: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[544].name",
+        "de":  "Arabischer Späher: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[545].name",
+        "de":  "Arabischer Amethyst: Armreifen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[546].name",
+        "de":  "Arabischer Smaragd: Armreifen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[547].name",
+        "de":  "Weißes Kaninchen: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[548].name",
+        "de":  "Weißes Kaninchen: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[549].name",
+        "de":  "Grinsekatze: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[54].name",
+        "de":  "Happi-Mantel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[550].name",
+        "de":  "Grinsekatze: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[551].name",
+        "de":  "Verrückter Hutmacher: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[552].name",
+        "de":  "Alice: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[553].name",
+        "de":  "Halloween: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[554].name",
+        "de":  "Halloween: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[555].name",
+        "de":  "Weihnachtsmann: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[556].name",
+        "de":  "Frau Weihnachtsmann: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[557].name",
+        "de":  "Festnacht: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[558].name",
+        "de":  "Perlschnee: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[559].name",
+        "de":  "Rentier: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[55].name",
+        "de":  "Happi-Mantel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[560].name",
+        "de":  "Rentier: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[561].name",
+        "de":  "Weißes Rentier: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[562].name",
+        "de":  "Weißes Rentier: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[563].name",
+        "de":  "Weihnachten: Accessoire"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[564].name",
+        "de":  "Festlichkeiten: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[565].name",
+        "de":  "Weihnachtsnacht: Accessoire"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[566].name",
+        "de":  "Weihnachtsnacht: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[567].name",
+        "de":  "Schneemann: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[568].name",
+        "de":  "Schneefrau: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[569].name",
+        "de":  "Funkelnder Schneemann: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[56].name",
+        "de":  "KH Sora"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[570].name",
+        "de":  "Funkelnde Schneefrau: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[571].name",
+        "de":  "Hakama: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[572].name",
+        "de":  "Furisode: Accessoire"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[573].name",
+        "de":  "Shishimai: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[574].name",
+        "de":  "Hibikama: Accessoire"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[575].name",
+        "de":  "Happi-Mantel: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[576].name",
+        "de":  "Happi-Mantel: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[577].name",
+        "de":  "KH Sora: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[578].name",
+        "de":  "KH Sora: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[579].name",
+        "de":  "KH 3D Sora: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[57].name",
+        "de":  "KH Sora"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[580].name",
+        "de":  "KH 3D Sora: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[581].name",
+        "de":  "Küken: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[582].name",
+        "de":  "Küken: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[583].name",
+        "de":  "Oster-Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[584].name",
+        "de":  "Oster-Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[585].name",
+        "de":  "Frühlingshase: Fäustlinge"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[586].name",
+        "de":  "Frühlingshase: Fäustlinge"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[587].name",
+        "de":  "Klopfer: Fäustlinge"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[588].name",
+        "de":  "Fräulein Häschen: Fäustlinge"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[589].name",
+        "de":  "Feuer-Samurai: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[58].name",
+        "de":  "KH 3D Sora"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[590].name",
+        "de":  "Feuer-Samurai: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[591].name",
+        "de":  "Wasser-Samurai: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[592].name",
+        "de":  "Wasser-Samurai: Panzerhandschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[593].name",
+        "de":  "KH Riku: Schweißbänder \u0026 Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[594].name",
+        "de":  "KH Riku: Schweißbänder \u0026 Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[595].name",
+        "de":  "KH 3D Riku: Schweißbänder"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[596].name",
+        "de":  "KH 3D Riku: Schweißbänder"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[597].name",
+        "de":  "Weiße Hortensie: Armreif"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[598].name",
+        "de":  "Himmelblaue Hortensie: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[599].name",
+        "de":  "Schwarze Hortensie: Armreif"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[59].name",
+        "de":  "KH 3D Sora"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[5].name",
+        "de":  "Moderne Schuluniform"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[600].name",
+        "de":  "Rosa Hortensie: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[601].name",
+        "de":  "KH II König Micky: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[602].name",
+        "de":  "KH II König Micky: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[603].name",
+        "de":  "KH CoM König Micky: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[604].name",
+        "de":  "KH CoM König Micky: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[605].name",
+        "de":  "KH Chip: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[606].name",
+        "de":  "KH Chip: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[607].name",
+        "de":  "KH Chap: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[608].name",
+        "de":  "KH Chap: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[609].name",
+        "de":  "Sommer-Schweißband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[60].name",
+        "de":  "Küken"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[610].name",
+        "de":  "Strand-Armband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[611].name",
+        "de":  "Sommer-Schmuckstück"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[612].name",
+        "de":  "Roter Flieger: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[613].name",
+        "de":  "Roter Flieger: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[614].name",
+        "de":  "Roter Pilot: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[615].name",
+        "de":  "Roter Pilot: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[616].name",
+        "de":  "Gelber Flieger: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[617].name",
+        "de":  "Gelber Flieger: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[618].name",
+        "de":  "Gelber Pilot: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[619].name",
+        "de":  "Gelber Pilot: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[61].name",
+        "de":  "Küken"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[620].name",
+        "de":  "Blauer Flieger: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[621].name",
+        "de":  "Blauer Flieger: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[622].name",
+        "de":  "Blauer Pilot: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[623].name",
+        "de":  "Blauer Pilot: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[624].name",
+        "de":  "Schwarzer Flieger: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[625].name",
+        "de":  "Schwarzer Flieger: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[626].name",
+        "de":  "Schwarzer Pilot: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[627].name",
+        "de":  "Schwarzer Pilot: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[628].name",
+        "de":  "Oranger Flieger: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[629].name",
+        "de":  "Oranger Flieger: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[62].name",
+        "de":  "Osterei"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[630].name",
+        "de":  "Oranger Pilot: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[631].name",
+        "de":  "Oranger Pilot: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[632].name",
+        "de":  "Neku Sakuraba: Schweißband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[633].name",
+        "de":  "Shiki Misaki: Schweißband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[634].name",
+        "de":  "Mr. Mew: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[635].name",
+        "de":  "Mr. Mew: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[636].name",
+        "de":  "Süßes oder Saures: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[637].name",
+        "de":  "Süßes oder Saures: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[638].name",
+        "de":  "Halloween-Sora: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[639].name",
+        "de":  "Halloween-Sora: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[63].name",
+        "de":  "Osterei"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[640].name",
+        "de":  "Halloween-Weihnachts-Sora: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[641].name",
+        "de":  "Halloween-Weihnachts-Sora: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[642].name",
+        "de":  "Weihnachts-Sora: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[643].name",
+        "de":  "Weihnachts-Sora: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[644].name",
+        "de":  "Erdbeer-Sahnetorte: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[645].name",
+        "de":  "Weihnachtsbär: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[646].name",
+        "de":  "Weihnachtsbär: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[647].name",
+        "de":  "Weihnachtsmann-Bär: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[648].name",
+        "de":  "Weihnachtsmann-Bär: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[649].name",
+        "de":  "Schneebär: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[64].name",
+        "de":  "Frühlingshase"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[650].name",
+        "de":  "Schneebär: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[651].name",
+        "de":  "Fröhlicher Bär: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[652].name",
+        "de":  "Fröhlicher Bär: Pfoten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[653].name",
+        "de":  "Organisation XIII: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[654].name",
+        "de":  "Organisation XIII: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[655].name",
+        "de":  "Erntearmbänder"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[656].name",
+        "de":  "Konditor"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[657].name",
+        "de":  "Konditor"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[658].name",
+        "de":  "Konditorin"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[659].name",
+        "de":  "Konditorin"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[65].name",
+        "de":  "Frühlingshase"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[660].name",
+        "de":  "Hinterlistiger Herzog"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[661].name",
+        "de":  "Hinterlistige Herzogin"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[662].name",
+        "de":  "Hinterlistiger Gentleman"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[663].name",
+        "de":  "Hinterlistige Lady"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[664].name",
+        "de":  "Amor"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[665].name",
+        "de":  "Amor"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[666].name",
+        "de":  "Cherub"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[667].name",
+        "de":  "Cherub"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[668].name",
+        "de":  "Süßer Baron"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[669].name",
+        "de":  "Süße Baronin"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[66].name",
+        "de":  "Klopfer"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[670].name",
+        "de":  "Süßer Prinz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[671].name",
+        "de":  "Süße Prinzessin"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[672].name",
+        "de":  "Der Prinz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[673].name",
+        "de":  "Schneewittchen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[674].name",
+        "de":  "Schuluniform"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[675].name",
+        "de":  "Schuluniform"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[676].name",
+        "de":  "Klassensprecher"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[677].name",
+        "de":  "Klassensprecher"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[678].name",
+        "de":  "Sportass"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[679].name",
+        "de":  "Sportass"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[67].name",
+        "de":  "Fräulein Häschen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[680].name",
+        "de":  "Klassenfahrt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[681].name",
+        "de":  "Klassenfahrt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[682].name",
+        "de":  "Ninja"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[683].name",
+        "de":  "Kunoichi"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[684].name",
+        "de":  "Ninja des Raben"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[685].name",
+        "de":  "Ninja des Nebels"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[686].name",
+        "de":  "Spielkarte"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[687].name",
+        "de":  "Alice in Schwarz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[688].name",
+        "de":  "Konditor: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[689].name",
+        "de":  "Konditor: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[68].name",
+        "de":  "Feuer-Samurai"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[690].name",
+        "de":  "Konditorin: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[691].name",
+        "de":  "Konditorin: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[692].name",
+        "de":  "Hinterlistiger Herzog: Zylinder"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[693].name",
+        "de":  "Hinterlistige Herzogin: Kopfschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[694].name",
+        "de":  "Hinterlistiger Gentleman: Hörner"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[695].name",
+        "de":  "Hinterlistige Lady: Kopfschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[696].name",
+        "de":  "Amor: Krone"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[697].name",
+        "de":  "Amor: Ohrenschützer"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[698].name",
+        "de":  "Cherub: Baskenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[699].name",
+        "de":  "Cherub: Ohrenschützer"
+    }
+]

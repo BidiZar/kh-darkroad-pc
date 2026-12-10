@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "main/text/drama/202350501.txt",
+        "de":  "Bist du Elrena?"
+    },
+    {
+        "id":  "main/text/drama/202350502.txt",
+        "de":  "Ja, die bin ich."
+    },
+    {
+        "id":  "main/text/drama/202350503.txt",
+        "de":  "Ich möchte dich nach meiner Schwester fragen ..."
+    },
+    {
+        "id":  "main/text/drama/202350504.txt",
+        "de":  "... Strelitzia."
+    },
+    {
+        "id":  "main/text/drama/202370101.txt",
+        "de":  "Strelitzia ist verschwunden?"
+    },
+    {
+        "id":  "main/text/drama/202370102.txt",
+        "de":  "Ja, und sie blieb meistens für sich, deshalb weiß ich nicht, was mit ihr passiert ist."
+    },
+    {
+        "id":  "main/text/drama/202370103.txt",
+        "de":  "Deinen Namen habe ich sie als einzigen je\nerwähnen hören. Ihr wart ein paarmal in\nderselben Gruppe, oder?"
+    },
+    {
+        "id":  "main/text/drama/202370104.txt",
+        "de":  "Ich dachte, vielleicht weißt du etwas."
+    },
+    {
+        "id":  "main/text/drama/202370105.txt",
+        "de":  "Ich kannte sie nicht sehr gut."
+    },
+    {
+        "id":  "main/text/drama/202370106.txt",
+        "de":  "Sie war die meiste Zeit allein."
+    },
+    {
+        "id":  "main/text/drama/202370107.txt",
+        "de":  "Wir haben über Missionen geredet, aber wir\nwaren nicht das, was man „Freunde“ nennt."
+    },
+    {
+        "id":  "main/text/drama/202370108.txt",
+        "de":  "Verstehe."
+    },
+    {
+        "id":  "main/text/drama/202370109.txt",
+        "de":  "Anfangs war sie unsicher, ob sie den Puste-\nblumen beitreten soll, aber ich konnte\nsie überzeugen."
+    },
+    {
+        "id":  "main/text/drama/202370110.txt",
+        "de":  "Danach hatte ich nicht oft Gelegenheit,\nsie zu sehen ..."
+    },
+    {
+        "id":  "main/text/drama/202370111.txt",
+        "de":  "... und dann merkte ich, dass ich sie schon\nlange gar nicht mehr gesehen habe."
+    },
+    {
+        "id":  "main/text/drama/202370112.txt",
+        "de":  "Ich habe sie ab und zu gesehen, aber wir haben nicht viel geredet."
+    },
+    {
+        "id":  "main/text/drama/202370113.txt",
+        "de":  "Sie schien immer auf jemanden\nzu warten."
+    },
+    {
+        "id":  "main/text/drama/202370114.txt",
+        "de":  "Auf jemanden?"
+    },
+    {
+        "id":  "main/text/drama/202370115.txt",
+        "de":  "Sie saß oft auf einem Dach am Brunnenplatz und wartete."
+    },
+    {
+        "id":  "main/text/drama/202370116.txt",
+        "de":  "Aber das ist eine Weile her."
+    },
+    {
+        "id":  "main/text/drama/202370117.txt",
+        "de":  "Weißt du noch, als Meisterin Ava diese Rede über Unionen hielt, die einander bekämpfen?"
+    },
+    {
+        "id":  "main/text/drama/202370118.txt",
+        "de":  "Daraus schien nie etwas zu werden ..."
+    },
+    {
+        "id":  "main/text/drama/202370119.txt",
+        "de":  "... aber es war ungefähr zu dieser Zeit."
+    },
+    {
+        "id":  "main/text/drama/202370120.txt",
+        "de":  "(Daraus wurde nichts, was? Das müssen\ndie neuen Erinnerungen sein, die sie bekamen.)"
+    },
+    {
+        "id":  "main/text/drama/202370121.txt",
+        "de":  "(Meine Schwester war also bis kurz vor\ndem Krieg noch da ...)"
+    },
+    {
+        "id":  "main/text/drama/202370122.txt",
+        "de":  "(Sie kann doch nicht hineingeraten\nsein, oder?)"
+    },
+    {
+        "id":  "main/text/drama/202370123.txt",
+        "de":  "Sie liegt dir wirklich am\nHerzen, oder?"
+    },
+    {
+        "id":  "main/text/drama/202370124.txt",
+        "de":  "Merkt man das?"
+    },
+    {
+        "id":  "main/text/drama/202370125.txt",
+        "de":  "Ich wünschte, ich könnte irgendwie helfen."
+    },
+    {
+        "id":  "main/text/drama/202370126.txt",
+        "de":  "Oh! Vielleicht kann ich das."
+    },
+    {
+        "id":  "main/text/drama/202370127.txt",
+        "de":  "Chirithy!"
+    },
+    {
+        "id":  "main/text/drama/202370128.txt",
+        "de":  "Hier bin –"
+    },
+    {
+        "id":  "main/text/drama/202370129.txt",
+        "de":  "Warst du nicht mit Strelitzias Chirithy befreundet?"
+    },
+    {
+        "id":  "main/text/drama/202370130.txt",
+        "de":  "Jep!"
+    },
+    {
+        "id":  "main/text/drama/202370131.txt",
+        "de":  "Habt ihr zwei je über sie\ngeredet?"
+    },
+    {
+        "id":  "main/text/drama/202370132.txt",
+        "de":  "Hmm."
+    },
+    {
+        "id":  "main/text/drama/202370133.txt",
+        "de":  "Du bist doch ein Unionsführer, oder?"
+    },
+    {
+        "id":  "main/text/drama/202370134.txt",
+        "de":  "Das ist Strelitzias großer Bruder, Lauriam."
+    },
+    {
+        "id":  "main/text/drama/202370135.txt",
+        "de":  "Sie scheint verschwunden\nzu sein."
+    },
+    {
+        "id":  "main/text/drama/202370136.txt",
+        "de":  "Fällt dir irgendetwas ein, das helfen könnte?"
+    },
+    {
+        "id":  "main/text/drama/202370137.txt",
+        "de":  "Hmm ..."
+    },
+    {
+        "id":  "main/text/drama/202370138.txt",
+        "de":  "Als ich sie zuletzt sah, suchte sie nach jemandem."
+    },
+    {
+        "id":  "main/text/drama/202370139.txt",
+        "de":  "Schon wieder dieser „Jemand“."
+    },
+    {
+        "id":  "main/text/drama/202370140.txt",
+        "de":  "Sie war wirklich neugierig auf diese Person,\nkannte aber nicht mal ihren Namen."
+    },
+    {
+        "id":  "main/text/drama/202370141.txt",
+        "de":  "Sie waren also keine Freunde?"
+    },
+    {
+        "id":  "main/text/drama/202370142.txt",
+        "de":  "Ich weiß nur, dass es jemand war, der nicht\nviel redete, den sie aber einladen wollte,\neine Pusteblume zu werden."
+    },
+    {
+        "id":  "main/text/drama/202370143.txt",
+        "de":  "Hast du sie zuletzt vor oder\nnach den Glocken gesehen?"
+    },
+    {
+        "id":  "main/text/drama/202370144.txt",
+        "de":  "Glocken?"
+    },
+    {
+        "id":  "main/text/drama/202370145.txt",
+        "de":  "Oh, ähm, ich glaube,\ndavor."
+    },
+    {
+        "id":  "main/text/drama/202370146.txt",
+        "de":  "Verstehe."
+    },
+    {
+        "id":  "main/text/drama/202370147.txt",
+        "de":  "(Sie ist also definitiv vor dem Schlüssel-\nschwertkrieg verschwunden.)"
+    },
+    {
+        "id":  "main/text/drama/202370148.txt",
+        "de":  "(Vielleicht ist dieser „Jemand“ der Schlüssel,\num herauszufinden, was passiert ist.)"
+    },
+    {
+        "id":  "main/text/drama/202370149.txt",
+        "de":  "Das letzte Mal habe ich sie hier in der Nähe gesehen."
+    },
+    {
+        "id":  "main/text/drama/202370150.txt",
+        "de":  "Ich habe mich mit ihrem Chirithy unterhalten, aber als Leute in dieses Haus gingen ..."
+    },
+    {
+        "id":  "main/text/drama/202370151.txt",
+        "de":  "... eilte ihr Chirithy zurück zu\nStrelitzia."
+    },
+    {
+        "id":  "main/text/drama/202370152.txt",
+        "de":  "Kurz darauf wurden die neuen Unions-\nführer verkündet, und da erkannte ich\neinen von ihnen:"
+    },
+    {
+        "id":  "main/text/drama/202370153.txt",
+        "de":  "Skuld."
+    },
+    {
+        "id":  "main/text/drama/202370154.txt",
+        "de":  "Skuld!?"
+    },
+    {
+        "id":  "main/text/drama/202370155.txt",
+        "de":  "Hilft dir das irgendwie?"
+    },
+    {
+        "id":  "main/text/drama/202370156.txt",
+        "de":  "Ja, das tut es."
+    },
+    {
+        "id":  "main/text/drama/202370157.txt",
+        "de":  "Sagst du mir Bescheid, wenn dir noch etwas einfällt?"
+    },
+    {
+        "id":  "main/text/drama/202370158.txt",
+        "de":  "Natürlich."
+    },
+    {
+        "id":  "main/text/drama/202370159.txt",
+        "de":  "Danke. Bis später."
+    },
+    {
+        "id":  "main/text/drama/202370160.txt",
+        "de":  "Wo gehst du hin?"
+    },
+    {
+        "id":  "main/text/drama/202370161.txt",
+        "de":  "Hier wurde sie zuletzt gesehen,\noder?"
+    },
+    {
+        "id":  "main/text/drama/202370162.txt",
+        "de":  "Vielleicht gibt es einen Hinweis."
+    },
+    {
+        "id":  "main/text/drama/202370163.txt",
+        "de":  "Seit wann kümmern dich andere?"
+    },
+    {
+        "id":  "main/text/drama/202370164.txt",
+        "de":  "Pssst, du!"
+    },
+    {
+        "id":  "main/text/drama/202370201.txt",
+        "de":  "Hallo."
+    },
+    {
+        "id":  "main/text/drama/202370202.txt",
+        "de":  "Gut, du bist da."
+    },
+    {
+        "id":  "main/text/drama/202370203.txt",
+        "de":  "Ich wusste nicht, dass du so bald\nauftauchst."
+    },
+    {
+        "id":  "main/text/drama/202370204.txt",
+        "de":  "Sonst hätte ich gewartet, über\nShift Pr– zu reden."
+    },
+    {
+        "id":  "main/text/drama/202370205.txt",
+        "de":  "Skuld, ich muss dich etwas fragen."
+    },
+    {
+        "id":  "main/text/drama/202370206.txt",
+        "de":  "Mich?"
+    },
+    {
+        "id":  "main/text/drama/202370207.txt",
+        "de":  "So ist das also passiert."
+    },
+    {
+        "id":  "main/text/drama/202370208.txt",
+        "de":  "Tut mir leid, dass ich keine Hilfe bin."
+    },
+    {
+        "id":  "main/text/drama/202370209.txt",
+        "de":  "Nein, schon gut. Trotzdem\ndanke."
+    },
+    {
+        "id":  "main/text/drama/202370210.txt",
+        "de":  "Meine Schwester hat so ein gutes Herz."
+    },
+    {
+        "id":  "main/text/drama/202370211.txt",
+        "de":  "Es würde mich nicht wundern, wenn sie beim\nVersuch, diesen „Jemand“ zu retten, versehentlich\nin den Krieg geraten wäre."
+    },
+    {
+        "id":  "main/text/drama/202370212.txt",
+        "de":  "Oh nein ..."
+    },
+    {
+        "id":  "main/text/drama/202370213.txt",
+        "de":  "Wenn ich darf."
+    },
+    {
+        "id":  "main/text/drama/202370214.txt",
+        "de":  "Was ist?"
+    },
+    {
+        "id":  "main/text/drama/202370215.txt",
+        "de":  "Wir wissen, dass deine Schwester bis zum Läuten der Glocken nach diesem „Jemand“\nsuchte ..."
+    },
+    {
+        "id":  "main/text/drama/202370216.txt",
+        "de":  "... um ihn einzuladen, den Puste-\nblumen beizutreten."
+    },
+    {
+        "id":  "main/text/drama/202370217.txt",
+        "de":  "Daraus können wir schließen, dass deine\nSchwester, die bereits Mitglied war ..."
+    },
+    {
+        "id":  "main/text/drama/202370218.txt",
+        "de":  "... ihn während Meisterin Avas Rede nicht\nam Brunnenplatz gesehen hat."
+    },
+    {
+        "id":  "main/text/drama/202370219.txt",
+        "de":  "Und wenn diese Person an jenem Tag\nnicht dort war ..."
+    },
+    {
+        "id":  "main/text/drama/202370220.txt",
+        "de":  "... hat sie sehr wahrscheinlich im\nSchlüsselschwertkrieg gekämpft."
+    },
+    {
+        "id":  "main/text/drama/202370221.txt",
+        "de":  "Und noch etwas."
+    },
+    {
+        "id":  "main/text/drama/202370222.txt",
+        "de":  "Deine Schwester zögerte, eine Pusteblume zu werden, und doch ..."
+    },
+    {
+        "id":  "main/text/drama/202370223.txt",
+        "de":  "... trat sie nicht nur bei, sondern wollte\nunbedingt, dass auch dieser „Jemand“\nbeitritt."
+    },
+    {
+        "id":  "main/text/drama/202370224.txt",
+        "de":  "Rätselhaft, nicht wahr?"
+    },
+    {
+        "id":  "main/text/drama/202370225.txt",
+        "de":  "..."
+    },
+    {
+        "id":  "main/text/drama/202370226.txt",
+        "de":  "Ich glaube ... ich weiß vielleicht, wer diese Person ist."
+    },
+    {
+        "id":  "main/text/drama/202370227.txt",
+        "de":  "Wirklich?"
+    },
+    {
+        "id":  "main/text/drama/202370228.txt",
+        "de":  "Jemand, der nicht sehr\ngesprächig ist und nicht zu\nden Pusteblumen gehörte."
+    },
+    {
+        "id":  "main/text/drama/202370229.txt",
+        "de":  "Oh!"
+    },
+    {
+        "id":  "main/text/drama/202370230.txt",
+        "de":  "Du weißt, wer es ist?"
+    },
+    {
+        "id":  "main/text/drama/202370231.txt",
+        "de":  "Ein Freund von mir."
+    },
+    {
+        "id":  "main/text/drama/202370301.txt",
+        "de":  "Lange nicht gesehen!"
+    },
+    {
+        "id":  "main/text/drama/202370302.txt",
+        "de":  "Ich weiß, wir hatten in letzter Zeit kaum\nGelegenheit zu reden, aber ich war total eingespannt."
+    },
+    {
+        "id":  "main/text/drama/202370303.txt",
+        "de":  "Ich habe gehört, dass du bei deinen Missionen richtig gut bist!"
+    },
+    {
+        "id":  "main/text/drama/202370304.txt",
+        "de":  "Du hast sicher auch viel zu tun."
+    },
+    {
+        "id":  "main/text/drama/202370305.txt",
+        "de":  "Herr Unionsführer."
+    },
+    {
+        "id":  "main/text/drama/202370306.txt",
+        "de":  "Es ist ein bisschen hektisch."
+    },
+    {
+        "id":  "main/text/drama/202370307.txt",
+        "de":  "Wie geht\u0027s Skuld?"
+    },
+    {
+        "id":  "main/text/drama/202370308.txt",
+        "de":  "Gut. Sie ist eine große Hilfe."
+    },
+    {
+        "id":  "main/text/drama/202370309.txt",
+        "de":  "Worüber wolltest du heute also reden?"
+    },
+    {
+        "id":  "main/text/drama/202370310.txt",
+        "de":  "Jemand möchte dich kennenlernen."
+    },
+    {
+        "id":  "main/text/drama/202370311.txt",
+        "de":  "Du kennst die Unionsführer, oder?"
+    },
+    {
+        "id":  "main/text/drama/202370312.txt",
+        "de":  "Ich bin Lauriam."
+    },
+    {
+        "id":  "main/text/drama/202370313.txt",
+        "de":  "Freut mich, dich kennenzulernen."
+    },
+    {
+        "id":  "main/text/drama/202370314.txt",
+        "de":  "Ich würde dir gern ein paar Fragen stellen."
+    },
+    {
+        "id":  "main/text/drama/202370315.txt",
+        "de":  "Ist das in Ordnung?"
+    },
+    {
+        "id":  "main/text/drama/202370316.txt",
+        "de":  "Du weißt es also auch nicht,\nwas?"
+    },
+    {
+        "id":  "main/text/drama/202370317.txt",
+        "de":  "Aber eines hat es geklärt."
+    },
+    {
+        "id":  "main/text/drama/202370318.txt",
+        "de":  "Das stimmt."
+    },
+    {
+        "id":  "main/text/drama/202370319.txt",
+        "de":  "?"
+    },
+    {
+        "id":  "main/text/drama/202370320.txt",
+        "de":  "Nun, ich muss mich\nentschuldigen."
+    },
+    {
+        "id":  "main/text/drama/202370321.txt",
+        "de":  "Ich muss noch woanders\nhin."
+    },
+    {
+        "id":  "main/text/drama/202370322.txt",
+        "de":  "Musst du auch gehen?"
+    },
+    {
+        "id":  "main/text/drama/202370323.txt",
+        "de":  "Nein, ich dachte, wir könnten den Tag zusammen verbringen, wenn du nichts\nanderes vorhast."
+    },
+    {
+        "id":  "main/text/drama/202370324.txt",
+        "de":  "${PLAYER}."
+    },
+    {
+        "id":  "main/text/drama/202370325.txt",
+        "de":  "Es war schön, dich kennenzulernen."
+    },
+    {
+        "id":  "main/text/drama/202370326.txt",
+        "de":  "Das ergibt für dich vielleicht nicht viel Sinn, aber bitte ..."
+    },
+    {
+        "id":  "main/text/drama/202370327.txt",
+        "de":  "... behalte meine Schwester in deinem Herzen, ja?"
+    },
+    {
+        "id":  "main/text/drama/202370328.txt",
+        "de":  "Danke."
+    },
+    {
+        "id":  "main/text/drama/202370329.txt",
+        "de":  "Was machen wir heute?"
+    },
+    {
+        "id":  "main/text/drama/202370330.txt",
+        "de":  "Hm, mal sehen ..."
+    },
+    {
+        "id":  "main/text/drama/202370401.txt",
+        "de":  "Hallo."
+    },
+    {
+        "id":  "main/text/drama/202370402.txt",
+        "de":  "Hi! Danke, dass du gekommen bist."
+    },
+    {
+        "id":  "main/text/drama/202370403.txt",
+        "de":  "Kein Problem. Danke für eure Hilfe."
+    },
+    {
+        "id":  "main/text/drama/202370404.txt",
+        "de":  "Ich habe inzwischen einiges herausgefunden."
+    },
+    {
+        "id":  "main/text/drama/202370405.txt",
+        "de":  "Das ist wunderbar!"
+    },
+    {
+        "id":  "main/text/drama/202370406.txt",
+        "de":  "Wir haben tatsächlich auch\netwas gefunden."
+    },
+    {
+        "id":  "main/text/drama/202370407.txt",
+        "de":  "Oh?"
+    },
+    {
+        "id":  "main/text/drama/202370408.txt",
+        "de":  "Nachdem du gegangen warst,\nhaben wir uns drinnen umgesehen."
+    },
+    {
+        "id":  "main/text/drama/202370501.txt",
+        "de":  "Dieser Ort ist mir\nunheimlich."
+    },
+    {
+        "id":  "main/text/drama/202370502.txt",
+        "de":  "Mir auch."
+    },
+    {
+        "id":  "main/text/drama/202370503.txt",
+        "de":  "!"
+    },
+    {
+        "id":  "main/text/drama/202370504.txt",
+        "de":  "Ist da jemand!?"
+    },
+    {
+        "id":  "main/text/drama/202370505.txt",
+        "de":  "Sollen wir zurückgehen?"
+    },
+    {
+        "id":  "main/text/drama/202370506.txt",
+        "de":  "I-ich finde, ja."
+    },
+    {
+        "id":  "main/text/drama/202370507.txt",
+        "de":  "Ack!"
+    },
+    {
+        "id":  "main/text/drama/202370508.txt",
+        "de":  "Waaah! Ein Geist!"
+    },
+    {
+        "id":  "main/text/drama/202370509.txt",
+        "de":  "Ich ... wü..."
+    },
+    {
+        "id":  "main/text/drama/202370510.txt",
+        "de":  "Warte!"
+    },
+    {
+        "id":  "main/text/drama/202370511.txt",
+        "de":  "Strelitzia!"
+    },
+    {
+        "id":  "main/text/drama/202370512.txt",
+        "de":  "Was ... war das?"
+    },
+    {
+        "id":  "main/text/drama/202370601.txt",
+        "de":  "W-warte!"
+    },
+    {
+        "id":  "main/text/drama/202370602.txt",
+        "de":  "Strelitzia!"
+    },
+    {
+        "id":  "main/text/drama/202370603.txt",
+        "de":  "Strelitzia!"
+    },
+    {
+        "id":  "main/text/drama/202370604.txt",
+        "de":  "Strelitzia ..."
+    },
+    {
+        "id":  "main/text/drama/202370605.txt",
+        "de":  "Wir sind ein paarmal zurück-\ngekommen, aber wir haben\nsie nie wieder gesehen."
+    },
+    {
+        "id":  "main/text/drama/202370606.txt",
+        "de":  "..."
+    },
+    {
+        "id":  "main/text/drama/202370607.txt",
+        "de":  "Außerdem –"
+    },
+    {
+        "id":  "main/text/drama/202370608.txt",
+        "de":  "Außerdem!"
+    },
+    {
+        "id":  "main/text/drama/202370609.txt",
+        "de":  "Mir ist etwas eingefallen."
+    },
+    {
+        "id":  "main/text/drama/202370610.txt",
+        "de":  "Etwas, das Strelitzias Chirithy\nbei unserem letzten Gespräch\nerwähnt hat."
+    },
+    {
+        "id":  "main/text/drama/202370611.txt",
+        "de":  "Sie kennt nicht mal den Namen?"
+    },
+    {
+        "id":  "main/text/drama/202370612.txt",
+        "de":  "Nö."
+    },
+    {
+        "id":  "main/text/drama/202370613.txt",
+        "de":  "Warum will sie diese Person\nzu den Pusteblumen einladen?"
+    },
+    {
+        "id":  "main/text/drama/202370614.txt",
+        "de":  "Na ja ..."
+    },
+    {
+        "id":  "main/text/drama/202370615.txt",
+        "de":  "Ich darf nicht viel sagen ..."
+    },
+    {
+        "id":  "main/text/drama/202370616.txt",
+        "de":  "... aber sie will die Person vor dem\nKrieg retten, der bald –"
+    },
+    {
+        "id":  "main/text/drama/202370617.txt",
+        "de":  "Hä!?"
+    },
+    {
+        "id":  "main/text/drama/202370618.txt",
+        "de":  "Waaas?"
+    },
+    {
+        "id":  "main/text/drama/202370619.txt",
+        "de":  "Tut mir leid, ich muss los!"
+    },
+    {
+        "id":  "main/text/drama/202370620.txt",
+        "de":  "Waaas?"
+    },
+    {
+        "id":  "main/text/drama/202370621.txt",
+        "de":  "Ihr Chirithy hat von einem Krieg gesprochen?"
+    },
+    {
+        "id":  "main/text/drama/202370622.txt",
+        "de":  "Bist du sicher?"
+    },
+    {
+        "id":  "main/text/drama/202370623.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/202370624.txt",
+        "de":  "Meisterin Ava hat in ihrer Rede von\neinem Krieg gesprochen."
+    },
+    {
+        "id":  "main/text/drama/202370625.txt",
+        "de":  "Aber er fand nie statt. Das war seltsam."
+    },
+    {
+        "id":  "main/text/drama/202370626.txt",
+        "de":  "(Strelitzia war sicher, dass der Schlüssel-\nschwertkrieg Wirklichkeit werden würde.)"
+    },
+    {
+        "id":  "main/text/drama/202370627.txt",
+        "de":  "(Aber woher konnte sie das wissen?)"
+    },
+    {
+        "id":  "main/text/drama/202370701.txt",
+        "de":  "Deine Schwester zögerte, eine Pusteblume zu werden, und doch ..."
+    },
+    {
+        "id":  "main/text/drama/202370702.txt",
+        "de":  "... trat sie nicht nur bei, sondern wollte\nunbedingt, dass auch dieser „Jemand“\nbeitritt."
+    },
+    {
+        "id":  "main/text/drama/202370703.txt",
+        "de":  "Rätselhaft, nicht wahr?"
+    },
+    {
+        "id":  "main/text/drama/202370704.txt",
+        "de":  "..."
+    },
+    {
+        "id":  "main/text/drama/202370705.txt",
+        "de":  "(Vielleicht weiß Brain etwas.)"
+    },
+    {
+        "id":  "main/text/drama/202370801.txt",
+        "de":  "Raus damit, Ven."
+    },
+    {
+        "id":  "main/text/drama/202370802.txt",
+        "de":  "Oh, sorry. Es ist nur, dass du\ndieses Buch gar nicht mehr\nweglegst."
+    },
+    {
+        "id":  "main/text/drama/202370803.txt",
+        "de":  "Ich habe mich gefragt, was\ndu da liest."
+    },
+    {
+        "id":  "main/text/drama/202370804.txt",
+        "de":  "Ich wusste, dass Ephemer neugierig ist."
+    },
+    {
+        "id":  "main/text/drama/202370805.txt",
+        "de":  "Aber du, Brain, schießt den Vogel ab."
+    },
+    {
+        "id":  "main/text/drama/202370806.txt",
+        "de":  "Ich habe einen Plan."
+    },
+    {
+        "id":  "main/text/drama/202370807.txt",
+        "de":  "Hä?"
+    },
+    {
+        "id":  "main/text/drama/202370808.txt",
+        "de":  "Was für einen Plan?"
+    },
+    {
+        "id":  "main/text/drama/202370809.txt",
+        "de":  "Wir steuern immer noch auf die unvermeidliche Zerstörung zu."
+    },
+    {
+        "id":  "main/text/drama/202370810.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/202370811.txt",
+        "de":  "Und das werde ich ändern."
+    },
+    {
+        "id":  "main/text/drama/202370812.txt",
+        "de":  "Diese Welt ist auf dem Weg\nin die Zerstörung."
+    },
+    {
+        "id":  "main/text/drama/202370813.txt",
+        "de":  "Die Erinnerungen der Leute an den\nSchlüsselschwertkrieg zu überschreiben,\nhat daran nichts geändert.\fAlso habe ich mir einen Plan ausgedacht."
+    },
+    {
+        "id":  "main/text/drama/202370814.txt",
+        "de":  "Ich werde zu einem Virus und überschreibe das Programm, das die Zukunft dieser Welt ist."
+    },
+    {
+        "id":  "main/text/drama/202370901.txt",
+        "de":  "So viel Spaß hatte ich schon\nlange nicht mehr!"
+    },
+    {
+        "id":  "main/text/drama/202370902.txt",
+        "de":  "Danke, ${PLAYER}!"
+    },
+    {
+        "id":  "main/text/drama/202370903.txt",
+        "de":  "Es tut gut, ab und zu mal\neine Pause zu machen."
+    },
+    {
+        "id":  "main/text/drama/202370904.txt",
+        "de":  "Hoffentlich sehen wir dich bald wieder!"
+    },
+    {
+        "id":  "main/text/drama/202370905.txt",
+        "de":  "Natürlich!"
+    }
+]

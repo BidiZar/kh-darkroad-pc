@@ -1,0 +1,830 @@
+[
+    {
+        "id":  "main/text/drama/202310401.txt",
+        "de":  "Hallo, Chirithy."
+    },
+    {
+        "id":  "main/text/drama/202310402.txt",
+        "de":  "Hallo, Chirithy."
+    },
+    {
+        "id":  "main/text/drama/202310403.txt",
+        "de":  "Du bist ${PLAYER}, oder?"
+    },
+    {
+        "id":  "main/text/drama/202310404.txt",
+        "de":  "Richtig."
+    },
+    {
+        "id":  "main/text/drama/202310405.txt",
+        "de":  "Richtig!"
+    },
+    {
+        "id":  "main/text/drama/202310406.txt",
+        "de":  "Das könnte ein bisschen pieksen."
+    },
+    {
+        "id":  "main/text/drama/202310407.txt",
+        "de":  "Hä?"
+    },
+    {
+        "id":  "main/text/drama/202310408.txt",
+        "de":  "Auaaa!"
+    },
+    {
+        "id":  "main/text/drama/202310409.txt",
+        "de":  "Wofür war das denn?"
+    },
+    {
+        "id":  "main/text/drama/202310410.txt",
+        "de":  "Dafür."
+    },
+    {
+        "id":  "main/text/drama/202310411.txt",
+        "de":  "?"
+    },
+    {
+        "id":  "main/text/drama/202310412.txt",
+        "de":  "Was ist das?"
+    },
+    {
+        "id":  "main/text/drama/202310413.txt",
+        "de":  "Ich habe ein Geschenk für dich!"
+    },
+    {
+        "id":  "main/text/drama/202310414.txt",
+        "de":  "Ein kleines Dankeschön für all\ndeine harte Arbeit."
+    },
+    {
+        "id":  "main/text/drama/202310415.txt",
+        "de":  "Ta-ta-taaa!"
+    },
+    {
+        "id":  "main/text/drama/202310416.txt",
+        "de":  "Dein ganz eigener Geist!"
+    },
+    {
+        "id":  "main/text/drama/202310417.txt",
+        "de":  "Geist?"
+    },
+    {
+        "id":  "main/text/drama/202310501.txt",
+        "de":  "Dieser Kleine begleitet dich auf deinem Abenteuer."
+    },
+    {
+        "id":  "main/text/drama/202310502.txt",
+        "de":  "Vertragt euch, okay?"
+    },
+    {
+        "id":  "main/text/drama/202320101.txt",
+        "de":  "Bist du sicher, dass du das machen willst?"
+    },
+    {
+        "id":  "main/text/drama/202320102.txt",
+        "de":  "Dieser Mann hat eine stattliche Belohnung für die andere Hälfte des goldenen Skarabäus geboten."
+    },
+    {
+        "id":  "main/text/drama/202320103.txt",
+        "de":  "Eine SEHR stattliche Belohnung."
+    },
+    {
+        "id":  "main/text/drama/202320104.txt",
+        "de":  "Da ist was faul."
+    },
+    {
+        "id":  "main/text/drama/202320105.txt",
+        "de":  "Vielleicht weiß Aladdin etwas."
+    },
+    {
+        "id":  "main/text/drama/202320106.txt",
+        "de":  "Oh!"
+    },
+    {
+        "id":  "main/text/drama/202320107.txt",
+        "de":  "Da kommt er! Viel Glück!"
+    },
+    {
+        "id":  "main/text/drama/202320108.txt",
+        "de":  "Hast du ihn?"
+    },
+    {
+        "id":  "main/text/drama/202320109.txt",
+        "de":  "Schnell!"
+    },
+    {
+        "id":  "main/text/drama/202320110.txt",
+        "de":  "Folge der Spur!"
+    },
+    {
+        "id":  "main/text/drama/202320201.txt",
+        "de":  "Endlich, nach all den Jahren\nder Suche ..."
+    },
+    {
+        "id":  "main/text/drama/202320202.txt",
+        "de":  "Die Höhle der Wunder!"
+    },
+    {
+        "id":  "main/text/drama/202320203.txt",
+        "de":  "*krächz* Höhle der Wunder!"
+    },
+    {
+        "id":  "main/text/drama/202320204.txt",
+        "de":  "Denk daran ..."
+    },
+    {
+        "id":  "main/text/drama/202320205.txt",
+        "de":  "Du musst mir die Lampe bringen."
+    },
+    {
+        "id":  "main/text/drama/202320206.txt",
+        "de":  "Wer stört meinen Schlummer?"
+    },
+    {
+        "id":  "main/text/drama/202320207.txt",
+        "de":  "Wisse dies: Nur einer darf\nhier eintreten."
+    },
+    {
+        "id":  "main/text/drama/202320208.txt",
+        "de":  "Nur einer, dessen Wert tief im Inneren liegt. Ein\nungeschliffener Diamant."
+    },
+    {
+        "id":  "main/text/drama/202320209.txt",
+        "de":  "Worauf wartest du?\nGeh schon!"
+    },
+    {
+        "id":  "main/text/drama/202320210.txt",
+        "de":  "Sucht ihn ..."
+    },
+    {
+        "id":  "main/text/drama/202320211.txt",
+        "de":  "den ungeschliffenen Diamanten."
+    },
+    {
+        "id":  "main/text/drama/202320212.txt",
+        "de":  "Ich fass es nicht. Was machen wir jetzt?\nWir kommen nie an diese\nblöde Lampe ran!"
+    },
+    {
+        "id":  "main/text/drama/202320213.txt",
+        "de":  "Ich muss ihn finden."
+    },
+    {
+        "id":  "main/text/drama/202320214.txt",
+        "de":  "Diesen ... ungeschliffenen Diamanten."
+    },
+    {
+        "id":  "main/text/drama/202320301.txt",
+        "de":  "Ich hab doch gesagt, da\nist was faul!"
+    },
+    {
+        "id":  "main/text/drama/202320302.txt",
+        "de":  "Na ja, das war\u0027s dann."
+    },
+    {
+        "id":  "main/text/drama/202320303.txt",
+        "de":  "Sag mal, wo wir schon hier\nsind, wollen wir nicht Aladdin besuchen?"
+    },
+    {
+        "id":  "main/text/drama/202320401.txt",
+        "de":  "Es wird dunkel. Machen wir\nfür heute Schluss."
+    },
+    {
+        "id":  "main/text/drama/202320402.txt",
+        "de":  "Guten Morgen, Schlafmütze!\nBereit für den Tag?"
+    },
+    {
+        "id":  "main/text/drama/202320501.txt",
+        "de":  "Wer bist du?"
+    },
+    {
+        "id":  "main/text/drama/202320502.txt",
+        "de":  "Ich verlange eine Antwort."
+    },
+    {
+        "id":  "main/text/drama/202320503.txt",
+        "de":  "Wir müssen ihr helfen, Abu!"
+    },
+    {
+        "id":  "main/text/drama/202320504.txt",
+        "de":  "Komm schon!"
+    },
+    {
+        "id":  "main/text/drama/202320505.txt",
+        "de":  "Alles in Ordnung?"
+    },
+    {
+        "id":  "main/text/drama/202320506.txt",
+        "de":  "Ja, danke. Darf ich wissen,\nwem ich dan – ?"
+    },
+    {
+        "id":  "main/text/drama/202320507.txt",
+        "de":  "Vertraust du mir?"
+    },
+    {
+        "id":  "main/text/drama/202320508.txt",
+        "de":  "Hier lang!"
+    },
+    {
+        "id":  "main/text/drama/202320601.txt",
+        "de":  "Teilt euch, Sande der Zeit."
+    },
+    {
+        "id":  "main/text/drama/202320602.txt",
+        "de":  "Zeigt mir den, der die Höhle betreten kann."
+    },
+    {
+        "id":  "main/text/drama/202320603.txt",
+        "de":  "Ja, ja! Da ist er. Mein ungeschliffener Diamant!"
+    },
+    {
+        "id":  "main/text/drama/202320604.txt",
+        "de":  "Lassen wir ihm von den Wachen eine Einladung in den Palast überbringen, ja?"
+    },
+    {
+        "id":  "main/text/drama/202320701.txt",
+        "de":  "Wohnst du hier?"
+    },
+    {
+        "id":  "main/text/drama/202320702.txt",
+        "de":  "Ja, nur ich und Abu. Wir\nkommen und gehen, wie wir wollen."
+    },
+    {
+        "id":  "main/text/drama/202320703.txt",
+        "de":  "Klingt fabelhaft."
+    },
+    {
+        "id":  "main/text/drama/202320704.txt",
+        "de":  "Na ja, es ist nicht viel, aber\nman hat eine tolle Aussicht."
+    },
+    {
+        "id":  "main/text/drama/202320705.txt",
+        "de":  "Der Palast sieht ziemlich\ntoll aus, oder?"
+    },
+    {
+        "id":  "main/text/drama/202320706.txt",
+        "de":  "... Er ist wundervoll."
+    },
+    {
+        "id":  "main/text/drama/202320707.txt",
+        "de":  "Äh ... Und, woher kommst du?"
+    },
+    {
+        "id":  "main/text/drama/202320708.txt",
+        "de":  "Was spielt das für eine Rolle?"
+    },
+    {
+        "id":  "main/text/drama/202320709.txt",
+        "de":  "Ich bin weggelaufen und gehe\nNICHT zurück."
+    },
+    {
+        "id":  "main/text/drama/202320710.txt",
+        "de":  "Echt? Wieso?"
+    },
+    {
+        "id":  "main/text/drama/202320711.txt",
+        "de":  "Mein Vater zwingt mich zu\nheiraten."
+    },
+    {
+        "id":  "main/text/drama/202320712.txt",
+        "de":  "Oh, das ist – das ist furchtbar."
+    },
+    {
+        "id":  "main/text/drama/202320713.txt",
+        "de":  "Da bist du ja!"
+    },
+    {
+        "id":  "main/text/drama/202320714.txt",
+        "de":  "Ab in den Kerker mit dir,\nJunge!"
+    },
+    {
+        "id":  "main/text/drama/202320715.txt",
+        "de":  "Lasst ihn los."
+    },
+    {
+        "id":  "main/text/drama/202320716.txt",
+        "de":  "Auf Befehl der Prinzessin."
+    },
+    {
+        "id":  "main/text/drama/202320717.txt",
+        "de":  "Prinzessin Jasmin!"
+    },
+    {
+        "id":  "main/text/drama/202320718.txt",
+        "de":  "Die Prinzessin!?"
+    },
+    {
+        "id":  "main/text/drama/202320719.txt",
+        "de":  "Tut, was ich befehle. Lasst\nihn frei."
+    },
+    {
+        "id":  "main/text/drama/202320720.txt",
+        "de":  "Äh ... Das würde ich, Prinzessin, aber\nmeine Befehle kommen von Dschafar."
+    },
+    {
+        "id":  "main/text/drama/202320721.txt",
+        "de":  "Das müsst Ihr mit ihm klären."
+    },
+    {
+        "id":  "main/text/drama/202320722.txt",
+        "de":  "Glaubt mir, das werde ich."
+    },
+    {
+        "id":  "main/text/drama/202320801.txt",
+        "de":  "Ich frage mich, worüber die sich so freuen."
+    },
+    {
+        "id":  "main/text/drama/202320802.txt",
+        "de":  "Willst du wissen, warum wir feiern?"
+    },
+    {
+        "id":  "main/text/drama/202320803.txt",
+        "de":  "Weil wir endlich diese\nStraßenratte Aladdin geschnappt haben."
+    },
+    {
+        "id":  "main/text/drama/202320804.txt",
+        "de":  "Jetzt ist er, wo er hingehört – hinter Gittern!"
+    },
+    {
+        "id":  "main/text/drama/202320805.txt",
+        "de":  "Aladdin hat immer versucht, den\nLeuten in dieser Stadt zu helfen."
+    },
+    {
+        "id":  "main/text/drama/202320806.txt",
+        "de":  "Was kann da passiert sein?"
+    },
+    {
+        "id":  "main/text/drama/202320807.txt",
+        "de":  "Gehen wir zu Aladdins Haus\nund sehen, ob wir das\nherausfinden!"
+    },
+    {
+        "id":  "main/text/drama/202320901.txt",
+        "de":  "Sie war die Prinzessin. Ich\nfasse es nicht."
+    },
+    {
+        "id":  "main/text/drama/202320902.txt",
+        "de":  "Abu!"
+    },
+    {
+        "id":  "main/text/drama/202320903.txt",
+        "de":  "Hilf mir hier raus."
+    },
+    {
+        "id":  "main/text/drama/202320904.txt",
+        "de":  "Keine Sorge, Abu. Ich werde\nsie nie wiedersehen."
+    },
+    {
+        "id":  "main/text/drama/202320905.txt",
+        "de":  "Ich bin eine Straßenratte, schon vergessen,\nund es gibt ein Gesetz."
+    },
+    {
+        "id":  "main/text/drama/202320906.txt",
+        "de":  "Sie muss einen Prinzen heiraten."
+    },
+    {
+        "id":  "main/text/drama/202320907.txt",
+        "de":  "Ich bin ein ..."
+    },
+    {
+        "id":  "main/text/drama/202320908.txt",
+        "de":  "Ich bin ein Narr."
+    },
+    {
+        "id":  "main/text/drama/202320909.txt",
+        "de":  "Ein Narr bist du nur, wenn du\naufgibst, Junge."
+    },
+    {
+        "id":  "main/text/drama/202320910.txt",
+        "de":  "Wer bist du?"
+    },
+    {
+        "id":  "main/text/drama/202320911.txt",
+        "de":  "Ein armseliger Gefangener,\nwie du."
+    },
+    {
+        "id":  "main/text/drama/202320912.txt",
+        "de":  "Aber zusammen können wir\nvielleicht mehr sein."
+    },
+    {
+        "id":  "main/text/drama/202320913.txt",
+        "de":  "Ich höre."
+    },
+    {
+        "id":  "main/text/drama/202320914.txt",
+        "de":  "Es gibt eine Höhle, Junge."
+    },
+    {
+        "id":  "main/text/drama/202320915.txt",
+        "de":  "Eine Höhle der Wunder."
+    },
+    {
+        "id":  "main/text/drama/202320916.txt",
+        "de":  "Voller Schätze, die deine kühnsten Träume übertreffen."
+    },
+    {
+        "id":  "main/text/drama/202320917.txt",
+        "de":  "Schätze genug, um sogar deine\nPrinzessin zu beeindrucken ..."
+    },
+    {
+        "id":  "main/text/drama/202320918.txt",
+        "de":  "möchte ich wetten."
+    },
+    {
+        "id":  "main/text/drama/202320919.txt",
+        "de":  "Aber das Gesetz sagt, nur ein\nPrinz darf heiraten –"
+    },
+    {
+        "id":  "main/text/drama/202320920.txt",
+        "de":  "Du kennst doch die goldene\nRegel, oder, Junge?"
+    },
+    {
+        "id":  "main/text/drama/202320921.txt",
+        "de":  "Wer das Gold hat, macht die\nRegeln. Ha ha ha!"
+    },
+    {
+        "id":  "main/text/drama/202320922.txt",
+        "de":  "Und warum solltest du all diese\nwunderbaren Schätze mit mir\nteilen?"
+    },
+    {
+        "id":  "main/text/drama/202320923.txt",
+        "de":  "Ich brauche einen jungen Mann\nmit starken Beinen und einem\nstarken Rücken ..."
+    },
+    {
+        "id":  "main/text/drama/202320924.txt",
+        "de":  "um sie zu holen."
+    },
+    {
+        "id":  "main/text/drama/202320925.txt",
+        "de":  "Äh, ein Problem."
+    },
+    {
+        "id":  "main/text/drama/202320926.txt",
+        "de":  "Sie ist da draußen. Wir sind\nhier drin."
+    },
+    {
+        "id":  "main/text/drama/202320927.txt",
+        "de":  "Die Dinge sind nicht immer,\nwie sie scheinen."
+    },
+    {
+        "id":  "main/text/drama/202320928.txt",
+        "de":  "Also, haben wir einen Handel?"
+    },
+    {
+        "id":  "main/text/drama/202320929.txt",
+        "de":  "Ist das die Höhle von vorhin?"
+    },
+    {
+        "id":  "main/text/drama/202320930.txt",
+        "de":  "Dann braucht Aladdin vielleicht unsere Hilfe. Los!"
+    },
+    {
+        "id":  "main/text/drama/202321401.txt",
+        "de":  "Wer stört meinen Schlummer?"
+    },
+    {
+        "id":  "main/text/drama/202321402.txt",
+        "de":  "Ich bin es, Aladdin."
+    },
+    {
+        "id":  "main/text/drama/202321403.txt",
+        "de":  "Tritt ein. Berühre nichts\naußer der Lampe."
+    },
+    {
+        "id":  "main/text/drama/202321404.txt",
+        "de":  "Denk daran, Junge – bring\nmir zuerst die Lampe ..."
+    },
+    {
+        "id":  "main/text/drama/202321405.txt",
+        "de":  "dann bekommst du deine Belohnung."
+    },
+    {
+        "id":  "main/text/drama/202321406.txt",
+        "de":  "Komm, Abu."
+    },
+    {
+        "id":  "main/text/drama/202321407.txt",
+        "de":  "Ist das – ?"
+    },
+    {
+        "id":  "main/text/drama/202321408.txt",
+        "de":  "Oh, hey! Was machst du denn\nhier draußen?"
+    },
+    {
+        "id":  "main/text/drama/202321409.txt",
+        "de":  "Die Höhle ist gefährlich?"
+    },
+    {
+        "id":  "main/text/drama/202321410.txt",
+        "de":  "Ach, keine Sorge. Ich muss nur\neine Lampe finden. Ich bin\nzurück, bevor du dich umsiehst."
+    },
+    {
+        "id":  "main/text/drama/202321411.txt",
+        "de":  "Ich muss es tun. Nur so kann\nich gut genug für\nJasmin werden."
+    },
+    {
+        "id":  "main/text/drama/202321412.txt",
+        "de":  "Du kommst mit?"
+    },
+    {
+        "id":  "main/text/drama/202321413.txt",
+        "de":  "Ach, das ist super! Danke!"
+    },
+    {
+        "id":  "main/text/drama/202321414.txt",
+        "de":  "Na!?"
+    },
+    {
+        "id":  "main/text/drama/202321415.txt",
+        "de":  "Ich habe nicht den ganzen Tag Zeit."
+    },
+    {
+        "id":  "main/text/drama/202321416.txt",
+        "de":  "Bring mir die Lampe!"
+    },
+    {
+        "id":  "main/text/drama/202321501.txt",
+        "de":  "Was ist das?"
+    },
+    {
+        "id":  "main/text/drama/202321502.txt",
+        "de":  "Ein fliegender Teppich?"
+    },
+    {
+        "id":  "main/text/drama/202321503.txt",
+        "de":  "Komm raus. Wir tun dir nichts."
+    },
+    {
+        "id":  "main/text/drama/202321504.txt",
+        "de":  "Bist du schon lange\nhier?"
+    },
+    {
+        "id":  "main/text/drama/202321505.txt",
+        "de":  "Vielleicht kannst du uns helfen."
+    },
+    {
+        "id":  "main/text/drama/202321506.txt",
+        "de":  "Weißt du, wir suchen\ndiese Lampe."
+    },
+    {
+        "id":  "main/text/drama/202321507.txt",
+        "de":  "Ich glaube, er weiß, wo sie\nist."
+    },
+    {
+        "id":  "main/text/drama/202321601.txt",
+        "de":  "Ich bin echt froh, dass du da bist. Bereit?"
+    },
+    {
+        "id":  "main/text/drama/202321701.txt",
+        "de":  "Sie muss da vorne sein."
+    },
+    {
+        "id":  "main/text/drama/202321702.txt",
+        "de":  "Los geht\u0027s."
+    },
+    {
+        "id":  "main/text/drama/202321801.txt",
+        "de":  "Okay."
+    },
+    {
+        "id":  "main/text/drama/202321802.txt",
+        "de":  "Warte hier."
+    },
+    {
+        "id":  "main/text/drama/202321803.txt",
+        "de":  "Das ist sie?"
+    },
+    {
+        "id":  "main/text/drama/202321804.txt",
+        "de":  "Dafür sind wir den ganzen Weg\nhier runtergekommen –"
+    },
+    {
+        "id":  "main/text/drama/202321805.txt",
+        "de":  "Abu! Nein!"
+    },
+    {
+        "id":  "main/text/drama/202321807.txt",
+        "de":  "Ihr habt den verbotenen Schatz berührt."
+    },
+    {
+        "id":  "main/text/drama/202321808.txt",
+        "de":  "Nun werdet ihr das Tageslicht nie wiedersehen!"
+    },
+    {
+        "id":  "main/text/drama/202322001.txt",
+        "de":  "Hilf mir raus!"
+    },
+    {
+        "id":  "main/text/drama/202322002.txt",
+        "de":  "Wirf mir die Lampe zu!"
+    },
+    {
+        "id":  "main/text/drama/202322003.txt",
+        "de":  "Ich kann mich nicht halten. Gib\nmir deine Hand!"
+    },
+    {
+        "id":  "main/text/drama/202322004.txt",
+        "de":  "Erst gibst du mir die Lampe!"
+    },
+    {
+        "id":  "main/text/drama/202322005.txt",
+        "de":  "Ha ha ha! Ja! Endlich! Ha\nha ha!"
+    },
+    {
+        "id":  "main/text/drama/202322006.txt",
+        "de":  "Hier ist deine Belohnung."
+    },
+    {
+        "id":  "main/text/drama/202322007.txt",
+        "de":  "Deine ewige Belohnung!"
+    },
+    {
+        "id":  "main/text/drama/202322101.txt",
+        "de":  "Endlich! Die Lampe gehört mir!"
+    },
+    {
+        "id":  "main/text/drama/202322102.txt",
+        "de":  "Sie gehört ganz mir! Ich –"
+    },
+    {
+        "id":  "main/text/drama/202322103.txt",
+        "de":  "Wo ist sie!?"
+    },
+    {
+        "id":  "main/text/drama/202322104.txt",
+        "de":  "Nein ..."
+    },
+    {
+        "id":  "main/text/drama/202322105.txt",
+        "de":  "Neiiin!!!"
+    },
+    {
+        "id":  "main/text/drama/202322201.txt",
+        "de":  "Jasmin? Liebling, was\nist los?"
+    },
+    {
+        "id":  "main/text/drama/202322202.txt",
+        "de":  "Es ist Dschafar ..."
+    },
+    {
+        "id":  "main/text/drama/202322203.txt",
+        "de":  "Er hat etwas Schreckliches\ngetan."
+    },
+    {
+        "id":  "main/text/drama/202322301.txt",
+        "de":  "Ohhh ..."
+    },
+    {
+        "id":  "main/text/drama/202322302.txt",
+        "de":  "Du bist es ..."
+    },
+    {
+        "id":  "main/text/drama/202322303.txt",
+        "de":  "Was ist passiert?"
+    },
+    {
+        "id":  "main/text/drama/202322304.txt",
+        "de":  "Stimmt. Wir sitzen fest."
+    },
+    {
+        "id":  "main/text/drama/202322305.txt",
+        "de":  "Dieser falsche Sohn eines\nSchakals!"
+    },
+    {
+        "id":  "main/text/drama/202322306.txt",
+        "de":  "Dieser Mann, wer auch immer er war ..."
+    },
+    {
+        "id":  "main/text/drama/202322307.txt",
+        "de":  "Er ist längst mit der Lampe\nüber alle Berge."
+    },
+    {
+        "id":  "main/text/drama/202322308.txt",
+        "de":  "Abu! Du haariger kleiner Dieb!"
+    },
+    {
+        "id":  "main/text/drama/202322309.txt",
+        "de":  "Sieht aus wie ein ramponiertes,\nwertloses Stück Schrott.\fHey, ich glaube, hier steht\nwas, aber man kann es\nkaum lesen."
+    },
+    {
+        "id":  "main/text/drama/202322310.txt",
+        "de":  "Oha!\fZehntausend Jahre geben\neinem so einen steifen\fNacken! Mann, tut das gut,\nda raus zu sein!"
+    },
+    {
+        "id":  "main/text/drama/202322311.txt",
+        "de":  "Hi, woher kommst du? Wie\nheißt du?"
+    },
+    {
+        "id":  "main/text/drama/202322312.txt",
+        "de":  "Äh, Aladdin."
+    },
+    {
+        "id":  "main/text/drama/202322313.txt",
+        "de":  "${PLAYER}."
+    },
+    {
+        "id":  "main/text/drama/202322314.txt",
+        "de":  "Sorry, nicht du. Der Typ mit\nder Lampe.\fSo eine Art Lampengeist-\nVorrangregel."
+    },
+    {
+        "id":  "main/text/drama/202322315.txt",
+        "de":  "Ich muss mir den Kopf härter\nangeschlagen haben, als ich dachte."
+    },
+    {
+        "id":  "main/text/drama/202322316.txt",
+        "de":  "Sag mal ..."
+    },
+    {
+        "id":  "main/text/drama/202322317.txt",
+        "de":  "Du bist viel kleiner als mein letzter Meister."
+    },
+    {
+        "id":  "main/text/drama/202322318.txt",
+        "de":  "Moment mal!"
+    },
+    {
+        "id":  "main/text/drama/202322319.txt",
+        "de":  "Ich bin ... dein Meister?"
+    },
+    {
+        "id":  "main/text/drama/202322320.txt",
+        "de":  "Ganz genau!"
+    },
+    {
+        "id":  "main/text/drama/202322321.txt",
+        "de":  "Ganz genau!"
+    },
+    {
+        "id":  "main/text/drama/202322322.txt",
+        "de":  "Ganz genau!"
+    },
+    {
+        "id":  "main/text/drama/202322323.txt",
+        "de":  "Ganz genau!"
+    },
+    {
+        "id":  "main/text/drama/202322324.txt",
+        "de":  "Ganz genau!"
+    },
+    {
+        "id":  "main/text/drama/202322325.txt",
+        "de":  "Ganz genau!"
+    },
+    {
+        "id":  "main/text/drama/202322326.txt",
+        "de":  "Ganz genau!"
+    },
+    {
+        "id":  "main/text/drama/202322327.txt",
+        "de":  "Was wünschst du dir von mir, dem\nimmer beeindruckenden, lange\neingesperrten, oft imitierten,\faber nie kopierten Dschinni\nder Wunderlampe!?"
+    },
+    {
+        "id":  "main/text/drama/202322328.txt",
+        "de":  "Direkt hier aus der Lampe,\ndirekt hier für deine ganz\npersönliche Wunscherfüllung."
+    },
+    {
+        "id":  "main/text/drama/202322329.txt",
+        "de":  "Wow! Wunscherfüllung?"
+    },
+    {
+        "id":  "main/text/drama/202322330.txt",
+        "de":  "Drei Wünsche, um genau zu sein."
+    },
+    {
+        "id":  "main/text/drama/202322331.txt",
+        "de":  "Du erfüllst mir drei Wünsche,\nwelche ich will?"
+    },
+    {
+        "id":  "main/text/drama/202322332.txt",
+        "de":  "Äh, fast. Es gibt ein paar Bedingungen, ein paar\nkleine Gegenleistungen."
+    },
+    {
+        "id":  "main/text/drama/202322333.txt",
+        "de":  "Bedingungen?"
+    },
+    {
+        "id":  "main/text/drama/202322334.txt",
+        "de":  "Du meinst Einschränkungen?\nBei Wünschen?"
+    },
+    {
+        "id":  "main/text/drama/202322335.txt",
+        "de":  "Toller allmächtiger Dschinni."
+    },
+    {
+        "id":  "main/text/drama/202322336.txt",
+        "de":  "Ich weiß nicht, Abu. Er kann\nuns wahrscheinlich nicht mal\naus dieser Höhle bringen.\fSieht so aus, als müssten\nwir selbst einen Weg\nhier raus finden."
+    },
+    {
+        "id":  "main/text/drama/202322337.txt",
+        "de":  "Wie bitte?"
+    },
+    {
+        "id":  "main/text/drama/202322338.txt",
+        "de":  "Du kriegst deine Wünsche,\nalso setz dich!"
+    },
+    {
+        "id":  "main/text/drama/202322339.txt",
+        "de":  "Hände und Arme bitte\nim Teppich lassen."
+    },
+    {
+        "id":  "main/text/drama/202322340.txt",
+        "de":  "Wir sind ... weg hier!"
+    }
+]

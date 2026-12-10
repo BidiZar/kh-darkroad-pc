@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[11].name",
+        "de":  "Panzerritter"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[12].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser\nSchwäche: Physisch, Feuer, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[12].name",
+        "de":  "Blumenreiter"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[13].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wind\nSchwäche: Magie, Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[13].name",
+        "de":  "Großer Panzer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[14].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nSchwäche: Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[14].name",
+        "de":  "Panzerschütze"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[15].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + STR runter\nResistenz: Feuer\nSchwäche: Magie, Wasser, Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[15].name",
+        "de":  "Roter Bandit"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[16].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nResistenz: Wasser\nSchwäche: Physisch, Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[16].name",
+        "de":  "Kriechpflanze"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[17].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie + M.-RES runter\nResistenz: Wasser\nSchwäche: Physisch, Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[17].name",
+        "de":  "Schreckenspflanze"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[18].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + DEF runter\nResistenz: Feuer, Lähmung\nSchwäche: Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[18].name",
+        "de":  "Feuerpflanze"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[19].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nSchwäche: Alle Zustände, Magie, Feuer\nBonus: Extra-BP"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[19].name",
+        "de":  "Geschenkschatten"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[1].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nResistenz: Feuer, Wind\nSchwäche: Magie, Wasser, Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[1].name",
+        "de":  "Fetter Bandit"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[20].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Feuer\nSchwäche: Blitz, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[20].name",
+        "de":  "Schnapp-Ei"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[21].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nResistenz: Wasser\nSchwäche: Physisch, Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[21].name",
+        "de":  "Rote Rose"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[22].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie + Schlaf\nResistenz: Wasser, Schlaf\nSchwäche: Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[22].name",
+        "de":  "Weiße Rose"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[23].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wind\nSchwäche: Magie, Wasser, Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[23].name",
+        "de":  "Morgenstern"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[24].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Alle Zustände, Feuer, Wasser, Wind\nSchwäche: Magie, Blitz\nBonus: Extra-BP"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[24].name",
+        "de":  "Eiknito"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[25].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser, Gift\nSchwäche: Schlaf, Feuer, Wind, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[25].name",
+        "de":  "Gargoyle"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[26].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie + Lähmung\nResistenz: Blitz, Gift, Schlaf, Lähmung\nSchwäche: Physisch, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[26].name",
+        "de":  "Hochzauberer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[27].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser, Gift\nSchwäche: Schlaf, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[27].name",
+        "de":  "Wyvern"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[28].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Alle Zustände, Feuer\nSchwäche: Magie, Wind, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[28].name",
+        "de":  "Unsichtbarer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[29].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + STR runter\nResistenz: Wind\nSchwäche: Magie, Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[29].name",
+        "de":  "Lanzensoldat"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[2].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nResistenz: Blitz\nSchwäche: Physisch, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[2].name",
+        "de":  "Gelbe Oper"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[30].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + DEF runter\nResistenz: Feuer\nSchwäche: Magie, Blitz, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[30].name",
+        "de":  "Flugzeug"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[31].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser\nSchwäche: Physisch, Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[31].name",
+        "de":  "Eispflanze"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[32].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Gift\nResistenz: Wasser\nImmunität: Gift\nSchwäche: Physisch, Feuer, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[32].name",
+        "de":  "Dunkle Pflanze"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[33].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + DEF runter\nResistenz: Feuer\nSchwäche: Magie, Schlaf, Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[33].name",
+        "de":  "Kraftwild"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[34].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Gift\nResistenz: Wasser, Gift, Lähmung\nSchwäche: Feuer, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[34].name",
+        "de":  "Flinke Biene"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[35].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Gift\nResistenz: Wasser, Gift\nImmunität: Lähmung\nSchwäche: Feuer, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[35].name",
+        "de":  "Stechende Biene"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[36].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nSchwäche: Feuer, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[36].name",
+        "de":  "Mega-Schatten"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[37].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie + Gift\nResistenz: Licht, Lähmung, Schlaf\nImmunität: Gift\nBonus: Extra-BP"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[37].name",
+        "de":  "Goldener Ritterling"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[38].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nHP-Erholung\nSchwäche: Wind\nBonus: Leichte HP-Erholung"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[38].name",
+        "de":  "Smaragd-Sonate"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[39].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Feuer, Blitz\nSchwäche: Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[39].name",
+        "de":  "Wunderkerze"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[3].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nResistenz: Feuer\nSchwäche: Physisch, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[3].name",
+        "de":  "Rote Nocturne"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[40].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Gift\nImmunität: Gift\nSchwäche: Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[40].name",
+        "de":  "Giftschütze"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[41].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Lähmung\nResistenz: Wind\nImmunität: Lähmung\nSchwäche: Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[41].name",
+        "de":  "Lähmungsschütze"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[42].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Schlaf\nResistenz: Wasser\nImmunität: Schlaf\nSchwäche: Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[42].name",
+        "de":  "Schlafschütze"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[43].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Lähmung\nResistenz: Blitz\nImmunität: Lähmung\nSchwäche: Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[43].name",
+        "de":  "Blitzspeer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[44].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser\nSchwäche: Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[44].name",
+        "de":  "Frostreißer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[45].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Feuer\nSchwäche: Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[45].name",
+        "de":  "Hitzesäbel"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[46].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Gift\nResistenz: Feuer, Lähmung\nImmunität: Gift\nSchwäche: Schlaf, Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[46].name",
+        "de":  "Topfspinne"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[47].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Gift\nResistenz: Feuer, Lähmung\nImmunität: Gift\nSchwäche: Schlaf, Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[47].name",
+        "de":  "Topfskorpion"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[48].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Gift\nResistenz: Feuer\nImmunität: Gift, Lähmung\nSchwäche: Schlaf, Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[48].name",
+        "de":  "Topftausendfüßler"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[49].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wind\nSchwäche: Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[49].name",
+        "de":  "Verteidiger"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[4].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nResistenz: Wasser\nSchwäche: Physisch, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[4].name",
+        "de":  "Blaue Rhapsodie"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[50].flavor",
+        "de":  "Typ: Herzloser\nWerte: Hohe HP + DEF\nAngriff: Magie\nResistenz: Physisch\nSchwäche: Magie"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[50].name",
+        "de":  "Böse Wassermelone"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[51].flavor",
+        "de":  "Typ: Herzloser\nWerte: Hohe HP + DEF\nAngriff: Magie\nResistenz: Physisch\nSchwäche: Magie"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[51].name",
+        "de":  "Riesen-Wassermelone"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[52].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie + DEF runter\nStärker physisch\nResistenz: Gift, Lähmung\nImmunität: Feuer\nSchwäche: Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[52].name",
+        "de":  "Ifrit"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[53].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser, Gift, Lähmung\nSchwäche: Physisch, Feuer, Wind, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[53].name",
+        "de":  "Fährmann-Schnitter"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[54].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser, Wind, nicht-elementar\nSchwäche: Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[54].name",
+        "de":  "Gumi-Hammer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[55].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Gift\nImmunität: Gift\nSchwäche: Feuer, Wind, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[55].name",
+        "de":  "Flatterling"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[56].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + DEF runter\nResistenz: Wasser, Gift\nSchwäche: Schlaf, Feuer, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[56].name",
+        "de":  "Gespensterritter"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[57].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + MAG runter\nResistenz: Blitz, Gift, Schlaf\nSchwäche: Wind, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[57].name",
+        "de":  "Dunkelkugel"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[58].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie + M.-RES runter\nResistenz: Wasser, Schlaf\nSchwäche: Physisch, Blitz, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[58].name",
+        "de":  "Kaulquappe"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[59].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wind\nSchwäche: Physisch, Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[59].name",
+        "de":  "Tornado-Schritt"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[5].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wind\nSchwäche: Magie, Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[5].name",
+        "de":  "Soldat"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[60].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + STR runter\nResistenz: Blitz, Schlaf\nSchwäche: Feuer, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[60].name",
+        "de":  "Gigas-Schatten"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[61].flavor",
+        "de":  "Angriff: Physisch + DEF runter\nResistenz: Blitz, Wind, nicht-elementar, Gift, Lähmung\nImmunität: Wasser\nSchwäche: Magie, Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[61].name",
+        "de":  "Eisbestie"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[62].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Lähmung\nResistenz: Blitz, Gift, Schlaf\nImmunität: Lähmung\nSchwäche: Wind, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[62].name",
+        "de":  "Oger"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[63].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + STR runter\nResistenz: Wind, nicht-elementar\nSchwäche: Magie, Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[63].name",
+        "de":  "Vernichter"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[64].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Gift\nStärker physisch + DEF runter\nResistenz: Wasser, Blitz\nImmunität: Gift\nSchwäche: Wind, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[64].name",
+        "de":  "Margoyle"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[65].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nResistenz: Feuer\nSchwäche: Wasser, Blitz, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[65].name",
+        "de":  "Kürbislaterne"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[66].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser, Blitz\nSchwäche: Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[66].name",
+        "de":  "Kürbissoldat"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[67].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Lähmung\nResistenz: Wasser, Blitz\nSchwäche: Physisch, Licht, Wind, nicht-elementar"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[67].name",
+        "de":  "Schwankender Spuk"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[68].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nResistenz: Blitz, Wind, nicht-elementar, Gift, Lähmung\nImmunität: Wasser\nSchwäche: Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[68].name",
+        "de":  "Shiva"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[69].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser\nSchwäche: Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[69].name",
+        "de":  "Schrecklicher Wichtel"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[6].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wind\nSchwäche: Magie, Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[6].name",
+        "de":  "Dickwanst"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[70].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser\nSchwäche: Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[70].name",
+        "de":  "Seltsamer Baum"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[71].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser\nSchwäche: Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[71].name",
+        "de":  "Großer Schneemann"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[72].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[72].name",
+        "de":  "Zirkusdirektor"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[73].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nResistenz: Lähmung\nImmunität: Blitz\nSchwäche: Wind, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[73].name",
+        "de":  "Aprikosen-Oper"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[74].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nSchwäche: Wind, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[74].name",
+        "de":  "Dämonenflut"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[75].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Blitz\nSchwäche: Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[75].name",
+        "de":  "Bohrmaulwurf"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[76].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser, Gift, Lähmung\nSchwäche: Feuer, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[76].name",
+        "de":  "Hakenfledermaus"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[77].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser, Blitz\nSchwäche: Licht, Wind, nicht-elementar"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[77].name",
+        "de":  "Suchgeist"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[78].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Feuer\nSchwäche: Licht, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[78].name",
+        "de":  "Juwelensack"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[79].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Licht\nSchwäche: Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[79].name",
+        "de":  "Böser Hund"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[7].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Feuer\nSchwäche: Magie, Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[7].name",
+        "de":  "Bandit"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[80].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wind\nSchwäche: Feuer, Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[80].name",
+        "de":  "Neugieriger Maulwurf"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[81].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nImmunität: Feuer\nSchwäche: Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[81].name",
+        "de":  "Vulkanfürst"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[82].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nImmunität: Wasser\nSchwäche: Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[82].name",
+        "de":  "Blizzardfürst"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[83].flavor",
+        "de":  "Angriff: Physisch\nSchwäche: Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[83].name",
+        "de":  "Zerberus"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[84].flavor",
+        "de":  "Angriff: Magie\nResistenz: Feuer\nSchwäche: Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[84].name",
+        "de":  "Hades"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[85].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie + M.-RES runter\nPhysisch + DEF runter\nResistenz: Gift, Lähmung\nImmunität: Feuer\nSchwäche: Wasser"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[85].name",
+        "de":  "Flammenkern"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[86].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nStärkere Magie\nResistenz: Feuer, Blitz\nSchwäche: Wasser, Licht, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[86].name",
+        "de":  "Wütender Schnitter"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[87].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nResistenz: Physisch, Feuer, Blitz\nSchwäche: Wasser, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[87].name",
+        "de":  "Erdgargoyle"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[88].flavor",
+        "de":  "Angriff: Magie\nSchwäche: Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[88].name",
+        "de":  "Geist des Zauberspiegels"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[89].flavor",
+        "de":  "Angriff: Physisch + Magie\nSchwäche: Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[89].name",
+        "de":  "Vali, Vala \u0026 Vidar"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[8].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wind\nSchwäche: Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[8].name",
+        "de":  "Luftsoldat"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[90].flavor",
+        "de":  "Angriff: Physisch\nSchwäche: Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[90].name",
+        "de":  "Hringhorn"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[91].flavor",
+        "de":  "sEnf_dr_7001"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[91].name",
+        "de":  "Eraqus"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[92].flavor",
+        "de":  "sEnf_dr_7002"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[92].name",
+        "de":  "Hermod"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[93].flavor",
+        "de":  "sEnf_dr_7003"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[93].name",
+        "de":  "Bragi"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[94].flavor",
+        "de":  "sEnf_dr_7004"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[94].name",
+        "de":  "Urd"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[95].flavor",
+        "de":  "sEnf_dr_7005"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[95].name",
+        "de":  "Vor"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[9].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Magie\nResistenz: Blitz, Schlaf\nSchwäche: Physisch, Wind"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[9].name",
+        "de":  "Zauberer"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[0].description",
+        "de":  "Splitter eines vor Kraft strotzenden Edelsteins. Erhältlich ab Rang ★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[0].name",
+        "de":  "Kraftsplitter"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[10].description",
+        "de":  "Erz aus einer Eisenader. Erhältlich ab Rang ★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[10].name",
+        "de":  "Eisenerz"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[11].description",
+        "de":  "Erz aus einer Kupferader. Erhältlich ab Rang ★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[11].name",
+        "de":  "Kupfererz"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[12].description",
+        "de":  "Ein Beutel glühend heißer Sand. Erhältlich von Gegnern in Agrabah ab Rang ★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[12].name",
+        "de":  "Glühender Sand"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[13].description",
+        "de":  "Ein Haufen verkohlter Kohlebriketts. Erhältlich von Gegnern in Agrabah ab Rang ★★."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[13].name",
+        "de":  "Verbrannte Kohle"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[14].description",
+        "de":  "Ein Beutel seltener sternförmiger Sand. In jeder Welt erhältlich."
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[14].name",
+        "de":  "Sternensand"
+    },
+    {
+        "id":  "extra_mp4/darkMaterial|$[15].description",
+        "de":  "Ein Blatt einer Wildpflanze aus dem Wald. Erhältlich von Gegnern im Wunderland ab Rang ★★."
+    }
+]

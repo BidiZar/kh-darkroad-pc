@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "main/text/ui/106160503.txt",
+        "de":  "Titelmenü"
+    },
+    {
+        "id":  "main/text/ui/106300101.txt",
+        "de":  "Theater"
+    },
+    {
+        "id":  "main/text/ui/106300102.txt",
+        "de":  "Classic Kingdom"
+    },
+    {
+        "id":  "main/text/ui/106300103.txt",
+        "de":  "Kampfstatistik"
+    },
+    {
+        "id":  "main/text/ui/106300104.txt",
+        "de":  "Titel"
+    },
+    {
+        "id":  "main/text/ui/106300105.txt",
+        "de":  "Name"
+    },
+    {
+        "id":  "main/text/ui/106300106.txt",
+        "de":  "Union"
+    },
+    {
+        "id":  "main/text/ui/106300107.txt",
+        "de":  "Outfits"
+    },
+    {
+        "id":  "main/text/ui/106300109.txt",
+        "de":  "Lizenz"
+    },
+    {
+        "id":  "main/text/ui/106300110.txt",
+        "de":  "Schwert-Form"
+    },
+    {
+        "id":  "main/text/ui/111000607.txt",
+        "de":  "Titelmenü"
+    },
+    {
+        "id":  "main/text/ui/111000613.txt",
+        "de":  "Lizenz"
+    },
+    {
+        "id":  "main/text/ui/111000901.txt",
+        "de":  "Name"
+    },
+    {
+        "id":  "main/text/ui/111040110.txt",
+        "de":  "Rückerstattung"
+    },
+    {
+        "id":  "main/text/ui/111050101.txt",
+        "de":  "Theater"
+    },
+    {
+        "id":  "misc_mp4/text/misc/100100001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100100002.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100100003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100100004.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100100005.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100100006.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100200001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100200002.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100200003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100300001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100300002.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100400001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100400004.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100500001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100600001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700002.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700004.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700005.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700006.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700008.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700009.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700010.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700011.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700012.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700013.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700014.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700015.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700016.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700017.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700018.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700019.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700020.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700021.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700022.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700023.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700024.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700025.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700026.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700027.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700028.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/misc/100700029.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100001.txt",
+        "de":  "OK"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100002.txt",
+        "de":  "Abbrechen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100003.txt",
+        "de":  "Home"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100004.txt",
+        "de":  "ZURÜCK"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100005.txt",
+        "de":  "MENÜ"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100006.txt",
+        "de":  "Ausrüstung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100007.txt",
+        "de":  "Shop"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100008.txt",
+        "de":  "Quests"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100009.txt",
+        "de":  "Avatar-\nTafeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100010.txt",
+        "de":  "Sortieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100012.txt",
+        "de":  "Filter AN"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100015.txt",
+        "de":  "Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100016.txt",
+        "de":  "Avatar"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100018.txt",
+        "de":  "Schwerter"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100019.txt",
+        "de":  "Materialien"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100020.txt",
+        "de":  "Ranglisten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100021.txt",
+        "de":  "LEVEL UP!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100026.txt",
+        "de":  "Gruppenchat"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100029.txt",
+        "de":  "Verkaufen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100031.txt",
+        "de":  "Sonstiges"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100032.txt",
+        "de":  "AN"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100033.txt",
+        "de":  "AUS"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100035.txt",
+        "de":  "Filter"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100037.txt",
+        "de":  "Max. %d Zeichen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100038.txt",
+        "de":  "Avatar-Tafeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100100039.txt",
+        "de":  "%s:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200001.txt",
+        "de":  "Lux"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200002.txt",
+        "de":  "LV"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200003.txt",
+        "de":  "EXP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200004.txt",
+        "de":  "Erfahrung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200005.txt",
+        "de":  "AP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200006.txt",
+        "de":  "HP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200007.txt",
+        "de":  "STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200008.txt",
+        "de":  "DEF"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200009.txt",
+        "de":  "Raid-Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200011.txt",
+        "de":  "Kosten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200012.txt",
+        "de":  "Nächstes LV:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200013.txt",
+        "de":  "Raid-Leiste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100200014.txt",
+        "de":  "Raid-Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100210001.txt",
+        "de":  "%d / %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100210002.txt",
+        "de":  "Noch ${1:%d :#Tag:#Tage}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100210003.txt",
+        "de":  "Noch ${1:%d :#Stunde:#Stunden}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100210004.txt",
+        "de":  "Noch ${1:%d :#Minute:#Minuten}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100211002.txt",
+        "de":  "Noch ${1:%d :#Tag:#Tage}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100211003.txt",
+        "de":  "Noch ${1:%d :#Stunde:#Stunden}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100211004.txt",
+        "de":  "Noch ${1:%d :#Minute:#Minuten}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100211005.txt",
+        "de":  "${1:%d :#Tag:#Tage}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100211006.txt",
+        "de":  "${1:%d :#Stunde:#Stunden}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100211007.txt",
+        "de":  "${1:%d :#Minute:#Minuten}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100220001.txt",
+        "de":  "."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100220002.txt",
+        "de":  "."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100220003.txt",
+        "de":  "."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100220004.txt",
+        "de":  "."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100220005.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100220006.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100220007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100220008.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100221005.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100221006.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100221007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100221008.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100250001.txt",
+        "de":  "Kraft"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100250002.txt",
+        "de":  "Tempo"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100250003.txt",
+        "de":  "Magie"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100300001.txt",
+        "de":  "Munny"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100300002.txt",
+        "de":  "Benötigt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100300003.txt",
+        "de":  "Munny"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100300004.txt",
+        "de":  "Preis"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100300005.txt",
+        "de":  "Munny"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100300006.txt",
+        "de":  "Du hast %d Munny erhalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100300007.txt",
+        "de":  "Nicht genug Munny."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100300008.txt",
+        "de":  "Munny"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100300009.txt",
+        "de":  "Fertig!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100310001.txt",
+        "de":  "Juwel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100310002.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100310003.txt",
+        "de":  "Kosten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100320001.txt",
+        "de":  "Freundespunkt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100320002.txt",
+        "de":  "Freundespunkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100320003.txt",
+        "de":  "Kosten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100400001.txt",
+        "de":  "Spezialangriff"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100400002.txt",
+        "de":  "Alle"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100400003.txt",
+        "de":  "Einzeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100400004.txt",
+        "de":  "Zufällig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100400005.txt",
+        "de":  "Schaden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100400006.txt",
+        "de":  "(Spezialeffekt)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100400007.txt",
+        "de":  "Benötigte Leisten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100400008.txt",
+        "de":  "Stärke"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100400009.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100400010.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100450001.txt",
+        "de":  "Fähigkeit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100450002.txt",
+        "de":  "Auslöserate"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100450003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/100450004.txt",
+        "de":  "%s: LV UP!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100451004.txt",
+        "de":  "${2:%s} von ${1:%s} ist aufgestiegen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100451005.txt",
+        "de":  "${2:%s} von ${1:%s}\nist aufgestiegen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100500004.txt",
+        "de":  "Hinweis: AP voll"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100500005.txt",
+        "de":  "Support-Hinweise"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100500006.txt",
+        "de":  "Event-Hinweise"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100500007.txt",
+        "de":  "BGM"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100500008.txt",
+        "de":  "SE"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100600018.txt",
+        "de":  "News"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620001.txt",
+        "de":  "Rüste Medaillen aus oder verbessere dein Schwert. Tippe auf eine Medaille für Details."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620003.txt",
+        "de":  "Ziehe Medaillen in die leeren Plätze. Setze eine Medaille mit Fähigkeit ganz links ein, um \u003cimportant\u003eFähigkeit überschreiben\u003c/important\u003e zu aktivieren."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620004.txt",
+        "de":  "Fusioniere Medaillen mit einer Basis-Medaille auf max. LV, um sie zu entwickeln."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620005.txt",
+        "de":  "Verbessere dein Schlüsselschwert mit den nötigen Materialien."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620006.txt",
+        "de":  "Wähle Medaillen zum Verkauf. Ausgerüstete/Favoriten sind ausgeschlossen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620007.txt",
+        "de":  "Wähle Materialien zum Verkaufen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620008.txt",
+        "de":  "Erhalte Medaillen, kaufe Juwelen, verkaufe Materialien oder erweitere deinen Medaillen-Speicher."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620014.txt",
+        "de":  "(Nimm Geschenke aus deiner Geschenkbox. Sie fasst bis zu 200 Geschenke. Ältere und abgelaufene Geschenke werden gelöscht.)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620015.txt",
+        "de":  "Wähle eine Quest."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620016.txt",
+        "de":  "Wähle eine Quest zum Wiederholen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620017.txt",
+        "de":  "Wähle ein Event. In Event-Quests gibt es seltene Items!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620018.txt",
+        "de":  "Wähle ein Deck und einen Partner."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620019.txt",
+        "de":  "Wähle ein Deck."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620020.txt",
+        "de":  "Wähle einen Raid-Boss."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620021.txt",
+        "de":  "Wähle eine Runde. Runden im Kolosseum (PVE) können nicht wiederholt werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620023.txt",
+        "de":  "Wähle eine neue Union."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620025.txt",
+        "de":  "Wähle einen Spieler, um seinen Status zu sehen. Wischen wechselt die Infos."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620026.txt",
+        "de":  "Eine Übersicht aller gesammelten Medaillen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620027.txt",
+        "de":  "Verwalte die Gruppe."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620028.txt",
+        "de":  "Eine ausführliche Erklärung der Spielregeln."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620029.txt",
+        "de":  "Tippe auf eine Tafel für Details."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620030.txt",
+        "de":  "Schalte mit Avatar-Münzen Felder auf der Tafel frei."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620031.txt",
+        "de":  "Schalte mit Kolosseum-Münzen Felder auf der Tafel frei. Die Münzen verfallen am Ende des Turniers."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620032.txt",
+        "de":  "Vervollständige die Tafeln, solange das Event läuft! Alle Event-Münzen verfallen am Eventende."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620033.txt",
+        "de":  "Deine wöchentliche und monatliche Lux-Rangliste."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620034.txt",
+        "de":  "Deine wöchentliche Lux-Rangliste."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620035.txt",
+        "de":  "Deine Rangliste und dein Fortschritt im Kolosseum (PVE)."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620036.txt",
+        "de":  "Passe das Aussehen deines Avatars an. Erstelle und speichere bis zu sechs Varianten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620037.txt",
+        "de":  "Gruppe erstellen oder beitreten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620038.txt",
+        "de":  "Suche die perfekte Gruppe und sende eine Beitrittsanfrage."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620039.txt",
+        "de":  "Verwalte deine Gruppenanfragen und Einladungen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620040.txt",
+        "de":  "Gruppe verwalten und Platzierung ansehen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620041.txt",
+        "de":  "Suche neue Mitglieder und lade sie in deine Gruppe ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620042.txt",
+        "de":  "Deine Gruppenmitglieder."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620043.txt",
+        "de":  "Einladungen verwalten. „Verlassen“ verlässt deine Gruppe."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620044.txt",
+        "de":  "Vervollständige die Tafeln, solange das Event läuft! Alle Raid-Münzen verfallen am Eventende."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620045.txt",
+        "de":  "Tippe auf eine Medaille für Details."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620046.txt",
+        "de":  "Deine wöchentlichen Solo- und Gruppen-Lux-Ranglisten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620047.txt",
+        "de":  "Dein Stufen-Fortschritt und Belohnungen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/100620048.txt",
+        "de":  "Wähle eine Questart."
+    }
+]

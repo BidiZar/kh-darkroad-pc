@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/material|$[0].description",
+        "de":  "Ein Bruchstück Mithrilerz."
+    },
+    {
+        "id":  "extra_mp4/material|$[0].name",
+        "de":  "Mithrilsplitter"
+    },
+    {
+        "id":  "extra_mp4/material|$[10].description",
+        "de":  "Ein Fläschchen natürliches Quellwasser."
+    },
+    {
+        "id":  "extra_mp4/material|$[10].name",
+        "de":  "Quellwasser"
+    },
+    {
+        "id":  "extra_mp4/material|$[11].description",
+        "de":  "Pilze, die im Wald wachsen."
+    },
+    {
+        "id":  "extra_mp4/material|$[11].name",
+        "de":  "Waldpilze"
+    },
+    {
+        "id":  "extra_mp4/material|$[12].description",
+        "de":  "Eine Knolle einer Heilpflanze aus dem Wald."
+    },
+    {
+        "id":  "extra_mp4/material|$[12].name",
+        "de":  "Heilknolle"
+    },
+    {
+        "id":  "extra_mp4/material|$[13].description",
+        "de":  "Erz aus einer Silberader."
+    },
+    {
+        "id":  "extra_mp4/material|$[13].name",
+        "de":  "Silbererz"
+    },
+    {
+        "id":  "extra_mp4/material|$[14].description",
+        "de":  "Erz aus einer Goldader."
+    },
+    {
+        "id":  "extra_mp4/material|$[14].name",
+        "de":  "Golderz"
+    },
+    {
+        "id":  "extra_mp4/material|$[15].description",
+        "de":  "Ein Fläschchen Wasser aus den Sümpfen."
+    },
+    {
+        "id":  "extra_mp4/material|$[15].name",
+        "de":  "Sumpfwasser"
+    },
+    {
+        "id":  "extra_mp4/material|$[16].description",
+        "de":  "Ein Beutel glühend heißer Sand."
+    },
+    {
+        "id":  "extra_mp4/material|$[16].name",
+        "de":  "Glühender Sand"
+    },
+    {
+        "id":  "extra_mp4/material|$[17].description",
+        "de":  "Ein Haufen verkohlter Kohlebriketts."
+    },
+    {
+        "id":  "extra_mp4/material|$[17].name",
+        "de":  "Verbrannte Kohle"
+    },
+    {
+        "id":  "extra_mp4/material|$[18].description",
+        "de":  "Ein Beutel seltener sternförmiger Sand."
+    },
+    {
+        "id":  "extra_mp4/material|$[18].name",
+        "de":  "Sternensand"
+    },
+    {
+        "id":  "extra_mp4/material|$[19].description",
+        "de":  "Ein Stück glühend heiße Kohle."
+    },
+    {
+        "id":  "extra_mp4/material|$[19].name",
+        "de":  "Glut"
+    },
+    {
+        "id":  "extra_mp4/material|$[1].description",
+        "de":  "Ein aus Mithrilerz gefertigter Stein."
+    },
+    {
+        "id":  "extra_mp4/material|$[1].name",
+        "de":  "Mithrilstein"
+    },
+    {
+        "id":  "extra_mp4/material|$[20].description",
+        "de":  "Ein Blatt einer Wildpflanze aus dem Wald."
+    },
+    {
+        "id":  "extra_mp4/material|$[20].name",
+        "de":  "Seltsames Blatt"
+    },
+    {
+        "id":  "extra_mp4/material|$[21].description",
+        "de":  "Ein Fläschchen Morgentau von den Blütenblättern einer weißen Blume."
+    },
+    {
+        "id":  "extra_mp4/material|$[21].name",
+        "de":  "Weißblumentau"
+    },
+    {
+        "id":  "extra_mp4/material|$[22].description",
+        "de":  "Eine Knolle einer Wildpflanze aus dem Wald."
+    },
+    {
+        "id":  "extra_mp4/material|$[22].name",
+        "de":  "Seltsame Knolle"
+    },
+    {
+        "id":  "extra_mp4/material|$[23].description",
+        "de":  "Ein Fläschchen süßer Nektar einer weißen Blume."
+    },
+    {
+        "id":  "extra_mp4/material|$[23].name",
+        "de":  "Weißblumennektar"
+    },
+    {
+        "id":  "extra_mp4/material|$[24].description",
+        "de":  "Stücke eines seltsam schmeckenden Kekses."
+    },
+    {
+        "id":  "extra_mp4/material|$[24].name",
+        "de":  "Zerbrochener Keks"
+    },
+    {
+        "id":  "extra_mp4/material|$[25].description",
+        "de":  "Ein Fläschchen Tränen."
+    },
+    {
+        "id":  "extra_mp4/material|$[25].name",
+        "de":  "Tränen"
+    },
+    {
+        "id":  "extra_mp4/material|$[26].description",
+        "de":  "Schmuck vom Markt."
+    },
+    {
+        "id":  "extra_mp4/material|$[26].name",
+        "de":  "Topas-Ohrring"
+    },
+    {
+        "id":  "extra_mp4/material|$[27].description",
+        "de":  "Schmuck vom Markt."
+    },
+    {
+        "id":  "extra_mp4/material|$[27].name",
+        "de":  "Achatring"
+    },
+    {
+        "id":  "extra_mp4/material|$[28].description",
+        "de":  "Schmuck vom Markt."
+    },
+    {
+        "id":  "extra_mp4/material|$[28].name",
+        "de":  "Skarabäus-Brosche"
+    },
+    {
+        "id":  "extra_mp4/material|$[29].description",
+        "de":  "Ein Stein aus Elementen, die es nur in der Unterwelt gibt."
+    },
+    {
+        "id":  "extra_mp4/material|$[29].name",
+        "de":  "Unterweltstein"
+    },
+    {
+        "id":  "extra_mp4/material|$[2].description",
+        "de":  "Ein aus Mithrilerz geschliffener Edelstein."
+    },
+    {
+        "id":  "extra_mp4/material|$[2].name",
+        "de":  "Mithriljuwel"
+    },
+    {
+        "id":  "extra_mp4/material|$[30].description",
+        "de":  "Ein Fläschchen Wasser aus den Becken der Unterwelt."
+    },
+    {
+        "id":  "extra_mp4/material|$[30].name",
+        "de":  "Unterweltwasser"
+    },
+    {
+        "id":  "extra_mp4/material|$[31].description",
+        "de":  "Eine intensive blaue Flamme."
+    },
+    {
+        "id":  "extra_mp4/material|$[31].name",
+        "de":  "Unterweltflamme"
+    },
+    {
+        "id":  "extra_mp4/material|$[32].description",
+        "de":  "Ein schönes Accessoire."
+    },
+    {
+        "id":  "extra_mp4/material|$[32].name",
+        "de":  "Große Perle"
+    },
+    {
+        "id":  "extra_mp4/material|$[33].description",
+        "de":  "Verformtes Wachs einer geschmolzenen Kerze."
+    },
+    {
+        "id":  "extra_mp4/material|$[33].name",
+        "de":  "Geschmolzene Kerze"
+    },
+    {
+        "id":  "extra_mp4/material|$[34].description",
+        "de":  "Ein Kristall, geboren aus kalten Winden."
+    },
+    {
+        "id":  "extra_mp4/material|$[34].name",
+        "de":  "Eiskristall"
+    },
+    {
+        "id":  "extra_mp4/material|$[35].description",
+        "de":  "Ein kleiner Samen aus einer Kupo-Nuss."
+    },
+    {
+        "id":  "extra_mp4/material|$[35].name",
+        "de":  "Kupo-Samen"
+    },
+    {
+        "id":  "extra_mp4/material|$[36].description",
+        "de":  "Ein Blatt eines Kupo-Baums."
+    },
+    {
+        "id":  "extra_mp4/material|$[36].name",
+        "de":  "Kupo-Blatt"
+    },
+    {
+        "id":  "extra_mp4/material|$[37].description",
+        "de":  "Eine Blüte eines Kupo-Baums."
+    },
+    {
+        "id":  "extra_mp4/material|$[37].name",
+        "de":  "Kupo-Blüte"
+    },
+    {
+        "id":  "extra_mp4/material|$[38].description",
+        "de":  "Ein Fläschchen kostbarer Tautropfen einer Kupo-Blüte."
+    },
+    {
+        "id":  "extra_mp4/material|$[38].name",
+        "de":  "Kupo-Tautropfen"
+    },
+    {
+        "id":  "extra_mp4/material|$[39].description",
+        "de":  "sMte_47"
+    },
+    {
+        "id":  "extra_mp4/material|$[39].name",
+        "de":  "Regenbogenjuwel"
+    },
+    {
+        "id":  "extra_mp4/material|$[3].description",
+        "de":  "Ein extrem seltenes Erz."
+    },
+    {
+        "id":  "extra_mp4/material|$[3].name",
+        "de":  "Orichalcum"
+    },
+    {
+        "id":  "extra_mp4/material|$[40].description",
+        "de":  "sMte_48"
+    },
+    {
+        "id":  "extra_mp4/material|$[40].name",
+        "de":  "Kraftjuwel"
+    },
+    {
+        "id":  "extra_mp4/material|$[41].description",
+        "de":  "sMte_49"
+    },
+    {
+        "id":  "extra_mp4/material|$[41].name",
+        "de":  "Tempojuwel"
+    },
+    {
+        "id":  "extra_mp4/material|$[42].description",
+        "de":  "sMte_50"
+    },
+    {
+        "id":  "extra_mp4/material|$[42].name",
+        "de":  "Magiejuwel"
+    },
+    {
+        "id":  "extra_mp4/material|$[43].description",
+        "de":  "sMte_51"
+    },
+    {
+        "id":  "extra_mp4/material|$[43].name",
+        "de":  "Sonnenjuwel"
+    },
+    {
+        "id":  "extra_mp4/material|$[44].description",
+        "de":  "sMte_52"
+    },
+    {
+        "id":  "extra_mp4/material|$[44].name",
+        "de":  "Mondjuwel"
+    },
+    {
+        "id":  "extra_mp4/material|$[45].description",
+        "de":  "sMte_53"
+    },
+    {
+        "id":  "extra_mp4/material|$[45].name",
+        "de":  "Strahlendes Juwel"
+    },
+    {
+        "id":  "extra_mp4/material|$[46].description",
+        "de":  "sMte_54"
+    },
+    {
+        "id":  "extra_mp4/material|$[46].name",
+        "de":  "Erinnerungsjuwel"
+    },
+    {
+        "id":  "extra_mp4/material|$[47].description",
+        "de":  "sMte_55"
+    },
+    {
+        "id":  "extra_mp4/material|$[47].name",
+        "de":  "Elektrumerz"
+    },
+    {
+        "id":  "extra_mp4/material|$[48].description",
+        "de":  "Knöpfe, die von einem Kleid abgefallen sind."
+    },
+    {
+        "id":  "extra_mp4/material|$[48].name",
+        "de":  "Kleine Knöpfe"
+    },
+    {
+        "id":  "extra_mp4/material|$[49].description",
+        "de":  "Ein weiches, glattes Taschentuch aus Seide."
+    },
+    {
+        "id":  "extra_mp4/material|$[49].name",
+        "de":  "Seidentaschentuch"
+    },
+    {
+        "id":  "extra_mp4/material|$[4].description",
+        "de":  "Ein geheimnisvoller Kristall aus Mithrilerz."
+    },
+    {
+        "id":  "extra_mp4/material|$[4].name",
+        "de":  "Mithrilkristall"
+    },
+    {
+        "id":  "extra_mp4/material|$[50].description",
+        "de":  "Eine geheimnisvolle Substanz, die Licht weder aussendet noch reflektiert."
+    },
+    {
+        "id":  "extra_mp4/material|$[50].name",
+        "de":  "Dunkle Materie"
+    },
+    {
+        "id":  "extra_mp4/material|$[51].description",
+        "de":  "Eine seltsam verknotete Kräuterranke."
+    },
+    {
+        "id":  "extra_mp4/material|$[51].name",
+        "de":  "Kräuterranke"
+    },
+    {
+        "id":  "extra_mp4/material|$[52].description",
+        "de":  "Ein besonderes Moos, das im Dunkeln schwach leuchtet."
+    },
+    {
+        "id":  "extra_mp4/material|$[52].name",
+        "de":  "Leuchtmoos"
+    },
+    {
+        "id":  "extra_mp4/material|$[5].description",
+        "de":  "Das härteste und sehr seltene Erz."
+    },
+    {
+        "id":  "extra_mp4/material|$[5].name",
+        "de":  "Adamantiterz"
+    },
+    {
+        "id":  "extra_mp4/material|$[6].description",
+        "de":  "Ein Blatt einer Heilpflanze aus dem Wald."
+    },
+    {
+        "id":  "extra_mp4/material|$[6].name",
+        "de":  "Heilblatt"
+    },
+    {
+        "id":  "extra_mp4/material|$[7].description",
+        "de":  "Eine Blüte einer Heilpflanze aus dem Wald."
+    },
+    {
+        "id":  "extra_mp4/material|$[7].name",
+        "de":  "Heilblüte"
+    },
+    {
+        "id":  "extra_mp4/material|$[8].description",
+        "de":  "Erz aus einer Kupferader."
+    },
+    {
+        "id":  "extra_mp4/material|$[8].name",
+        "de":  "Kupfererz"
+    },
+    {
+        "id":  "extra_mp4/material|$[9].description",
+        "de":  "Erz aus einer Eisenader."
+    },
+    {
+        "id":  "extra_mp4/material|$[9].name",
+        "de":  "Eisenerz"
+    },
+    {
+        "id":  "extra_mp4/raidEnemy|$[0].name",
+        "de":  "Darkside"
+    },
+    {
+        "id":  "extra_mp4/raidEnemy|$[3].name",
+        "de":  "Behemoth"
+    },
+    {
+        "id":  "extra_mp4/raidEnemy|$[5].name",
+        "de":  "Behemoth Ω"
+    },
+    {
+        "id":  "extra_mp4/raidEnemyAttack|$[0].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/raidEnemyAttack|$[1].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/raidEnemyAttack|$[2].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/raidEnemyAttack|$[3].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/raidEnemyAttack|$[4].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/raidEnemyAttack|$[5].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/skill|$[0].description",
+        "de":  "Fügt 1,2-mal mehr Schaden zu."
+    },
+    {
+        "id":  "extra_mp4/skill|$[0].name",
+        "de":  "Angriffsschub I"
+    },
+    {
+        "id":  "extra_mp4/skill|$[10].description",
+        "de":  "Halbiert den gegnerischen Schaden."
+    },
+    {
+        "id":  "extra_mp4/skill|$[10].name",
+        "de":  "Abwehrschub I"
+    },
+    {
+        "id":  "extra_mp4/skill|$[11].description",
+        "de":  "Reduziert gegnerischen Schaden um 2/3."
+    },
+    {
+        "id":  "extra_mp4/skill|$[11].name",
+        "de":  "Abwehrschub II"
+    },
+    {
+        "id":  "extra_mp4/skill|$[1].description",
+        "de":  "Fügt 1,4-mal mehr Schaden zu."
+    },
+    {
+        "id":  "extra_mp4/skill|$[1].name",
+        "de":  "Angriffsschub II"
+    },
+    {
+        "id":  "extra_mp4/skill|$[2].description",
+        "de":  "Fügt beim Angriff auf alle Gegner 1,2-mal mehr Schaden zu."
+    },
+    {
+        "id":  "extra_mp4/skill|$[2].name",
+        "de":  "Flächen-Angriffsschub I"
+    },
+    {
+        "id":  "extra_mp4/skill|$[3].description",
+        "de":  "Fügt beim Angriff auf alle Gegner 1,4-mal mehr Schaden zu."
+    },
+    {
+        "id":  "extra_mp4/skill|$[3].name",
+        "de":  "Flächen-Angriffsschub II"
+    },
+    {
+        "id":  "extra_mp4/skill|$[4].description",
+        "de":  "Vergiftet den Gegner."
+    },
+    {
+        "id":  "extra_mp4/skill|$[4].name",
+        "de":  "Gift"
+    },
+    {
+        "id":  "extra_mp4/skill|$[5].description",
+        "de":  "Lähmt den Gegner."
+    },
+    {
+        "id":  "extra_mp4/skill|$[5].name",
+        "de":  "Lähmung"
+    },
+    {
+        "id":  "extra_mp4/skill|$[6].description",
+        "de":  "Schläfert den Gegner ein."
+    },
+    {
+        "id":  "extra_mp4/skill|$[6].name",
+        "de":  "Schlaf"
+    },
+    {
+        "id":  "extra_mp4/skill|$[7].description",
+        "de":  "Erhöht die Angriffsbeute, die Gegner fallen lassen."
+    },
+    {
+        "id":  "extra_mp4/skill|$[7].name",
+        "de":  "Angriffsbeute plus"
+    },
+    {
+        "id":  "extra_mp4/skill|$[8].description",
+        "de":  "Erhöht das Lux, das Gegner fallen lassen."
+    },
+    {
+        "id":  "extra_mp4/skill|$[8].name",
+        "de":  "Lux plus"
+    },
+    {
+        "id":  "extra_mp4/skill|$[9].description",
+        "de":  "Löst einen Spezialangriff kostenlos aus."
+    },
+    {
+        "id":  "extra_mp4/skill|$[9].name",
+        "de":  "Gratis"
+    },
+    {
+        "id":  "extra_mp4/stage|$[0].name",
+        "de":  "Medaillen ausrüsten für Anfänger"
+    },
+    {
+        "id":  "extra_mp4/stage|$[1].mapName",
+        "de":  "Brunnenplatz"
+    },
+    {
+        "id":  "extra_mp4/stage|$[1].name",
+        "de":  "Prolog"
+    },
+    {
+        "id":  "extra_mp4/stage|$[2].mapName",
+        "de":  "Brunnenplatz"
+    },
+    {
+        "id":  "extra_mp4/stage|$[2].name",
+        "de":  "Kampf 101"
+    },
+    {
+        "id":  "extra_mp4/stage|$[3].mapName",
+        "de":  "1. Bezirk"
+    },
+    {
+        "id":  "extra_mp4/stage|$[3].name",
+        "de":  "Kampf 102"
+    },
+    {
+        "id":  "extra_mp4/stage|$[4].mapName",
+        "de":  "Blumenlichtung"
+    },
+    {
+        "id":  "extra_mp4/stage|$[4].name",
+        "de":  "Zwergenwald"
+    },
+    {
+        "id":  "extra_mp4/stage|$[5].mapName",
+        "de":  "Blumenlichtung"
+    },
+    {
+        "id":  "extra_mp4/stage|$[5].name",
+        "de":  "Der dunkle Wald, Teil 1"
+    },
+    {
+        "id":  "extra_mp4/stage|$[6].mapName",
+        "de":  "Dunkler Wald: Eingang"
+    },
+    {
+        "id":  "extra_mp4/stage|$[6].name",
+        "de":  "Der dunkle Wald, Teil 2"
+    },
+    {
+        "id":  "extra_mp4/stage|$[7].mapName",
+        "de":  "Dunkler Wald: Eingang"
+    },
+    {
+        "id":  "extra_mp4/stage|$[7].name",
+        "de":  "Der dunkle Wald, Teil 3"
+    },
+    {
+        "id":  "extra_mp4/stage|$[8].mapName",
+        "de":  "Hütte der Zwerge"
+    },
+    {
+        "id":  "extra_mp4/stage|$[8].name",
+        "de":  "Unerwartete Besucher"
+    },
+    {
+        "id":  "extra_mp4/stage|$[9].hardmodeName",
+        "de":  "Nur Spezialangriffe mit einem\nBonuswert von %d%% oder\nmehr erlaubt."
+    },
+    {
+        "id":  "extra_mp4/stage|$[9].mapName",
+        "de":  "Brunnenplatz"
+    },
+    {
+        "id":  "extra_mp4/stage|$[9].name",
+        "de":  "Prolog"
+    },
+    {
+        "id":  "extra_mp4/theater|$[0].dramaName[0]",
+        "de":  "Traurige Erinnerungen"
+    },
+    {
+        "id":  "extra_mp4/theater|$[100].dramaName[0]",
+        "de":  "Die Lage spitzt sich zu"
+    },
+    {
+        "id":  "extra_mp4/theater|$[101].dramaName[0]",
+        "de":  "Ein Wegpunkt"
+    },
+    {
+        "id":  "extra_mp4/theater|$[102].dramaName[0]",
+        "de":  "Meisterin Avas Plan?"
+    },
+    {
+        "id":  "extra_mp4/theater|$[103].dramaName[0]",
+        "de":  "Der Ausweg"
+    },
+    {
+        "id":  "extra_mp4/theater|$[104].dramaName[0]",
+        "de":  "Im verlassenen Haus"
+    },
+    {
+        "id":  "extra_mp4/theater|$[105].dramaName[0]",
+        "de":  "Verschwunden"
+    },
+    {
+        "id":  "extra_mp4/theater|$[106].dramaName[0]",
+        "de":  "Lauriam \u0026 Strelitzia"
+    },
+    {
+        "id":  "extra_mp4/theater|$[107].dramaName[0]",
+        "de":  "Die Flucht"
+    },
+    {
+        "id":  "extra_mp4/theater|$[108].dramaName[0]",
+        "de":  "Werk der Dunkelheit"
+    },
+    {
+        "id":  "extra_mp4/theater|$[109].dramaName[0]",
+        "de":  "Die Dunkelheit besiegen"
+    },
+    {
+        "id":  "extra_mp4/theater|$[10].dramaName[0]",
+        "de":  "Projizierte Albträume"
+    },
+    {
+        "id":  "extra_mp4/theater|$[110].dramaName[0]",
+        "de":  "Hauch der Dunkelheit"
+    },
+    {
+        "id":  "extra_mp4/theater|$[111].dramaName[0]",
+        "de":  "Die Dunkelheit regt sich"
+    },
+    {
+        "id":  "extra_mp4/theater|$[112].dramaName[0]",
+        "de":  "Konfrontation"
+    },
+    {
+        "id":  "extra_mp4/theater|$[113].dramaName[0]",
+        "de":  "Die Zeit läuft"
+    },
+    {
+        "id":  "extra_mp4/theater|$[114].dramaName[0]",
+        "de":  "Unser Plan"
+    },
+    {
+        "id":  "extra_mp4/theater|$[115].dramaName[0]",
+        "de":  "Das Ende der Welt"
+    },
+    {
+        "id":  "extra_mp4/theater|$[116].dramaName[0]",
+        "de":  "Reines Licht"
+    },
+    {
+        "id":  "extra_mp4/theater|$[117].dramaName[0]",
+        "de":  "Ein Samen des Lichts"
+    },
+    {
+        "id":  "extra_mp4/theater|$[118].dramaName[0]",
+        "de":  "Der Zweck"
+    },
+    {
+        "id":  "extra_mp4/theater|$[119].dramaName[0]",
+        "de":  "Sicherungsdaten"
+    },
+    {
+        "id":  "extra_mp4/theater|$[11].dramaName[0]",
+        "de":  "Zerrissene Bande"
+    },
+    {
+        "id":  "extra_mp4/theater|$[120].dramaName[0]",
+        "de":  "Wer ist der Schatten?"
+    },
+    {
+        "id":  "extra_mp4/theater|$[121].dramaName[0]",
+        "de":  "Entschlüsse"
+    },
+    {
+        "id":  "extra_mp4/theater|$[122].dramaName[0]",
+        "de":  "7 und 13"
+    },
+    {
+        "id":  "extra_mp4/theater|$[123].dramaName[0]",
+        "de":  "Das Licht bewahren"
+    },
+    {
+        "id":  "extra_mp4/theater|$[124].dramaName[0]",
+        "de":  "Fall in die Dunkelheit"
+    },
+    {
+        "id":  "extra_mp4/theater|$[125].dramaName[0]",
+        "de":  "Getrennt"
+    },
+    {
+        "id":  "extra_mp4/theater|$[126].dramaName[0]",
+        "de":  "Ich finde es heraus"
+    },
+    {
+        "id":  "extra_mp4/theater|$[127].dramaName[0]",
+        "de":  "Ein Weg nach Hause"
+    },
+    {
+        "id":  "extra_mp4/theater|$[128].dramaName[0]",
+        "de":  "Eingesperrt"
+    },
+    {
+        "id":  "extra_mp4/theater|$[129].dramaName[0]",
+        "de":  "Einbruch der Nacht"
+    },
+    {
+        "id":  "extra_mp4/theater|$[12].dramaName[0]",
+        "de":  "Ein vorhergesagter Kampf 1"
+    },
+    {
+        "id":  "extra_mp4/theater|$[130].dramaName[0]",
+        "de":  "Eine erfundene Welt"
+    },
+    {
+        "id":  "extra_mp4/theater|$[131].dramaName[0]",
+        "de":  "Ephemer \u0026 Skuld"
+    },
+    {
+        "id":  "extra_mp4/theater|$[132].dramaName[0]",
+        "de":  "Gute Nacht"
+    },
+    {
+        "id":  "extra_mp4/theater|$[133].dramaName[0]",
+        "de":  "Ziele"
+    },
+    {
+        "id":  "extra_mp4/theater|$[134].dramaName[0]",
+        "de":  "Eine fremde Stadt"
+    },
+    {
+        "id":  "extra_mp4/theater|$[135].dramaName[0]",
+        "de":  "Eine bezaubernde Begegnung"
+    },
+    {
+        "id":  "extra_mp4/theater|$[136].dramaName[0]",
+        "de":  "Chef"
+    }
+]

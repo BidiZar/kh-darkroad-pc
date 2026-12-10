@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/106200410.txt",
+        "de":  "Bis Ablauf: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200411.txt",
+        "de":  "Der Platz ist abgelaufen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200412.txt",
+        "de":  "Spezial-Merkmal"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200413.txt",
+        "de":  "Wähle eine Spezial-Eigenschaft zum Ersetzen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200414.txt",
+        "de":  "Du hast einen Trainingsplatz freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200415.txt",
+        "de":  "Du hast einen Trainingsplatz freigeschaltet!\nBis Monatsende erhältst du Juwelen-Belohnung \u003cimportant\u003ex%d\u003c/important\u003e\naus täglichen Missionen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200416.txt",
+        "de":  "Spezial-Merkmale"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200417.txt",
+        "de":  "Keine"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200418.txt",
+        "de":  "Dein Geist ist bereit fürs Training!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200419.txt",
+        "de":  "Gültig für %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200420.txt",
+        "de":  "${1:%d :#Tag:#Tage}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200421.txt",
+        "de":  "${1:%d :#Stunde:#Stunden}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200422.txt",
+        "de":  "${1:%d :#Minute:#Minuten}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200423.txt",
+        "de":  "Trainings-Benachrichtigung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200424.txt",
+        "de":  "Geister können durch Training eine\nSpezial-Eigenschaft freischalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200426.txt",
+        "de":  "Trainieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200429.txt",
+        "de":  "Trainingsplätze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200430.txt",
+        "de":  "Trainieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200500.txt",
+        "de":  "Juwelen aus tägl. Missionen x%d bis Monatsende"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200501.txt",
+        "de":  "Tägliche Juwelen-Belohnung x%d bis Monatsende"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200600.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200601.txt",
+        "de":  "Eigenschaften"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200602.txt",
+        "de":  "Eigenschaften"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200603.txt",
+        "de":  "Supernova"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200604.txt",
+        "de":  "Erhalten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200605.txt",
+        "de":  "Verstärkt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106210100.txt",
+        "de":  "Anfängerleitfaden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106210101.txt",
+        "de":  "Anfängerleitfaden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106210201.txt",
+        "de":  "EXP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106210202.txt",
+        "de":  "Merkmal-Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220100.txt",
+        "de":  "Konter"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220200.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220300.txt",
+        "de":  "Wähle einen Wert zum Maximieren."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220301.txt",
+        "de":  "*Erzeugt keine „Super“- oder „Wunderbar“-Fusionen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220302.txt",
+        "de":  "Optimieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220304.txt",
+        "de":  "LV"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220305.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220306.txt",
+        "de":  "Max. STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220307.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220308.txt",
+        "de":  "Max. DEF"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220309.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220310.txt",
+        "de":  "Kosten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220311.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220312.txt",
+        "de":  "SP-Angriffsbonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220313.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220314.txt",
+        "de":  "Level Up"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220315.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220316.txt",
+        "de":  "Maximiert"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220317.txt",
+        "de":  "Keine Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220318.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220319.txt",
+        "de":  "Keine Wirkung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220400.txt",
+        "de":  "Mogry-\nShop"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220401.txt",
+        "de":  "Mogry-Shop"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220402.txt",
+        "de":  "Eigenschaften"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220403.txt",
+        "de":  "Items"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220404.txt",
+        "de":  "Medaille wählen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220405.txt",
+        "de":  "Eigenschaften"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220406.txt",
+        "de":  "Kosten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220407.txt",
+        "de":  "Merkmal setzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220408.txt",
+        "de":  "Wähle eine Eigenschaft zum Ersetzen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220409.txt",
+        "de":  "Diese Eigenschaft kostet \u003cimportant\u003e${1:%d}\u003c/important\u003e Juwelen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220410.txt",
+        "de":  "\u003cimportant\u003e%s\u003c/important\u003e durch\n\u003cimportant\u003e%s\u003c/important\u003e ersetzen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220411.txt",
+        "de":  "Tauschen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220412.txt",
+        "de":  "Ausverkauft"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220413.txt",
+        "de":  "Angebot endet in %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220414.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e Juwelen gegen\n\u003cimportant\u003e${2:%s}\u003c/important\u003e tauschen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220415.txt",
+        "de":  "\u003cimportant\u003e%s\u003c/important\u003e erhalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220416.txt",
+        "de":  "Tausche Juwelen gegen Materialien und Eigenschaften!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220417.txt",
+        "de":  "Keine Items verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220418.txt",
+        "de":  "Wähle eine Medaille für die Eigenschaft."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220419.txt",
+        "de":  "Verbleibende Tausche: \u003cimportant\u003e${1:%d}\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220420.txt",
+        "de":  "Tausche Juwelen gegen\nMaterialien und Eigenschaften!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220501.txt",
+        "de":  "Verbessere Schlüsselschwerter oder steige im\nLevel auf, um passive Effekte zu erlernen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220502.txt",
+        "de":  "Passive Effekte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220503.txt",
+        "de":  "Details"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220504.txt",
+        "de":  "Passive Effekte\nDetails"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220505.txt",
+        "de":  "Du hast einen passiven Effekt erlernt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220507.txt",
+        "de":  "Keine passiven Effekte vorhanden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106220508.txt",
+        "de":  "Passive Effekte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230100.txt",
+        "de":  "Nebenplatz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230101.txt",
+        "de":  "Nebenplatz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230102.txt",
+        "de":  "Nebenplatz-Med."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230103.txt",
+        "de":  "Die gewählte Medaille wurde zu einem neuen\nStapel gebündelt und nicht verkauft."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230201.txt",
+        "de":  "Gesamt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230202.txt",
+        "de":  "Einzeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230203.txt",
+        "de":  "HP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230204.txt",
+        "de":  "SP-ANG-Leiste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230205.txt",
+        "de":  "STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230206.txt",
+        "de":  "DEF"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230207.txt",
+        "de":  "U-Med. STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230208.txt",
+        "de":  "R-Med. STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230209.txt",
+        "de":  "K-Med. STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230210.txt",
+        "de":  "T-Med. STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230211.txt",
+        "de":  "M-Med. STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230212.txt",
+        "de":  "Aufr. K-Medaillen-STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230213.txt",
+        "de":  "Aufr. T-Medaillen-STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230214.txt",
+        "de":  "Aufr. M-Medaillen-STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230215.txt",
+        "de":  "Umgek. K-Medaillen-STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230216.txt",
+        "de":  "Umgek. T-Medaillen-STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230217.txt",
+        "de":  "Umgek. M-Medaillen-STR"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106230218.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240101.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240201.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240202.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240203.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240204.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240205.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240206.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240207.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240208.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240209.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240210.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240211.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240212.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240213.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240214.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106240215.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106250011.txt",
+        "de":  "Wähle eine Option zur Datenübertragung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106250021.txt",
+        "de":  "Dein Name wird in Union Cross und Dark Road verwendet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106250031.txt",
+        "de":  "Tippe auf „Download“, um die Union-Cross-\nRessourcen zu löschen und neu zu laden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109010001.txt",
+        "de":  "Du wurdest wegen Inaktivität abgemeldet.\nDu kehrst zum Titelbildschirm zurück."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109010002.txt",
+        "de":  "Das Datum hat sich geändert.\nDu kehrst zum Titelbildschirm zurück."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109020001.txt",
+        "de":  "Wartung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109020002.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/109030001.txt",
+        "de":  "Eine neue Version ist verfügbar.\nBitte aktualisiere die App."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109030002.txt",
+        "de":  "Aktualisieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109030003.txt",
+        "de":  "Die Spieldaten wurden aktualisiert.\nDu kehrst zum Titelbildschirm zurück."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109030004.txt",
+        "de":  "Download"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109030005.txt",
+        "de":  "App-Updates"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109100001.txt",
+        "de":  "Spiel starten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109100002.txt",
+        "de":  "Neues Spiel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109100003.txt",
+        "de":  "Fortsetzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109100004.txt",
+        "de":  "Ver. %d.%d.%d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109100005.txt",
+        "de":  "Ressourcen\nwiederherstellen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109100006.txt",
+        "de":  "Union-Cross-Ressourcen löschen\nund erneut herunterladen?\nDanach startet das Spiel."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109100007.txt",
+        "de":  "BILDSCHIRM TIPPEN"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109110001.txt",
+        "de":  "Nutzungsbed."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109110002.txt",
+        "de":  "Du musst der Nutzungsvereinbarung zustimmen,\num KINGDOM HEARTS Unchained χ zu spielen.\n\nLies die Nutzungsbedingungen und die\nDatenschutzerklärung und tippe auf „Zustimmen“."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109110003.txt",
+        "de":  "Nutzungsbed."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109110004.txt",
+        "de":  "Ablehnen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109110005.txt",
+        "de":  "Zustimmen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109120001.txt",
+        "de":  "Datentransfer"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109120002.txt",
+        "de":  "Wenn du das Spiel zum ersten Mal spielst,\nwähle „Neues Spiel“.\n\nWenn du schon einmal gespielt hast,\nwähle „Daten übertragen“. Daten aus\nUnion Cross, Dark Road und χ3 werden\nübernommen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109120003.txt",
+        "de":  "Datentransfer"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130001.txt",
+        "de":  "Gib einen Namen für das Spiel ein (max. 8 Zeichen)."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130002.txt",
+        "de":  "Du kannst auch ohne Einladungscode beginnen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130003.txt",
+        "de":  "Der Einladungscode ist ungültig."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130004.txt",
+        "de":  "Erhalte Belohnungen für Einladungscodes."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130005.txt",
+        "de":  "Bitte gib einen Einladungscode ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130006.txt",
+        "de":  "Bitte gib deinen Namen ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130007.txt",
+        "de":  "Du bist folgender Gruppe beigetreten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130008.txt",
+        "de":  "Gruppe:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130009.txt",
+        "de":  "Absender:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130010.txt",
+        "de":  "Du trittst derselben Union bei wie der Absender."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130011.txt",
+        "de":  "%d Juwelen für deinen ersten Gruppenbeitritt erhalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130012.txt",
+        "de":  "%d Juwelen für einen Einladungscode erhalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130013.txt",
+        "de":  "Beitritt zur Gruppe nicht möglich."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130014.txt",
+        "de":  "Der Absender ist nicht in der Gruppe.\nDie Gruppe ist voll."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130015.txt",
+        "de":  "(Die Gruppe ist voll.)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130016.txt",
+        "de":  "Nutze einen Einladungscode und hole deine Belohnung\nab, nachdem du in die Gruppe aufgenommen wurdest."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130017.txt",
+        "de":  "Name"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130018.txt",
+        "de":  "Hole Belohnungen aus deiner Geschenkbox ab!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130019.txt",
+        "de":  "Einladungscode"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130020.txt",
+        "de":  "Vertreiber der Dunkelheit, Sammler des Lichts –\nwie lautet dein Name?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130022.txt",
+        "de":  "Download (%d/%d) ... %.1f%%"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130023.txt",
+        "de":  "Nach Nutzung des Codes und dem Gruppenbeitritt werden\n%d Juwelen in deine Geschenkbox gelegt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130024.txt",
+        "de":  "Tritt mit einem Einladungscode einer Gruppe bei. Du und der\nAbsender erhaltet je 300 Juwelen in eure Geschenkbox!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130025.txt",
+        "de":  "Fertig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130026.txt",
+        "de":  "Download ... %.1f%%"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130027.txt",
+        "de":  "Sonderzeichen werden im Spiel nicht korrekt angezeigt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109130028.txt",
+        "de":  "Verarbeitung ... %.1f%%"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140002.txt",
+        "de":  "Geburtsdatum eintragen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140004.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140005.txt",
+        "de":  "Kauflimit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140006.txt",
+        "de":  "Chat-Einschränkungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140008.txt",
+        "de":  "Bearbeiten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140009.txt",
+        "de":  "Eintragen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140010.txt",
+        "de":  "Unter %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140011.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140012.txt",
+        "de":  "%d oder älter"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140013.txt",
+        "de":  "Bis $%d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140014.txt",
+        "de":  "Kein Limit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140015.txt",
+        "de":  "Nur Sticker"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140016.txt",
+        "de":  "Keine Grenzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140017.txt",
+        "de":  "Dieses Geburtsdatum eintragen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140018.txt",
+        "de":  "Nach dem Eintragen kann es nicht geändert werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140019.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140020.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140021.txt",
+        "de":  "Gib dein Geburtsdatum ein. Es kann danach nicht geändert werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140022.txt",
+        "de":  "Virtuelle Währung (Juwelen)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109140023.txt",
+        "de":  "Chat-Funktionen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109141007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/109141019.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/109141020.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/109150001.txt",
+        "de":  "Wähle eine Union."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109150002.txt",
+        "de":  "%s beitreten?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109160001.txt",
+        "de":  "Tippe auf den Download-Button!"
+    }
+]

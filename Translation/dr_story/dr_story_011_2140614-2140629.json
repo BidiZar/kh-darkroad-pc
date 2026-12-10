@@ -1,0 +1,942 @@
+[
+    {
+        "id":  "patch/text/drama/214061401.txt",
+        "de":  "Seht mal. Es muss da durchgehen."
+    },
+    {
+        "id":  "patch/text/drama/214061402.txt",
+        "de":  "Das Ding will uns wohl nicht\ndurchlassen."
+    },
+    {
+        "id":  "patch/text/drama/214061403.txt",
+        "de":  "Ein Wachhund in der\nUnterwelt, was?"
+    },
+    {
+        "id":  "patch/text/drama/214061404.txt",
+        "de":  "Weniger reden, mehr kämpfen!"
+    },
+    {
+        "id":  "main/text/drama/214061510.txt",
+        "de":  "Okay."
+    },
+    {
+        "id":  "patch/text/drama/214061501.txt",
+        "de":  "Er ist zäh!"
+    },
+    {
+        "id":  "patch/text/drama/214061502.txt",
+        "de":  "Brauchst du Hilfe?"
+    },
+    {
+        "id":  "patch/text/drama/214061503.txt",
+        "de":  "Baldr! Bin ich froh, dich zu sehen!"
+    },
+    {
+        "id":  "patch/text/drama/214061504.txt",
+        "de":  "Xehanort, Eraqus, ihr geht\nschon mal vor."
+    },
+    {
+        "id":  "patch/text/drama/214061505.txt",
+        "de":  "Ich bleibe bei Bragi."
+    },
+    {
+        "id":  "patch/text/drama/214061506.txt",
+        "de":  "Moment, was hast du –"
+    },
+    {
+        "id":  "patch/text/drama/214061507.txt",
+        "de":  "Das schaffen wir, oder?"
+    },
+    {
+        "id":  "patch/text/drama/214061508.txt",
+        "de":  "Machst du Witze? Das schaffe\nich im Schlaf."
+    },
+    {
+        "id":  "patch/text/drama/214061509.txt",
+        "de":  "Ihr habt ihn gehört. Jetzt geht."
+    },
+    {
+        "id":  "patch/text/drama/214061511.txt",
+        "de":  "Bragi, sei vorsichtig."
+    },
+    {
+        "id":  "patch/text/drama/214061512.txt",
+        "de":  "Baldr, wir sehen uns später.\nVerlass dich drauf."
+    },
+    {
+        "id":  "patch/text/drama/214061601.txt",
+        "de":  "Geht es euch beiden gut?"
+    },
+    {
+        "id":  "patch/text/drama/214061602.txt",
+        "de":  "Ja, ich glaube schon."
+    },
+    {
+        "id":  "patch/text/drama/214061603.txt",
+        "de":  "Ich weiß noch, wie mich dunkler\nRauch verschlungen hat, und\ndann bin ich hier aufgewacht."
+    },
+    {
+        "id":  "patch/text/drama/214061604.txt",
+        "de":  "Baldr und Bragi kämpfen allein gegen das Biest?"
+    },
+    {
+        "id":  "patch/text/drama/214061605.txt",
+        "de":  "Wir sollten zurückgehen und ihnen helfen."
+    },
+    {
+        "id":  "patch/text/drama/214061606.txt",
+        "de":  "Wir kommen mit –"
+    },
+    {
+        "id":  "patch/text/drama/214061607.txt",
+        "de":  "Nein, ihr zwei geht weiter. Redet mit den älteren Schülern. Hört euch an, was sie zu sagen haben."
+    },
+    {
+        "id":  "patch/text/drama/214061608.txt",
+        "de":  "Aber –"
+    },
+    {
+        "id":  "patch/text/drama/214061609.txt",
+        "de":  "Okay. Aber sorgt dafür, dass es\nBragi gut geht."
+    },
+    {
+        "id":  "patch/text/drama/214061610.txt",
+        "de":  "Wenn ihr fertig seid, trefft uns\nauf der Lichtung da vorne."
+    },
+    {
+        "id":  "patch/text/drama/214061701.txt",
+        "de":  "Die Dunkelheit hier ist dicht. Eure üblichen Methoden funktionieren nicht."
+    },
+    {
+        "id":  "patch/text/drama/214061801.txt",
+        "de":  "Mich beschäftigt etwas, das ich\nherausfinden muss. Bringen wir es\nhinter uns."
+    },
+    {
+        "id":  "patch/text/drama/214061802.txt",
+        "de":  "Na gut. Aber du schuldest mir eine Erklärung."
+    },
+    {
+        "id":  "patch/text/drama/214061803.txt",
+        "de":  "Hoffentlich bilde ich mir das nur ein ..."
+    },
+    {
+        "id":  "patch/text/drama/214061901.txt",
+        "de":  "Baldrs Schwester Hödur ..."
+    },
+    {
+        "id":  "patch/text/drama/214061902.txt",
+        "de":  "Und Heimdall,"
+    },
+    {
+        "id":  "patch/text/drama/214061903.txt",
+        "de":  "Helgi"
+    },
+    {
+        "id":  "patch/text/drama/214061904.txt",
+        "de":  "und Sigrun."
+    },
+    {
+        "id":  "patch/text/drama/214061905.txt",
+        "de":  "Ihr seid alle hier ..."
+    },
+    {
+        "id":  "patch/text/drama/214061906.txt",
+        "de":  "Eraqus und Xehanort. Ich hätte nicht gedacht, dass wir uns unter solchen Umständen begegnen."
+    },
+    {
+        "id":  "patch/text/drama/214061907.txt",
+        "de":  "Meister Odin hat uns beauftragt, euch alle\nzu finden, die vermissten älteren Schüler."
+    },
+    {
+        "id":  "patch/text/drama/214061908.txt",
+        "de":  "Wir sind also „vermisst“?"
+    },
+    {
+        "id":  "patch/text/drama/214061909.txt",
+        "de":  "Dann hat Vidar es nicht zurückgeschafft ..."
+    },
+    {
+        "id":  "patch/text/drama/214061910.txt",
+        "de":  "Nicht ganz. Er arbeitet darauf hin,\nKingdom Hearts herbeizurufen, um\ndie Welten zu läutern."
+    },
+    {
+        "id":  "patch/text/drama/214061911.txt",
+        "de":  "Er wollte nicht, dass eure Mühen umsonst waren."
+    },
+    {
+        "id":  "patch/text/drama/214061912.txt",
+        "de":  "Die Welten läutern?"
+    },
+    {
+        "id":  "patch/text/drama/214061913.txt",
+        "de":  "Warum sollte er das tun?"
+    },
+    {
+        "id":  "patch/text/drama/214061914.txt",
+        "de":  "Um die Dunkelheit zu vernichten, die\neuch ihm genommen hat."
+    },
+    {
+        "id":  "patch/text/drama/214061915.txt",
+        "de":  "Was ist mit euch allen passiert?"
+    },
+    {
+        "id":  "patch/text/drama/214061916.txt",
+        "de":  "Was könnt ihr uns über diese\nDunkelheit erzählen?"
+    },
+    {
+        "id":  "patch/text/drama/214061917.txt",
+        "de":  "In einer der Welten, die wir\nbesuchten, trafen wir auf eine\nböse Fee, die eine Prinzessin\nverflucht hatte."
+    },
+    {
+        "id":  "patch/text/drama/214062001.txt",
+        "de":  "Von einer bösen Fee verflucht ..."
+    },
+    {
+        "id":  "patch/text/drama/214062002.txt",
+        "de":  "Welchen Grund gibt es, Prinzessin Aurora zu verfluchen?"
+    },
+    {
+        "id":  "patch/text/drama/214062003.txt",
+        "de":  "Vielleicht verstehen wir es nicht, weil\nwir nicht aus dieser Welt stammen."
+    },
+    {
+        "id":  "patch/text/drama/214062004.txt",
+        "de":  "Können wir nicht irgendwie helfen?"
+    },
+    {
+        "id":  "patch/text/drama/214062005.txt",
+        "de":  "Wir dürfen nicht in die Ordnung eingreifen, schon vergessen?"
+    },
+    {
+        "id":  "patch/text/drama/214062006.txt",
+        "de":  "Aber verstößt Wegsehen nicht\ngegen UNSERE Ordnung?"
+    },
+    {
+        "id":  "patch/text/drama/214062007.txt",
+        "de":  "Vielleicht, aber wir können den Menschen\nhier nicht unsere Art aufzwingen."
+    },
+    {
+        "id":  "patch/text/drama/214062008.txt",
+        "de":  "Wie dem auch sei, wir sind nicht in der\nLage zu entscheiden, was richtig ist,\nwie Meister Odin sagte."
+    },
+    {
+        "id":  "patch/text/drama/214062009.txt",
+        "de":  "Es ist spät. Reden wir morgen mit ihm\ndarüber."
+    },
+    {
+        "id":  "main/text/drama/214062102.txt",
+        "de":  "Was ist?"
+    },
+    {
+        "id":  "main/text/drama/214062112.txt",
+        "de":  "Warte!"
+    },
+    {
+        "id":  "patch/text/drama/214062101.txt",
+        "de":  "Vali?"
+    },
+    {
+        "id":  "patch/text/drama/214062103.txt",
+        "de":  "Hödur ist weg!?"
+    },
+    {
+        "id":  "patch/text/drama/214062104.txt",
+        "de":  "Wohin ist sie gegangen?"
+    },
+    {
+        "id":  "patch/text/drama/214062105.txt",
+        "de":  "Ihr glaubt doch nicht, sie hat sich der bösen Fee gestellt ..."
+    },
+    {
+        "id":  "patch/text/drama/214062106.txt",
+        "de":  "Wenn ja, könnte sie in Gefahr sein."
+    },
+    {
+        "id":  "patch/text/drama/214062107.txt",
+        "de":  "Was, wenn sie verflucht wird?"
+    },
+    {
+        "id":  "patch/text/drama/214062108.txt",
+        "de":  "Wir müssen sie finden."
+    },
+    {
+        "id":  "patch/text/drama/214062109.txt",
+        "de":  "Denkt nach."
+    },
+    {
+        "id":  "patch/text/drama/214062110.txt",
+        "de":  "Wenn wir zusammen gehen, fordern wir das Unheil heraus."
+    },
+    {
+        "id":  "patch/text/drama/214062111.txt",
+        "de":  "Dann teilen wir uns auf."
+    },
+    {
+        "id":  "patch/text/drama/214062113.txt",
+        "de":  "Was jetzt? Wir haben keine Zeit."
+    },
+    {
+        "id":  "patch/text/drama/214062114.txt",
+        "de":  "Ich komme mit dir."
+    },
+    {
+        "id":  "patch/text/drama/214062201.txt",
+        "de":  "... Braucht ... Hilfe."
+    },
+    {
+        "id":  "patch/text/drama/214062202.txt",
+        "de":  "Hödur ..."
+    },
+    {
+        "id":  "patch/text/drama/214062203.txt",
+        "de":  "Um sie trauern können wir später!"
+    },
+    {
+        "id":  "patch/text/drama/214062204.txt",
+        "de":  "Du ...!"
+    },
+    {
+        "id":  "patch/text/drama/214062205.txt",
+        "de":  "Das ist für Hödur!"
+    },
+    {
+        "id":  "main/text/drama/214062311.txt",
+        "de":  "Na ja ..."
+    },
+    {
+        "id":  "main/text/drama/214062313.txt",
+        "de":  "Was ist das?"
+    },
+    {
+        "id":  "main/text/drama/214062330.txt",
+        "de":  "Genau."
+    },
+    {
+        "id":  "main/text/drama/214062334.txt",
+        "de":  "Danke."
+    },
+    {
+        "id":  "main/text/drama/214062335.txt",
+        "de":  "Danke."
+    },
+    {
+        "id":  "main/text/drama/214062344.txt",
+        "de":  "Ich auch."
+    },
+    {
+        "id":  "patch/text/drama/214062301.txt",
+        "de":  "Wir konnten Hödur nicht beschützen und\ndie böse Fee nicht besiegen."
+    },
+    {
+        "id":  "patch/text/drama/214062302.txt",
+        "de":  "Als wir zu uns kamen, waren wir in einer\nWelt mit endlosem Himmel und Ozean. Wir\nhatten unsere Körper verloren – uns\nblieben nur unsere Herzen."
+    },
+    {
+        "id":  "patch/text/drama/214062303.txt",
+        "de":  "Ist sie also die wahre Bedrohung?"
+    },
+    {
+        "id":  "patch/text/drama/214062304.txt",
+        "de":  "Sie klingt nicht nach der gestaltlosen Dunkelheit, die Vidar beschrieben hat."
+    },
+    {
+        "id":  "patch/text/drama/214062305.txt",
+        "de":  "Sie trägt viel Dunkelheit in sich, aber ..."
+    },
+    {
+        "id":  "patch/text/drama/214062306.txt",
+        "de":  "Aber wir können nicht sicher sein,\ndass sie diejenige ist, von der\nihr sprecht, die ohne Gestalt."
+    },
+    {
+        "id":  "patch/text/drama/214062307.txt",
+        "de":  "Ich weiß ja nicht, wie ihr das seht,"
+    },
+    {
+        "id":  "patch/text/drama/214062308.txt",
+        "de":  "aber sie verwandelte sich in\neinen riesigen Drachen,"
+    },
+    {
+        "id":  "patch/text/drama/214062309.txt",
+        "de":  "also würde ich das nicht gerade\ngestaltlos nennen."
+    },
+    {
+        "id":  "patch/text/drama/214062310.txt",
+        "de":  "Aber sie ist ein dunkles Wesen, um das wir uns kümmern müssen, oder?"
+    },
+    {
+        "id":  "patch/text/drama/214062312.txt",
+        "de":  "Als uns nur noch unsere Herzen blieben,\nwurde uns etwas klar."
+    },
+    {
+        "id":  "patch/text/drama/214062314.txt",
+        "de":  "Vielleicht gibt es keinen klaren Unterschied zwischen dem Licht und der Dunkelheit\nin den Herzen der Menschen."
+    },
+    {
+        "id":  "patch/text/drama/214062315.txt",
+        "de":  "Es geht nur um verschiedene Überzeugungen."
+    },
+    {
+        "id":  "patch/text/drama/214062316.txt",
+        "de":  "Die Menschen wollen glauben,\ndass sie im Recht sind,"
+    },
+    {
+        "id":  "patch/text/drama/214062317.txt",
+        "de":  "also ist jeder, der sich ihnen\nwidersetzt, im Unrecht – und\nin den Augen des Betrachters\nDunkelheit."
+    },
+    {
+        "id":  "patch/text/drama/214062318.txt",
+        "de":  "In jeder Welt gab es Streit, geboren aus widersprüchlichen Überzeugungen."
+    },
+    {
+        "id":  "patch/text/drama/214062319.txt",
+        "de":  "Statt einer Trennung wie\nzwischen Licht und Dunkelheit"
+    },
+    {
+        "id":  "patch/text/drama/214062320.txt",
+        "de":  "gibt es vielleicht einen Weg, wie alle\nnebeneinander bestehen können."
+    },
+    {
+        "id":  "patch/text/drama/214062321.txt",
+        "de":  "Wir haben auch ein paar Welten besucht\nund dasselbe gesehen."
+    },
+    {
+        "id":  "patch/text/drama/214062322.txt",
+        "de":  "Überall gibt es ein bisschen\nDunkelheit."
+    },
+    {
+        "id":  "patch/text/drama/214062323.txt",
+        "de":  "Aber das ist ihre Art: langsam in alles einzudringen."
+    },
+    {
+        "id":  "patch/text/drama/214062324.txt",
+        "de":  "Dunkelheit kann sich überall verbergen.\nSogar in jemandem."
+    },
+    {
+        "id":  "patch/text/drama/214062325.txt",
+        "de":  "Ja,"
+    },
+    {
+        "id":  "patch/text/drama/214062326.txt",
+        "de":  "Dunkelheit existiert nicht in den Herzen der Menschen ..."
+    },
+    {
+        "id":  "patch/text/drama/214062327.txt",
+        "de":  "bis sie sich hineingräbt."
+    },
+    {
+        "id":  "patch/text/drama/214062328.txt",
+        "de":  "Ich mache es zu meiner Pflicht, den Schatten zu vernichten, und nur\nden Schatten."
+    },
+    {
+        "id":  "patch/text/drama/214062329.txt",
+        "de":  "Man muss ihn nur erkennen, wenn man ihn sieht, oder?"
+    },
+    {
+        "id":  "patch/text/drama/214062331.txt",
+        "de":  "Wir haben euch nichts mehr zu sagen als dies:"
+    },
+    {
+        "id":  "patch/text/drama/214062332.txt",
+        "de":  "Euer Leben ist nicht unseres, um darüber\nzu urteilen, sondern eures, um es zu führen."
+    },
+    {
+        "id":  "patch/text/drama/214062333.txt",
+        "de":  "Erweitert euren Horizont und findet eure eigenen Antworten."
+    },
+    {
+        "id":  "patch/text/drama/214062336.txt",
+        "de":  "Möge euer Herz euer\nleitender Schlüssel sein."
+    },
+    {
+        "id":  "patch/text/drama/214062337.txt",
+        "de":  "Es ist fast so weit."
+    },
+    {
+        "id":  "patch/text/drama/214062338.txt",
+        "de":  "Schon?"
+    },
+    {
+        "id":  "patch/text/drama/214062339.txt",
+        "de":  "Dieser Hades ist so knauserig."
+    },
+    {
+        "id":  "patch/text/drama/214062340.txt",
+        "de":  "Xehanort,"
+    },
+    {
+        "id":  "patch/text/drama/214062341.txt",
+        "de":  "ich habe eine Bitte."
+    },
+    {
+        "id":  "patch/text/drama/214062342.txt",
+        "de":  "Beeilen wir uns zurück zu\nden anderen."
+    },
+    {
+        "id":  "patch/text/drama/214062343.txt",
+        "de":  "Ich will sie sehen ..."
+    },
+    {
+        "id":  "main/text/drama/214062407.txt",
+        "de":  "Hades!"
+    },
+    {
+        "id":  "main/text/drama/214062414.txt",
+        "de":  "Nein ..."
+    },
+    {
+        "id":  "patch/text/drama/214062401.txt",
+        "de":  "Urd!"
+    },
+    {
+        "id":  "patch/text/drama/214062402.txt",
+        "de":  "Wo ist Hermod?"
+    },
+    {
+        "id":  "patch/text/drama/214062403.txt",
+        "de":  "Sucht noch nach Bragi und Baldr."
+    },
+    {
+        "id":  "patch/text/drama/214062404.txt",
+        "de":  "Ich habe beschlossen, hier auf euch zu warten."
+    },
+    {
+        "id":  "patch/text/drama/214062405.txt",
+        "de":  "Wo er wohl hin ist?"
+    },
+    {
+        "id":  "patch/text/drama/214062406.txt",
+        "de":  "Nun, wir können jemanden fragen, der es wissen könnte."
+    },
+    {
+        "id":  "patch/text/drama/214062408.txt",
+        "de":  "Redet da jemand über mich ...\nAch, ihr seid\u0027s."
+    },
+    {
+        "id":  "patch/text/drama/214062409.txt",
+        "de":  "Bragi und Baldr werden vermisst.\nWeißt du, wo sie sind?"
+    },
+    {
+        "id":  "patch/text/drama/214062410.txt",
+        "de":  "Seh ich aus wie ein Babysitter? Oder ein Adressbuch!? Allerdings weiß ich,\nwo einer von ihnen ist."
+    },
+    {
+        "id":  "patch/text/drama/214062411.txt",
+        "de":  "Hier, als neuer Dauerbewohner der Unterwelt."
+    },
+    {
+        "id":  "patch/text/drama/214062412.txt",
+        "de":  "Was meinst du damit? Ist Bragi oder Baldr verschwunden?"
+    },
+    {
+        "id":  "patch/text/drama/214062413.txt",
+        "de":  "Pff. Als ob ich wüsste,\nwer wer ist."
+    },
+    {
+        "id":  "patch/text/drama/214062415.txt",
+        "de":  "Wie auch immer, warum seid ihr noch hier?\nAbgemacht ist abgemacht. Ihr habt bekommen,\nwas ihr wolltet. Jetzt verschwindet!"
+    },
+    {
+        "id":  "patch/text/drama/214062416.txt",
+        "de":  "Nein! Wir gehen nicht ohne\nunsere Freunde!"
+    },
+    {
+        "id":  "patch/text/drama/214062417.txt",
+        "de":  "Klar ... Aber hey, ihr kanntet die Bedingungen.\nEiner wohnt jetzt hier. Für immer."
+    },
+    {
+        "id":  "patch/text/drama/214062418.txt",
+        "de":  "Und für den anderen finde ich\nauch noch Platz."
+    },
+    {
+        "id":  "patch/text/drama/214062419.txt",
+        "de":  "Das hättest du wohl gern! Wir holen unsere Freunde zurück, egal was passiert!"
+    },
+    {
+        "id":  "patch/text/drama/214062420.txt",
+        "de":  "Oder ich finde Platz für\nEUCH ALLE!"
+    },
+    {
+        "id":  "main/text/drama/214062516.txt",
+        "de":  "Whoa!"
+    },
+    {
+        "id":  "main/text/drama/214062518.txt",
+        "de":  "Hey!"
+    },
+    {
+        "id":  "main/text/drama/214062519.txt",
+        "de":  "Hä?"
+    },
+    {
+        "id":  "main/text/drama/214062521.txt",
+        "de":  "Du ..."
+    },
+    {
+        "id":  "patch/text/drama/214062501.txt",
+        "de":  "Whoa! Was ist hier los?"
+    },
+    {
+        "id":  "patch/text/drama/214062502.txt",
+        "de":  "Geh aus dem Weg, Hermod!"
+    },
+    {
+        "id":  "patch/text/drama/214062503.txt",
+        "de":  "Ich dachte, wir mischen uns nicht mehr in\ndie Ordnung ein! Nenn mir einen guten\nGrund, mich rauszuhalten."
+    },
+    {
+        "id":  "patch/text/drama/214062504.txt",
+        "de":  "Die Lage hat sich geändert."
+    },
+    {
+        "id":  "patch/text/drama/214062505.txt",
+        "de":  "Ihr findet Bragi und Baldr\nnicht, weil er sie sich\ngeholt hat."
+    },
+    {
+        "id":  "patch/text/drama/214062506.txt",
+        "de":  "Habt ihr mir eigentlich\nüberhaupt zugehört!?"
+    },
+    {
+        "id":  "patch/text/drama/214062507.txt",
+        "de":  "Wisst ihr was, vergesst es."
+    },
+    {
+        "id":  "patch/text/drama/214062508.txt",
+        "de":  "Das sind ZWEI Dauerbewohner der Unterwelt!"
+    },
+    {
+        "id":  "patch/text/drama/214062509.txt",
+        "de":  "Ich habe genug gehört."
+    },
+    {
+        "id":  "patch/text/drama/214062510.txt",
+        "de":  "Vergesst die Regeln! Ich werde meine\nFreunde nicht verlieren!"
+    },
+    {
+        "id":  "patch/text/drama/214062511.txt",
+        "de":  "Versuchen wir es noch mal."
+    },
+    {
+        "id":  "patch/text/drama/214062512.txt",
+        "de":  "Meine Güte. Da mag wohl jemand\ngezinkte Karten."
+    },
+    {
+        "id":  "patch/text/drama/214062513.txt",
+        "de":  "Das ist nicht wie dein Turnier. Es gibt\nkeine Regel, dass nur drei Leute in ein\nTeam dürfen."
+    },
+    {
+        "id":  "patch/text/drama/214062514.txt",
+        "de":  "Ihr kleinen –! Wisst ihr was? Ist egal."
+    },
+    {
+        "id":  "patch/text/drama/214062515.txt",
+        "de":  "Ich hoffe, ihr genießt die Ewigkeit hier!"
+    },
+    {
+        "id":  "patch/text/drama/214062517.txt",
+        "de":  "Was –"
+    },
+    {
+        "id":  "patch/text/drama/214062520.txt",
+        "de":  "Die ganze Aufregung, und wofür?"
+    },
+    {
+        "id":  "main/text/drama/214062604.txt",
+        "de":  "Was ist los?"
+    },
+    {
+        "id":  "main/text/drama/214062611.txt",
+        "de":  "Ich weiß nicht."
+    },
+    {
+        "id":  "main/text/drama/214062618.txt",
+        "de":  "Okay."
+    },
+    {
+        "id":  "patch/text/drama/214062601.txt",
+        "de":  "Eraqus!"
+    },
+    {
+        "id":  "patch/text/drama/214062602.txt",
+        "de":  "Eraqus, wach auf!"
+    },
+    {
+        "id":  "patch/text/drama/214062603.txt",
+        "de":  "... Xehanort."
+    },
+    {
+        "id":  "patch/text/drama/214062605.txt",
+        "de":  "Wo sind wir?"
+    },
+    {
+        "id":  "patch/text/drama/214062606.txt",
+        "de":  "Schnell. Leg deine Rüstung an."
+    },
+    {
+        "id":  "patch/text/drama/214062607.txt",
+        "de":  "Überall um uns herum ist Dunkelheit."
+    },
+    {
+        "id":  "patch/text/drama/214062608.txt",
+        "de":  "Wenn du auf ihr Flüstern hörst, dringt sie in deinen Kopf und dein Herz ein."
+    },
+    {
+        "id":  "patch/text/drama/214062609.txt",
+        "de":  "Dunkelheit ...?"
+    },
+    {
+        "id":  "patch/text/drama/214062610.txt",
+        "de":  "Warum ist sie hier?"
+    },
+    {
+        "id":  "patch/text/drama/214062612.txt",
+        "de":  "Unsere Rüstung verschafft uns\netwas Zeit,"
+    },
+    {
+        "id":  "patch/text/drama/214062613.txt",
+        "de":  "aber ich weiß nicht, wie viel."
+    },
+    {
+        "id":  "patch/text/drama/214062614.txt",
+        "de":  "Wir müssen einen Ausweg finden, aber ..."
+    },
+    {
+        "id":  "patch/text/drama/214062615.txt",
+        "de":  "Wie? Was sollen wir tun?"
+    },
+    {
+        "id":  "patch/text/drama/214062616.txt",
+        "de":  "Hermod und Urd müssten doch auch hier sein, oder?"
+    },
+    {
+        "id":  "patch/text/drama/214062617.txt",
+        "de":  "Suchen wir zuerst sie."
+    },
+    {
+        "id":  "main/text/drama/214062706.txt",
+        "de":  "Stimmt ..."
+    },
+    {
+        "id":  "patch/text/drama/214062701.txt",
+        "de":  "Du hattest recht mit der Rüstung."
+    },
+    {
+        "id":  "patch/text/drama/214062702.txt",
+        "de":  "Ich will gar nicht daran denken, was\nohne sie mit uns passiert wäre."
+    },
+    {
+        "id":  "patch/text/drama/214062703.txt",
+        "de":  "Es ist zu spät ..."
+    },
+    {
+        "id":  "patch/text/drama/214062704.txt",
+        "de":  "Die Dunkelheit ist ... in meinem Herzen ..."
+    },
+    {
+        "id":  "patch/text/drama/214062705.txt",
+        "de":  "Gib die Hoffnung nicht auf.\nHilfe ist unterwegs."
+    },
+    {
+        "id":  "patch/text/drama/214062801.txt",
+        "de":  "Nur du bist also noch übrig ..."
+    },
+    {
+        "id":  "main/text/drama/214062922.txt",
+        "de":  "Hmpf."
+    },
+    {
+        "id":  "main/text/drama/214062930.txt",
+        "de":  ""
+    },
+    {
+        "id":  "main/text/drama/214062935.txt",
+        "de":  "Wer weiß?"
+    },
+    {
+        "id":  "patch/text/drama/214062901.txt",
+        "de":  "Du solltest im Ödland warten."
+    },
+    {
+        "id":  "patch/text/drama/214062902.txt",
+        "de":  "Wie war Ventus?"
+    },
+    {
+        "id":  "patch/text/drama/214062903.txt",
+        "de":  "Egal. Gut, dass ich ihn los bin."
+    },
+    {
+        "id":  "patch/text/drama/214062904.txt",
+        "de":  "Ich habe das für ihn getan."
+    },
+    {
+        "id":  "patch/text/drama/214062905.txt",
+        "de":  "Nicht für dich."
+    },
+    {
+        "id":  "patch/text/drama/214062906.txt",
+        "de":  "Was soll das heißen, Alter?"
+    },
+    {
+        "id":  "patch/text/drama/214062907.txt",
+        "de":  "Wechselst du jetzt die Seiten?"
+    },
+    {
+        "id":  "patch/text/drama/214062908.txt",
+        "de":  "Hüte deine Zunge, Junge."
+    },
+    {
+        "id":  "patch/text/drama/214062909.txt",
+        "de":  "Du magst reine Dunkelheit sein, doch meiner Klinge bist du nicht gewachsen."
+    },
+    {
+        "id":  "patch/text/drama/214062910.txt",
+        "de":  "S-schon kapiert."
+    },
+    {
+        "id":  "patch/text/drama/214062911.txt",
+        "de":  "Vor langer Zeit gab es dreizehn uralte Dunkelheiten."
+    },
+    {
+        "id":  "patch/text/drama/214062912.txt",
+        "de":  "Die urtümlichsten aller\nSchatten. Gestaltlos."
+    },
+    {
+        "id":  "patch/text/drama/214062913.txt",
+        "de":  "Die Schlüsselschwertmeister von einst machten sich zu Gefäßen,"
+    },
+    {
+        "id":  "patch/text/drama/214062914.txt",
+        "de":  "um die mächtigsten sieben in ihren Körpern einzuschließen."
+    },
+    {
+        "id":  "patch/text/drama/214062915.txt",
+        "de":  "Von den sechs verbliebenen"
+    },
+    {
+        "id":  "patch/text/drama/214062916.txt",
+        "de":  "wurden vier von Schlüssel-\nschwertträgern in der Welt\naus Daten eingesperrt."
+    },
+    {
+        "id":  "patch/text/drama/214062917.txt",
+        "de":  "Und zwei wurden vernichtet, als die Welt zusammenbrach ..."
+    },
+    {
+        "id":  "patch/text/drama/214062918.txt",
+        "de":  "Doch einer, so heißt es, überlebte und\ntarnte sich als Verbündeter des Lichts."
+    },
+    {
+        "id":  "patch/text/drama/214062919.txt",
+        "de":  "Vielleicht verbirgt er sich in einem von uns,\nhier in dieser Zeit."
+    },
+    {
+        "id":  "patch/text/drama/214062920.txt",
+        "de":  "Sag mir, Vanitas."
+    },
+    {
+        "id":  "patch/text/drama/214062921.txt",
+        "de":  "Was denkst du als Wesen der\nDunkelheit darüber?"
+    },
+    {
+        "id":  "patch/text/drama/214062923.txt",
+        "de":  "Ich denke, das hat nichts mit mir zu tun."
+    },
+    {
+        "id":  "patch/text/drama/214062924.txt",
+        "de":  "Ist das so?"
+    },
+    {
+        "id":  "patch/text/drama/214062925.txt",
+        "de":  "Die Dunkelheit war einst ein Ganzes."
+    },
+    {
+        "id":  "patch/text/drama/214062926.txt",
+        "de":  "Und obwohl sie seither zersplittert ist, waren ihre Geister einst\nverbunden."
+    },
+    {
+        "id":  "patch/text/drama/214062927.txt",
+        "de":  "Du musst wissen, wo die\nanderen sind."
+    },
+    {
+        "id":  "patch/text/drama/214062928.txt",
+        "de":  "Ich bin ein eigenes Wesen."
+    },
+    {
+        "id":  "patch/text/drama/214062929.txt",
+        "de":  "Das einst Teil eines Ganzen war?"
+    },
+    {
+        "id":  "patch/text/drama/214062931.txt",
+        "de":  "Rein hypothetisch:"
+    },
+    {
+        "id":  "patch/text/drama/214062932.txt",
+        "de":  "Wärst du die fragliche Dunkelheit,"
+    },
+    {
+        "id":  "patch/text/drama/214062933.txt",
+        "de":  "warum müsstest du dich verstecken?"
+    },
+    {
+        "id":  "patch/text/drama/214062934.txt",
+        "de":  "Welchen Grund gäbe es, deine Existenz zu verbergen?"
+    },
+    {
+        "id":  "patch/text/drama/214062936.txt",
+        "de":  "Angst vielleicht?"
+    },
+    {
+        "id":  "patch/text/drama/214062937.txt",
+        "de":  "Und wovor genau sollte ich\nAngst haben?"
+    },
+    {
+        "id":  "patch/text/drama/214062938.txt",
+        "de":  "Vor dem Licht."
+    },
+    {
+        "id":  "patch/text/drama/214062939.txt",
+        "de":  "Ha!"
+    },
+    {
+        "id":  "patch/text/drama/214062940.txt",
+        "de":  "Du glaubst, ich hätte Angst\nvor Ventus?"
+    },
+    {
+        "id":  "patch/text/drama/214062941.txt",
+        "de":  "Träum weiter."
+    },
+    {
+        "id":  "patch/text/drama/214062942.txt",
+        "de":  "Sein Herz wurde nicht in Licht und Dunkelheit gespalten – du bist nicht daraus entstanden."
+    },
+    {
+        "id":  "patch/text/drama/214062943.txt",
+        "de":  "Du hast dich in seinem Herzen eingenistet, vermute ich."
+    },
+    {
+        "id":  "patch/text/drama/214062944.txt",
+        "de":  "Und wenn das stimmt,"
+    },
+    {
+        "id":  "patch/text/drama/214062945.txt",
+        "de":  "woher kommt ihr dann, du und er?"
+    },
+    {
+        "id":  "patch/text/drama/214062946.txt",
+        "de":  "Ventus erschien mir als Junge in meinen Träumen."
+    },
+    {
+        "id":  "patch/text/drama/214062947.txt",
+        "de":  "Unsere Begegnung war kein\nZufall."
+    },
+    {
+        "id":  "patch/text/drama/214062948.txt",
+        "de":  "... Was weißt du?"
+    },
+    {
+        "id":  "patch/text/drama/214062949.txt",
+        "de":  "Was gibt es da zu wissen?"
+    },
+    {
+        "id":  "patch/text/drama/214062950.txt",
+        "de":  "Nichts. Vergiss es."
+    }
+]

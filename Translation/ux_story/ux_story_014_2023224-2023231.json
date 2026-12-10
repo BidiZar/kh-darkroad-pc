@@ -1,0 +1,814 @@
+[
+    {
+        "id":  "main/text/drama/202322401.txt",
+        "de":  "Dschafar, das ist ungeheuerlich!"
+    },
+    {
+        "id":  "main/text/drama/202322402.txt",
+        "de":  "Von nun an besprichst du die\nVerurteilung von Gefangenen\nmit mir,\fbevor sie geköpft\nwerden."
+    },
+    {
+        "id":  "main/text/drama/202322403.txt",
+        "de":  "Ich versichere Euch, Hoheit,\nes wird nicht wieder vorkommen."
+    },
+    {
+        "id":  "main/text/drama/202322404.txt",
+        "de":  "Jasmin, Dschafar."
+    },
+    {
+        "id":  "main/text/drama/202322405.txt",
+        "de":  "Lasst uns diese ganze\nunschöne Sache vergessen."
+    },
+    {
+        "id":  "main/text/drama/202322406.txt",
+        "de":  "Bitte?"
+    },
+    {
+        "id":  "main/text/drama/202322407.txt",
+        "de":  "Auch Euch meine untertänigste und demütigste Entschuldigung,"
+    },
+    {
+        "id":  "main/text/drama/202322408.txt",
+        "de":  "Prinzessin."
+    },
+    {
+        "id":  "main/text/drama/202322409.txt",
+        "de":  "Wenigstens hat es etwas Gutes,\ndass ich heiraten muss."
+    },
+    {
+        "id":  "main/text/drama/202322410.txt",
+        "de":  "Wenn ich Königin bin, habe ich\ndie Macht, dich loszuwerden."
+    },
+    {
+        "id":  "main/text/drama/202322411.txt",
+        "de":  "Wie schön. Dann ist ja alles\ngeklärt."
+    },
+    {
+        "id":  "main/text/drama/202322412.txt",
+        "de":  "Nun, Jasmin, zurück zu\ndieser Sache mit den\fBewerbern ..."
+    },
+    {
+        "id":  "main/text/drama/202322413.txt",
+        "de":  "Jasmin!"
+    },
+    {
+        "id":  "main/text/drama/202322414.txt",
+        "de":  "Hätte ich nur diese\nLampe bekommen!"
+    },
+    {
+        "id":  "main/text/drama/202322415.txt",
+        "de":  "Pah."
+    },
+    {
+        "id":  "main/text/drama/202322416.txt",
+        "de":  "Wenn sie einen Ehemann findet ..."
+    },
+    {
+        "id":  "main/text/drama/202322417.txt",
+        "de":  "lässt sie uns verbannen!"
+    },
+    {
+        "id":  "main/text/drama/202322418.txt",
+        "de":  "Oh!"
+    },
+    {
+        "id":  "main/text/drama/202322419.txt",
+        "de":  "Moment mal! Moment\nmal ..."
+    },
+    {
+        "id":  "main/text/drama/202322420.txt",
+        "de":  "Dschafar? Was, wenn du ihr Ehemann wärst?"
+    },
+    {
+        "id":  "main/text/drama/202322421.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/202322422.txt",
+        "de":  "Du heiratest die Prinzessin."
+    },
+    {
+        "id":  "main/text/drama/202322423.txt",
+        "de":  "Dann, äh ..."
+    },
+    {
+        "id":  "main/text/drama/202322424.txt",
+        "de":  "wirst du Sultan!"
+    },
+    {
+        "id":  "main/text/drama/202322425.txt",
+        "de":  "Oh!"
+    },
+    {
+        "id":  "main/text/drama/202322426.txt",
+        "de":  "Ich heirate die Zicke. Ich werde Sultan."
+    },
+    {
+        "id":  "main/text/drama/202322427.txt",
+        "de":  "Die Idee hat etwas!"
+    },
+    {
+        "id":  "main/text/drama/202322428.txt",
+        "de":  "Hahaha!"
+    },
+    {
+        "id":  "main/text/drama/202322429.txt",
+        "de":  "Hahaha!"
+    },
+    {
+        "id":  "main/text/drama/202322501.txt",
+        "de":  "Na, was sagst du jetzt, Herr Ungläubiger?"
+    },
+    {
+        "id":  "main/text/drama/202322502.txt",
+        "de":  "Wow, du hast es mir echt gezeigt."
+    },
+    {
+        "id":  "main/text/drama/202322503.txt",
+        "de":  "Also, zu meinen drei Wünschen –"
+    },
+    {
+        "id":  "main/text/drama/202322504.txt",
+        "de":  "Täuschen mich meine Ohren?"
+    },
+    {
+        "id":  "main/text/drama/202322505.txt",
+        "de":  "Drei? Einer ist schon weg,\nJunge!"
+    },
+    {
+        "id":  "main/text/drama/202322506.txt",
+        "de":  "Äh, nein. Ich habe mir nie\ngewünscht, aus der Höhle\nrauszukommen."
+    },
+    {
+        "id":  "main/text/drama/202322507.txt",
+        "de":  "Das hast du ganz allein gemacht."
+    },
+    {
+        "id":  "main/text/drama/202322508.txt",
+        "de":  "Oh, wie peinlich."
+    },
+    {
+        "id":  "main/text/drama/202322509.txt",
+        "de":  "Na gut, aber keine Gratisnummern mehr."
+    },
+    {
+        "id":  "main/text/drama/202322510.txt",
+        "de":  "Abgemacht. Also, drei Wünsche. Hm ... Sie sollen\ngut sein."
+    },
+    {
+        "id":  "main/text/drama/202322511.txt",
+        "de":  "Was würdest du dir wünschen?"
+    },
+    {
+        "id":  "main/text/drama/202322512.txt",
+        "de":  "Ich? Das hat mich noch nie\njemand gefragt."
+    },
+    {
+        "id":  "main/text/drama/202322513.txt",
+        "de":  "Na ja, in meinem Fall ..."
+    },
+    {
+        "id":  "main/text/drama/202322514.txt",
+        "de":  "Ach, vergiss es."
+    },
+    {
+        "id":  "main/text/drama/202322515.txt",
+        "de":  "Was? Sag schon."
+    },
+    {
+        "id":  "main/text/drama/202322516.txt",
+        "de":  "Freiheit. Gefangener zu sein gehört\nnun mal zum ganzen\nDschinni-Job dazu.\fPhänomenale kosmische Kräfte –\nwinziger Wohnraum."
+    },
+    {
+        "id":  "main/text/drama/202322517.txt",
+        "de":  "Oh, aber frei zu sein ... Mein\neigener Herr zu sein."
+    },
+    {
+        "id":  "main/text/drama/202322518.txt",
+        "de":  "So etwas wäre großartiger\nals alle Magie und alle\nSchätze der ganzen\fWelt!\fAber was rede ich da? Das wird nie passieren."
+    },
+    {
+        "id":  "main/text/drama/202322519.txt",
+        "de":  "Warum nicht?"
+    },
+    {
+        "id":  "main/text/drama/202322520.txt",
+        "de":  "Hier komme ich nur raus, wenn mein Meister mich freiwünscht."
+    },
+    {
+        "id":  "main/text/drama/202322521.txt",
+        "de":  "Du kannst dir also denken, wie oft\ndas schon passiert ist."
+    },
+    {
+        "id":  "main/text/drama/202322522.txt",
+        "de":  "Ich mach\u0027s. Ich lasse dich\nfrei. Versprochen."
+    },
+    {
+        "id":  "main/text/drama/202322523.txt",
+        "de":  "Nach meinen ersten zwei Wünschen\nwünsche ich dich mit dem dritten frei."
+    },
+    {
+        "id":  "main/text/drama/202322524.txt",
+        "de":  "Na, hoffen wir\u0027s."
+    },
+    {
+        "id":  "main/text/drama/202322525.txt",
+        "de":  "Also gut, zaubern wir was! Was willst du am\nmeisten?"
+    },
+    {
+        "id":  "main/text/drama/202322526.txt",
+        "de":  "Na ja, da ist dieses Mädchen ...\nSie ist klug und lustig und\nwunderschön!"
+    },
+    {
+        "id":  "main/text/drama/202322527.txt",
+        "de":  "Aber sie ist die Prinzessin."
+    },
+    {
+        "id":  "main/text/drama/202322528.txt",
+        "de":  "Um überhaupt eine Chance zu haben,\nmüsste ich – Hey! Kannst du\nmich zu einem Prinzen machen?"
+    },
+    {
+        "id":  "main/text/drama/202322529.txt",
+        "de":  "Na, war das ein offizieller\nWunsch? Sag die Zauberworte!"
+    },
+    {
+        "id":  "main/text/drama/202322530.txt",
+        "de":  "Dschinni, ich wünsche mir,\ndass du mich zu einem\nPrinzen machst!"
+    },
+    {
+        "id":  "main/text/drama/202322531.txt",
+        "de":  "Na bitte! Du bist ein Prinz!\fKomplett mit Turban,\nFedern und ... Sieh mal – Schuhe!"
+    },
+    {
+        "id":  "main/text/drama/202322532.txt",
+        "de":  "Wow, danke, Dschinni! Das –\ndas ist unglaublich! Jetzt\nmuss ich nur noch Jasmin überzeugen."
+    },
+    {
+        "id":  "main/text/drama/202322533.txt",
+        "de":  "Hey, danke auch für deine Hilfe, ${PLAYER}!"
+    },
+    {
+        "id":  "main/text/drama/202322534.txt",
+        "de":  "Also, wünscht mir Glück!"
+    },
+    {
+        "id":  "main/text/drama/202322535.txt",
+        "de":  "Es stimmt wohl, was man sagt – Liebe macht\nwirklich blind."
+    },
+    {
+        "id":  "main/text/drama/202322536.txt",
+        "de":  "Merk dir das, Kleiner."
+    },
+    {
+        "id":  "main/text/drama/202322537.txt",
+        "de":  "Du warst ja eben ganz schön still."
+    },
+    {
+        "id":  "main/text/drama/202322538.txt",
+        "de":  "Da kam man wohl schwer zu Wort."
+    },
+    {
+        "id":  "main/text/drama/202322539.txt",
+        "de":  "Du willst sichergehen, dass für Aladdin\nalles gut ausgeht?"
+    },
+    {
+        "id":  "main/text/drama/202322540.txt",
+        "de":  "Du scheinst dir wirklich Sorgen um\nihn zu machen."
+    },
+    {
+        "id":  "main/text/drama/202322541.txt",
+        "de":  "Ich bin selbst neugierig auf die Prinzessin. Wie wär\u0027s, wenn wir nach Agrabah gehen?"
+    },
+    {
+        "id":  "main/text/drama/202322542.txt",
+        "de":  "Hättest du nur früher was gesagt! Dann\nwären wir umsonst mitgeflogen."
+    },
+    {
+        "id":  "main/text/drama/202322543.txt",
+        "de":  "Na ja. Wir sehen uns dort!"
+    },
+    {
+        "id":  "main/text/drama/202322601.txt",
+        "de":  "Ihr werdet der Prinzessin befehlen,\nmich zu heiraten."
+    },
+    {
+        "id":  "main/text/drama/202322602.txt",
+        "de":  "Ich werde ... der Prinzessin befehlen ..."
+    },
+    {
+        "id":  "main/text/drama/202322603.txt",
+        "de":  "Was? Was ist das?"
+    },
+    {
+        "id":  "main/text/drama/202322604.txt",
+        "de":  "Diese Musik!"
+    },
+    {
+        "id":  "main/text/drama/202322605.txt",
+        "de":  "Eure Majestät ..."
+    },
+    {
+        "id":  "main/text/drama/202322606.txt",
+        "de":  "Ich bin von weit her gereist,\num um die Hand Eurer\nTochter anzuhalten."
+    },
+    {
+        "id":  "main/text/drama/202322607.txt",
+        "de":  "Prinz Ali Ababwa!"
+    },
+    {
+        "id":  "main/text/drama/202322608.txt",
+        "de":  "Natürlich. Hocherfreut, Euch\nkennenzulernen."
+    },
+    {
+        "id":  "main/text/drama/202322609.txt",
+        "de":  "Das ist mein königlicher Wesir,\nDschafar."
+    },
+    {
+        "id":  "main/text/drama/202322610.txt",
+        "de":  "Er ist auch hocherfreut."
+    },
+    {
+        "id":  "main/text/drama/202322611.txt",
+        "de":  "Überglücklich."
+    },
+    {
+        "id":  "main/text/drama/202322612.txt",
+        "de":  "Ich fürchte, Prinz Abuubuu –"
+    },
+    {
+        "id":  "main/text/drama/202322613.txt",
+        "de":  "Ababwa."
+    },
+    {
+        "id":  "main/text/drama/202322614.txt",
+        "de":  "Wie auch immer."
+    },
+    {
+        "id":  "main/text/drama/202322615.txt",
+        "de":  "Ihr könnt nicht einfach\nungeladen hier hereinstolzieren\nund erwarten –"
+    },
+    {
+        "id":  "main/text/drama/202322616.txt",
+        "de":  "Aber Dschafar, das ist ein sehr\nbeeindruckender junger Mann ..."
+    },
+    {
+        "id":  "main/text/drama/202322617.txt",
+        "de":  "und noch dazu ein Prinz."
+    },
+    {
+        "id":  "main/text/drama/202322618.txt",
+        "de":  "Mit etwas Glück musst du\nJasmin am Ende doch\nnicht heiraten."
+    },
+    {
+        "id":  "main/text/drama/202322619.txt",
+        "de":  "Ich traue ihm nicht, Hoheit."
+    },
+    {
+        "id":  "main/text/drama/202322620.txt",
+        "de":  "Unsinn."
+    },
+    {
+        "id":  "main/text/drama/202322621.txt",
+        "de":  "Auf eines bin ich stolz, Dschafar: Ich habe eine\nausgezeichnete Menschenkenntnis."
+    },
+    {
+        "id":  "main/text/drama/202322622.txt",
+        "de":  "Nun."
+    },
+    {
+        "id":  "main/text/drama/202322623.txt",
+        "de":  "Dieser hier wird Jasmin gefallen!"
+    },
+    {
+        "id":  "main/text/drama/202322624.txt",
+        "de":  "Und ich bin ziemlich sicher, dass\nmir Prinzessin Jasmin gefallen wird!"
+    },
+    {
+        "id":  "main/text/drama/202322625.txt",
+        "de":  "Hoheit, nein! Ich muss mich für Jasmin\neinsetzen."
+    },
+    {
+        "id":  "main/text/drama/202322626.txt",
+        "de":  "Dieser Junge ist nicht anders\nals die anderen. Wie kommt er\ndarauf, er sei der Prinzessin\nwürdig?"
+    },
+    {
+        "id":  "main/text/drama/202322627.txt",
+        "de":  "Eure Majestät, ich bin Prinz Ali Ababwa!"
+    },
+    {
+        "id":  "main/text/drama/202322628.txt",
+        "de":  "Lasst sie mich nur kennenlernen. Ich\nwerde Eure Tochter erobern!"
+    },
+    {
+        "id":  "main/text/drama/202322629.txt",
+        "de":  "Was fällt euch ein!"
+    },
+    {
+        "id":  "main/text/drama/202322630.txt",
+        "de":  "Ihr alle steht hier herum und entscheidet über meine Zukunft!"
+    },
+    {
+        "id":  "main/text/drama/202322631.txt",
+        "de":  "Ich bin kein Preis, den man gewinnen kann!"
+    },
+    {
+        "id":  "main/text/drama/202322632.txt",
+        "de":  "Oh je."
+    },
+    {
+        "id":  "main/text/drama/202322633.txt",
+        "de":  "Keine Sorge, Prinz Ali."
+    },
+    {
+        "id":  "main/text/drama/202322634.txt",
+        "de":  "Gebt Jasmin einfach Zeit,\nsich zu beruhigen."
+    },
+    {
+        "id":  "main/text/drama/202322635.txt",
+        "de":  "Ich glaube, es ist Zeit, sich von\nPrinz Abuubuu zu verabschieden."
+    },
+    {
+        "id":  "main/text/drama/202322701.txt",
+        "de":  "Prinzessin Jasmin?"
+    },
+    {
+        "id":  "main/text/drama/202322702.txt",
+        "de":  "Wer ist da?"
+    },
+    {
+        "id":  "main/text/drama/202322801.txt",
+        "de":  "Ich bin\u0027s, Prinz Ali."
+    },
+    {
+        "id":  "main/text/drama/202322802.txt",
+        "de":  "Ähem ..."
+    },
+    {
+        "id":  "main/text/drama/202322803.txt",
+        "de":  "Prinz Ali Ababwa."
+    },
+    {
+        "id":  "main/text/drama/202322804.txt",
+        "de":  "Ich will dich nicht sehen."
+    },
+    {
+        "id":  "main/text/drama/202322805.txt",
+        "de":  "Nein, nein, bitte, Prinzessin."
+    },
+    {
+        "id":  "main/text/drama/202322806.txt",
+        "de":  "Gib mir eine Chance."
+    },
+    {
+        "id":  "main/text/drama/202322807.txt",
+        "de":  "Lass mich einfach in Ruhe."
+    },
+    {
+        "id":  "main/text/drama/202322808.txt",
+        "de":  "Moment. Kenne ich dich?"
+    },
+    {
+        "id":  "main/text/drama/202322809.txt",
+        "de":  "Äh, nein. Nein."
+    },
+    {
+        "id":  "main/text/drama/202322810.txt",
+        "de":  "Du erinnerst mich an jemanden,\nden ich auf dem Marktplatz traf."
+    },
+    {
+        "id":  "main/text/drama/202322811.txt",
+        "de":  "Dem Marktplatz? Ich habe Diener, die für\nmich auf den Marktplatz gehen."
+    },
+    {
+        "id":  "main/text/drama/202322812.txt",
+        "de":  "Mich kannst du dort nicht getroffen haben."
+    },
+    {
+        "id":  "main/text/drama/202322813.txt",
+        "de":  "Nein, wohl nicht."
+    },
+    {
+        "id":  "main/text/drama/202322814.txt",
+        "de":  "Ähm, Prinzessin Jasmin?"
+    },
+    {
+        "id":  "main/text/drama/202322815.txt",
+        "de":  "Du bist sehr ..."
+    },
+    {
+        "id":  "main/text/drama/202322816.txt",
+        "de":  "schön."
+    },
+    {
+        "id":  "main/text/drama/202322817.txt",
+        "de":  "Ich bin auch reich, weißt du."
+    },
+    {
+        "id":  "main/text/drama/202322818.txt",
+        "de":  "Die Tochter eines Sultans."
+    },
+    {
+        "id":  "main/text/drama/202322819.txt",
+        "de":  "Ein schöner Preis für jeden\nPrinzen, der mich heiratet."
+    },
+    {
+        "id":  "main/text/drama/202322820.txt",
+        "de":  "Äh, genau."
+    },
+    {
+        "id":  "main/text/drama/202322821.txt",
+        "de":  "Genau."
+    },
+    {
+        "id":  "main/text/drama/202322822.txt",
+        "de":  "Ein Prinz wie ich."
+    },
+    {
+        "id":  "main/text/drama/202322823.txt",
+        "de":  "Genau, ein Prinz wie du."
+    },
+    {
+        "id":  "main/text/drama/202322824.txt",
+        "de":  "Und jeder andere aufgeblasene,\nstolzierende Pfau, den ich\nkennengelernt habe!"
+    },
+    {
+        "id":  "main/text/drama/202322825.txt",
+        "de":  "Du bist nicht anders als die anderen!"
+    },
+    {
+        "id":  "main/text/drama/202322826.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/202322827.txt",
+        "de":  "Spring doch vom Balkon!"
+    },
+    {
+        "id":  "main/text/drama/202322828.txt",
+        "de":  "Äh ... Du hast recht. Du bist\nnicht einfach ein Preis,\nden man gewinnt."
+    },
+    {
+        "id":  "main/text/drama/202322829.txt",
+        "de":  "Du solltest frei sein, deine\neigene Wahl zu treffen."
+    },
+    {
+        "id":  "main/text/drama/202322830.txt",
+        "de":  "Ich gehe jetzt."
+    },
+    {
+        "id":  "main/text/drama/202322831.txt",
+        "de":  "Nein!"
+    },
+    {
+        "id":  "main/text/drama/202322832.txt",
+        "de":  "Was? Was?"
+    },
+    {
+        "id":  "main/text/drama/202322833.txt",
+        "de":  "Wie –"
+    },
+    {
+        "id":  "main/text/drama/202322834.txt",
+        "de":  "Wie machst du das?"
+    },
+    {
+        "id":  "main/text/drama/202322835.txt",
+        "de":  "Das ist ein fliegender Teppich."
+    },
+    {
+        "id":  "main/text/drama/202322836.txt",
+        "de":  "Er ist wunderschön."
+    },
+    {
+        "id":  "main/text/drama/202322837.txt",
+        "de":  "Du, äh, du willst nicht\nzufällig mitfliegen, oder?"
+    },
+    {
+        "id":  "main/text/drama/202322838.txt",
+        "de":  "Wir könnten aus dem Palast\nverschwinden."
+    },
+    {
+        "id":  "main/text/drama/202322839.txt",
+        "de":  "Die Welt sehen."
+    },
+    {
+        "id":  "main/text/drama/202322840.txt",
+        "de":  "Ist es sicher?"
+    },
+    {
+        "id":  "main/text/drama/202322841.txt",
+        "de":  "Klar. Vertraust du mir?"
+    },
+    {
+        "id":  "main/text/drama/202322842.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/202322843.txt",
+        "de":  "Vertraust du mir?"
+    },
+    {
+        "id":  "main/text/drama/202322844.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/202322901.txt",
+        "de":  "Es ist alles so zauberhaft."
+    },
+    {
+        "id":  "main/text/drama/202322902.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/202322903.txt",
+        "de":  "Schade, dass Abu das verpasst."
+    },
+    {
+        "id":  "main/text/drama/202322904.txt",
+        "de":  "Ach was. Er hasst Feuerwerk."
+    },
+    {
+        "id":  "main/text/drama/202322905.txt",
+        "de":  "Fliegen mag er eigentlich\nauch nicht."
+    },
+    {
+        "id":  "main/text/drama/202322906.txt",
+        "de":  "Das heißt ..."
+    },
+    {
+        "id":  "main/text/drama/202322907.txt",
+        "de":  "Oh nein!"
+    },
+    {
+        "id":  "main/text/drama/202322908.txt",
+        "de":  "Du bist der Junge vom Markt! Ich wusste\nes. Warum hast du mich angelogen?"
+    },
+    {
+        "id":  "main/text/drama/202322909.txt",
+        "de":  "Jasmin, es tut mir leid."
+    },
+    {
+        "id":  "main/text/drama/202322910.txt",
+        "de":  "Hast du mich für dumm gehalten?"
+    },
+    {
+        "id":  "main/text/drama/202322911.txt",
+        "de":  "Nein!"
+    },
+    {
+        "id":  "main/text/drama/202322912.txt",
+        "de":  "Dass ich es nicht\nherausfinde?"
+    },
+    {
+        "id":  "main/text/drama/202322913.txt",
+        "de":  "Nein! Ich meine, ich hatte gehofft, du würdest nicht."
+    },
+    {
+        "id":  "main/text/drama/202322914.txt",
+        "de":  "Nein, so meinte ich das nicht."
+    },
+    {
+        "id":  "main/text/drama/202322915.txt",
+        "de":  "Wer bist du? Sag mir die\nWahrheit!"
+    },
+    {
+        "id":  "main/text/drama/202322916.txt",
+        "de":  "Die Wahrheit?"
+    },
+    {
+        "id":  "main/text/drama/202322917.txt",
+        "de":  "Die Wahrheit ist ..."
+    },
+    {
+        "id":  "main/text/drama/202322918.txt",
+        "de":  "Ich, äh, ich verkleide mich manchmal als einfacher Bürger, ähm ..."
+    },
+    {
+        "id":  "main/text/drama/202322919.txt",
+        "de":  "um dem Druck des Palastlebens zu entkommen."
+    },
+    {
+        "id":  "main/text/drama/202322920.txt",
+        "de":  "Aber ich bin wirklich ein Prinz!"
+    },
+    {
+        "id":  "main/text/drama/202322921.txt",
+        "de":  "Warum hast du es mir nicht einfach gesagt?"
+    },
+    {
+        "id":  "main/text/drama/202322922.txt",
+        "de":  "Na ja, weißt du, ähm, Königliche, die\nverkleidet in die Stadt gehen ..."
+    },
+    {
+        "id":  "main/text/drama/202322923.txt",
+        "de":  "Das klingt ein bisschen seltsam, findest\ndu nicht?"
+    },
+    {
+        "id":  "main/text/drama/202322924.txt",
+        "de":  "So seltsam nun auch wieder nicht."
+    },
+    {
+        "id":  "main/text/drama/202323001.txt",
+        "de":  "Gute Nacht, mein schöner\nPrinz."
+    },
+    {
+        "id":  "main/text/drama/202323002.txt",
+        "de":  "Schlaf gut, Prinzessin."
+    },
+    {
+        "id":  "main/text/drama/202323003.txt",
+        "de":  "Ja!"
+    },
+    {
+        "id":  "main/text/drama/202323004.txt",
+        "de":  "Zum ersten Mal in meinem\nLeben ..."
+    },
+    {
+        "id":  "main/text/drama/202323005.txt",
+        "de":  "läuft endlich mal\nalles gut."
+    },
+    {
+        "id":  "main/text/drama/202323006.txt",
+        "de":  "Haltet ihn fest!"
+    },
+    {
+        "id":  "main/text/drama/202323007.txt",
+        "de":  "Ich fürchte, Ihr habt Eure Gastfreundschaft\nüberstrapaziert, Prinz Abuubuu."
+    },
+    {
+        "id":  "main/text/drama/202323008.txt",
+        "de":  "Sorgt dafür, dass man ihn nie findet."
+    },
+    {
+        "id":  "main/text/drama/202323101.txt",
+        "de":  "Al? Al!"
+    },
+    {
+        "id":  "main/text/drama/202323102.txt",
+        "de":  "Kleiner, komm zu dir! Ich kann dir nicht\nhelfen, wenn du dir nichts wünschst."
+    },
+    {
+        "id":  "main/text/drama/202323103.txt",
+        "de":  "Du musst sagen: „Dschinni, ich will, dass\ndu mein Leben rettest.“ Kapiert?"
+    },
+    {
+        "id":  "main/text/drama/202323104.txt",
+        "de":  "Komm schon, Aladdin!"
+    },
+    {
+        "id":  "main/text/drama/202323105.txt",
+        "de":  "Ich nehme das als Ja."
+    },
+    {
+        "id":  "main/text/drama/202323106.txt",
+        "de":  "Erschreck mich nie wieder so!"
+    },
+    {
+        "id":  "main/text/drama/202323107.txt",
+        "de":  "Dschinni, ich ..."
+    },
+    {
+        "id":  "main/text/drama/202323108.txt",
+        "de":  "Äh ..."
+    },
+    {
+        "id":  "main/text/drama/202323109.txt",
+        "de":  "Danke, Dschinni."
+    },
+    {
+        "id":  "main/text/drama/202323110.txt",
+        "de":  "Hey, du bist ja auch hier!"
+    },
+    {
+        "id":  "main/text/drama/202323111.txt",
+        "de":  "Dschafar wollte mich aus dem Weg haben."
+    },
+    {
+        "id":  "main/text/drama/202323112.txt",
+        "de":  "Was auch immer er vorhat ..."
+    },
+    {
+        "id":  "main/text/drama/202323113.txt",
+        "de":  "es kann nichts Gutes sein."
+    },
+    {
+        "id":  "main/text/drama/202323114.txt",
+        "de":  "Das finden wir nur auf eine\nWeise heraus, Al."
+    },
+    {
+        "id":  "main/text/drama/202323115.txt",
+        "de":  "Jep, wir\nfliegen\fzurück nach\nAgrabah."
+    },
+    {
+        "id":  "main/text/drama/202323116.txt",
+        "de":  "Du kommst doch mit, oder?"
+    },
+    {
+        "id":  "main/text/drama/202323117.txt",
+        "de":  "Da das nun geklärt ist ..."
+    },
+    {
+        "id":  "main/text/drama/202323118.txt",
+        "de":  "Ab die Post!"
+    }
+]

@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "patch/text/drama/214050901.txt",
+        "de":  "Ohne Kampf lassen sie uns\nnicht durch."
+    },
+    {
+        "id":  "main/text/drama/214051002.txt",
+        "de":  "Sieh mal einer an."
+    },
+    {
+        "id":  "main/text/drama/214051011.txt",
+        "de":  "Gehen wir nach Hause."
+    },
+    {
+        "id":  "patch/text/drama/214051001.txt",
+        "de":  "Das ist sie."
+    },
+    {
+        "id":  "patch/text/drama/214051003.txt",
+        "de":  "Die Lampe IST also unverzichtbar."
+    },
+    {
+        "id":  "patch/text/drama/214051004.txt",
+        "de":  "Wie ich sehe, hast du mit Vala gesprochen."
+    },
+    {
+        "id":  "patch/text/drama/214051005.txt",
+        "de":  "Dann weißt du, warum ich hier bin."
+    },
+    {
+        "id":  "patch/text/drama/214051006.txt",
+        "de":  "Warum tust du das?"
+    },
+    {
+        "id":  "patch/text/drama/214051007.txt",
+        "de":  "Und viel wichtiger:"
+    },
+    {
+        "id":  "patch/text/drama/214051008.txt",
+        "de":  "Wo ist Vor?"
+    },
+    {
+        "id":  "patch/text/drama/214051009.txt",
+        "de":  "Genau hier."
+    },
+    {
+        "id":  "patch/text/drama/214051010.txt",
+        "de":  "Vor! Dir geht\u0027s gut."
+    },
+    {
+        "id":  "patch/text/drama/214051012.txt",
+        "de":  "Nein. Ich bleibe und helfe Vidar."
+    },
+    {
+        "id":  "patch/text/drama/214051013.txt",
+        "de":  "Das kann nicht dein Ernst sein."
+    },
+    {
+        "id":  "patch/text/drama/214051014.txt",
+        "de":  "Weißt du, was sie tun?"
+    },
+    {
+        "id":  "patch/text/drama/214051015.txt",
+        "de":  "Sie stehlen Dinge, die für die Ordnung\njeder Welt lebenswichtig sind."
+    },
+    {
+        "id":  "patch/text/drama/214051016.txt",
+        "de":  "Wer weiß, was das mit den Welten\nanrichtet?"
+    },
+    {
+        "id":  "patch/text/drama/214051017.txt",
+        "de":  "Das ist nicht richtig."
+    },
+    {
+        "id":  "patch/text/drama/214051018.txt",
+        "de":  "Ja, wer die Dinge nimmt, stört das\nGleichgewicht der Welten."
+    },
+    {
+        "id":  "patch/text/drama/214051019.txt",
+        "de":  "Aber wir hoffen, wahres Licht zu finden,\ndas selbst inmitten von Verwirrung und\nUngewissheit strahlt."
+    },
+    {
+        "id":  "patch/text/drama/214051020.txt",
+        "de":  "Du benutzt also die Welten\nfür deinen Plan?"
+    },
+    {
+        "id":  "patch/text/drama/214051021.txt",
+        "de":  "Ich bin zu allem bereit, wenn es hilft,\ndie Dunkelheit zu besiegen."
+    },
+    {
+        "id":  "patch/text/drama/214051022.txt",
+        "de":  "Du etwa nicht, Eraqus?"
+    },
+    {
+        "id":  "patch/text/drama/214051023.txt",
+        "de":  "N-na ja, ich ..."
+    },
+    {
+        "id":  "patch/text/drama/214051024.txt",
+        "de":  "Ich finde auch, dass wir die\nDunkelheit vertreiben müssen."
+    },
+    {
+        "id":  "patch/text/drama/214051025.txt",
+        "de":  "Aber um welchen Preis ...?"
+    },
+    {
+        "id":  "patch/text/drama/214051026.txt",
+        "de":  "Wir haben unzählige dunkle Wesen auf\ndie altbewährte Weise besiegt."
+    },
+    {
+        "id":  "patch/text/drama/214051027.txt",
+        "de":  "Warum so weit gehen?"
+    },
+    {
+        "id":  "patch/text/drama/214051028.txt",
+        "de":  "Um die wahre Dunkelheit\nzu besiegen ..."
+    },
+    {
+        "id":  "patch/text/drama/214051029.txt",
+        "de":  "Wir müssen sieben Lichter\nsammeln ..."
+    },
+    {
+        "id":  "patch/text/drama/214051030.txt",
+        "de":  "Wir müssen die Lichter ersetzen,\ndie wir verloren haben."
+    },
+    {
+        "id":  "patch/text/drama/214051031.txt",
+        "de":  "Eine Aufgabe, bei der uns\nVor hilft."
+    },
+    {
+        "id":  "patch/text/drama/214051032.txt",
+        "de":  "Ich habe keine Ahnung von wahrer Dunkelheit\nund wie bedrohlich sie ist,"
+    },
+    {
+        "id":  "patch/text/drama/214051033.txt",
+        "de":  "aber die Ordnung jeder Welt zu stören,\nist das Schlimmste, was du tun kannst."
+    },
+    {
+        "id":  "patch/text/drama/214051034.txt",
+        "de":  "„Störe nicht die Ordnung“, was?"
+    },
+    {
+        "id":  "patch/text/drama/214051035.txt",
+        "de":  "Das wurde uns auch beigebracht."
+    },
+    {
+        "id":  "main/text/drama/214051107.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/214051115.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/drama/214051101.txt",
+        "de":  "Zur Vorbereitung auf die Meisterprüfung\nreist ihr in die Welten jenseits, um euren\nHorizont zu erweitern."
+    },
+    {
+        "id":  "patch/text/drama/214051102.txt",
+        "de":  "Dort werdet ihr Ordnungen aller Art\nbeobachten."
+    },
+    {
+        "id":  "patch/text/drama/214051103.txt",
+        "de":  "Manche werdet ihr nicht verstehen,"
+    },
+    {
+        "id":  "patch/text/drama/214051104.txt",
+        "de":  "doch ihr müsst sie trotzdem respektieren."
+    },
+    {
+        "id":  "patch/text/drama/214051105.txt",
+        "de":  "Ihr dürft das Gleichgewicht nicht stören."
+    },
+    {
+        "id":  "patch/text/drama/214051106.txt",
+        "de":  "Selbst wenn es in der Dunkel-\nheit wurzelt?"
+    },
+    {
+        "id":  "patch/text/drama/214051108.txt",
+        "de":  "Licht und Schatten zu\nunterscheiden."
+    },
+    {
+        "id":  "patch/text/drama/214051109.txt",
+        "de":  "Aber wir haben schon so viel\ngelernt."
+    },
+    {
+        "id":  "patch/text/drama/214051110.txt",
+        "de":  "Ja, mehr als genug, um jedem den Kopf\nzurechtzurücken ..."
+    },
+    {
+        "id":  "patch/text/drama/214051111.txt",
+        "de":  "der glaubt, es besser zu wissen."
+    },
+    {
+        "id":  "patch/text/drama/214051112.txt",
+        "de":  "Seid nicht unbesonnen."
+    },
+    {
+        "id":  "patch/text/drama/214051113.txt",
+        "de":  "Wir müssen vorsichtig vorgehen."
+    },
+    {
+        "id":  "patch/text/drama/214051114.txt",
+        "de":  "Auch wenn uns die Vorsicht Zeit kostet,\ndie wir nicht haben?"
+    },
+    {
+        "id":  "patch/text/drama/214051116.txt",
+        "de":  "Ich glaube nicht, dass wir uns\nSorgen machen müssen."
+    },
+    {
+        "id":  "patch/text/drama/214051117.txt",
+        "de":  "Ich glaube an das Licht in den Herzen der Menschen."
+    },
+    {
+        "id":  "patch/text/drama/214051118.txt",
+        "de":  "Euch fehlt noch die Fähigkeit,"
+    },
+    {
+        "id":  "main/text/drama/214051222.txt",
+        "de":  "Danke."
+    },
+    {
+        "id":  "patch/text/drama/214051201.txt",
+        "de":  "Wir waren so auf das Gelernte fixiert,\ndass wir das Wichtige aus den Augen verloren."
+    },
+    {
+        "id":  "patch/text/drama/214051202.txt",
+        "de":  "Und was war das?"
+    },
+    {
+        "id":  "patch/text/drama/214051203.txt",
+        "de":  "Unsere Freunde – die des Lichts, die\nmit uns kämpfen sollten."
+    },
+    {
+        "id":  "patch/text/drama/214051204.txt",
+        "de":  "Sie sind fort und kommen nie\nzurück."
+    },
+    {
+        "id":  "patch/text/drama/214051205.txt",
+        "de":  "Und damit ihre Mühen nicht umsonst waren,\nmüssen wir die Dunkelheit um jeden Preis\nbesiegen."
+    },
+    {
+        "id":  "patch/text/drama/214051206.txt",
+        "de":  "Eraqus, wir wollen dasselbe."
+    },
+    {
+        "id":  "patch/text/drama/214051207.txt",
+        "de":  "Also bitte ich dich: Nimm das hier und finde\nein Licht, das stark genug ist, unser\ngemeinsames Ziel zu erreichen."
+    },
+    {
+        "id":  "patch/text/drama/214051208.txt",
+        "de":  "Ich will die Dunkelheit vertreiben."
+    },
+    {
+        "id":  "patch/text/drama/214051209.txt",
+        "de":  "Und ich bin zu allem\nbereit."
+    },
+    {
+        "id":  "patch/text/drama/214051210.txt",
+        "de":  "Zumindest ..."
+    },
+    {
+        "id":  "patch/text/drama/214051211.txt",
+        "de":  "dachte ich das."
+    },
+    {
+        "id":  "patch/text/drama/214051212.txt",
+        "de":  "Wenn ich daran denke, was es\nkosten könnte, macht mir das Angst."
+    },
+    {
+        "id":  "patch/text/drama/214051213.txt",
+        "de":  "Vielleicht bin ich doch nicht\nbereit dafür."
+    },
+    {
+        "id":  "patch/text/drama/214051214.txt",
+        "de":  "Schon gut, Eraqus."
+    },
+    {
+        "id":  "patch/text/drama/214051215.txt",
+        "de":  "Keiner von uns hat das\nWissen oder die Erfahrung,\num das zu entscheiden."
+    },
+    {
+        "id":  "patch/text/drama/214051216.txt",
+        "de":  "Wenn du eines Tages Schlüssel-\nschwertmeister wirst,"
+    },
+    {
+        "id":  "patch/text/drama/214051217.txt",
+        "de":  "musst du vielleicht genau diese\nEntscheidung treffen."
+    },
+    {
+        "id":  "patch/text/drama/214051218.txt",
+        "de":  "Und vielleicht weißt du dann, was zu tun ist."
+    },
+    {
+        "id":  "patch/text/drama/214051219.txt",
+        "de":  "Xehanort hat recht. Das ist\nzu viel für jeden von uns."
+    },
+    {
+        "id":  "patch/text/drama/214051220.txt",
+        "de":  "Xehanort ..."
+    },
+    {
+        "id":  "patch/text/drama/214051221.txt",
+        "de":  "Ihr ..."
+    },
+    {
+        "id":  "patch/text/drama/214051223.txt",
+        "de":  "Das ist eine Nummer zu groß für uns."
+    },
+    {
+        "id":  "patch/text/drama/214051224.txt",
+        "de":  "Reden wir mit Meister Odin."
+    },
+    {
+        "id":  "patch/text/drama/214051225.txt",
+        "de":  "Moment, und was ist mit Dschafar?"
+    },
+    {
+        "id":  "patch/text/drama/214051226.txt",
+        "de":  "Er wartet auf uns."
+    },
+    {
+        "id":  "patch/text/drama/214051227.txt",
+        "de":  "Na und? Wen kümmert\u0027s?"
+    },
+    {
+        "id":  "patch/text/drama/214051228.txt",
+        "de":  "Ja, wir halten uns besser von ihm fern."
+    },
+    {
+        "id":  "patch/text/drama/214051229.txt",
+        "de":  "Das war\u0027s?"
+    },
+    {
+        "id":  "main/text/drama/214051302.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/214051356.txt",
+        "de":  "Hmm ..."
+    },
+    {
+        "id":  "main/text/drama/214051358.txt",
+        "de":  "Was meinst du damit?"
+    },
+    {
+        "id":  "patch/text/drama/214051301.txt",
+        "de":  "Und?"
+    },
+    {
+        "id":  "patch/text/drama/214051303.txt",
+        "de":  "Er hält die Dunkelheit ab. Er ist nützlich."
+    },
+    {
+        "id":  "patch/text/drama/214051304.txt",
+        "de":  "Hab ich doch gesagt!"
+    },
+    {
+        "id":  "patch/text/drama/214051305.txt",
+        "de":  "Und, wie lief\u0027s? Die Rundreise."
+    },
+    {
+        "id":  "patch/text/drama/214051306.txt",
+        "de":  "Ich habe ... den Grund meiner Existenz erkannt."
+    },
+    {
+        "id":  "patch/text/drama/214051307.txt",
+        "de":  "Ooh?"
+    },
+    {
+        "id":  "patch/text/drama/214051308.txt",
+        "de":  "Erzähl mehr."
+    },
+    {
+        "id":  "patch/text/drama/214051309.txt",
+        "de":  "Überall auf der Welt führen die Menschen\nein scheinbar friedliches Leben."
+    },
+    {
+        "id":  "patch/text/drama/214051310.txt",
+        "de":  "Sie halten sich für moralisch und tugendhaft, aber das ist alles nur Schein."
+    },
+    {
+        "id":  "patch/text/drama/214051311.txt",
+        "de":  "Auf dem Grund jedes Herzens lauert Dunkelheit."
+    },
+    {
+        "id":  "patch/text/drama/214051312.txt",
+        "de":  "Ihr Licht ist eine einzige Farce."
+    },
+    {
+        "id":  "patch/text/drama/214051313.txt",
+        "de":  "Klingt, als hätte dir deine Reise die Augen geöffnet, aber du hast etwas mehr\nbekommen, als du erwartet hast."
+    },
+    {
+        "id":  "patch/text/drama/214051314.txt",
+        "de":  "Du musst viel Dunkelheit\ngesehen haben."
+    },
+    {
+        "id":  "patch/text/drama/214051315.txt",
+        "de":  "Die Schwachen, die nach größerer Macht verlangen,"
+    },
+    {
+        "id":  "patch/text/drama/214051316.txt",
+        "de":  "entreißen den Starken einfach ihre Macht\nund reden sich ein, sie hätten sie verdient."
+    },
+    {
+        "id":  "patch/text/drama/214051317.txt",
+        "de":  "So werden Menschen von der Dunkelheit befleckt."
+    },
+    {
+        "id":  "patch/text/drama/214051318.txt",
+        "de":  "Sie glauben, was sie glauben wollen, und rechtfertigen es mit hohlen Gründen."
+    },
+    {
+        "id":  "patch/text/drama/214051319.txt",
+        "de":  "Sie wiederholen diesen Kreislauf, und ihre Dunkelheit wächst."
+    },
+    {
+        "id":  "patch/text/drama/214051320.txt",
+        "de":  "Du meinst also, die Schwachen müssen ihre\nTaten rechtfertigen, um sich selbst\ntreu zu bleiben."
+    },
+    {
+        "id":  "patch/text/drama/214051321.txt",
+        "de":  "Kannst du das nicht durchgehen lassen?"
+    },
+    {
+        "id":  "patch/text/drama/214051322.txt",
+        "de":  "Nein,"
+    },
+    {
+        "id":  "patch/text/drama/214051323.txt",
+        "de":  "es ist besser, sie werden von der Dunkelheit beherrscht."
+    },
+    {
+        "id":  "patch/text/drama/214051324.txt",
+        "de":  "Die Menschen bilden sich ein, Macht zu\nhaben, aber das ist eine Lüge."
+    },
+    {
+        "id":  "patch/text/drama/214051325.txt",
+        "de":  "Sie sind nur Schafe, die sich als\nWölfe ausgeben."
+    },
+    {
+        "id":  "patch/text/drama/214051326.txt",
+        "de":  "Obwohl ich zugeben muss, ich\nverstehe, warum."
+    },
+    {
+        "id":  "patch/text/drama/214051327.txt",
+        "de":  "Ooh, das habe ich ja noch\nnie gehört,"
+    },
+    {
+        "id":  "patch/text/drama/214051328.txt",
+        "de":  "ein Schlüsselschwertträger, der sich auf die Seite der Dunkelheit stellen will?"
+    },
+    {
+        "id":  "patch/text/drama/214051329.txt",
+        "de":  "Warum lässt du sie nicht einfach, bis die Dunkelheit sie verschlingt?"
+    },
+    {
+        "id":  "patch/text/drama/214051330.txt",
+        "de":  "Weil die Welt sonst im Chaos versinken würde."
+    },
+    {
+        "id":  "patch/text/drama/214051331.txt",
+        "de":  "Es braucht Ordnung."
+    },
+    {
+        "id":  "patch/text/drama/214051332.txt",
+        "de":  "Bist du dir da sicher?"
+    },
+    {
+        "id":  "patch/text/drama/214051333.txt",
+        "de":  "Warum lehnst du dich nicht\nzurück und schaust zu?"
+    },
+    {
+        "id":  "patch/text/drama/214051334.txt",
+        "de":  "Herzen zu verstehen ist schwierig;"
+    },
+    {
+        "id":  "patch/text/drama/214051335.txt",
+        "de":  "die Gefühle darin noch mehr."
+    },
+    {
+        "id":  "patch/text/drama/214051336.txt",
+        "de":  "Mir ist nur klar geworden, wie leicht man\nabtut, was man nicht versteht."
+    },
+    {
+        "id":  "patch/text/drama/214051337.txt",
+        "de":  "Schon gut, schon gut ..."
+    },
+    {
+        "id":  "patch/text/drama/214051338.txt",
+        "de":  "Die Welt braucht dich, das\ngestehe ich dir zu."
+    },
+    {
+        "id":  "patch/text/drama/214051339.txt",
+        "de":  "Ich weiß nicht, was ich tun kann, aber\nich werde handeln."
+    },
+    {
+        "id":  "patch/text/drama/214051340.txt",
+        "de":  "Was als Nächstes kommt, ist zu wichtig."
+    },
+    {
+        "id":  "patch/text/drama/214051341.txt",
+        "de":  "Falsches Licht über die Zukunft bestimmen zu lassen, wäre wohl ... ein ziemlich mieser Zug."
+    },
+    {
+        "id":  "patch/text/drama/214051342.txt",
+        "de":  "Und?"
+    },
+    {
+        "id":  "patch/text/drama/214051343.txt",
+        "de":  "Du kannst etwas verändern,\ndu hast die Macht dazu."
+    },
+    {
+        "id":  "patch/text/drama/214051344.txt",
+        "de":  "Was willst du für die Welt?"
+    },
+    {
+        "id":  "patch/text/drama/214051345.txt",
+        "de":  "Macht, hm ...?"
+    },
+    {
+        "id":  "patch/text/drama/214051346.txt",
+        "de":  "Wer weiß? Meine Ausbildung neigt sich dem Ende zu, und die Prüfung ist nicht mehr fern."
+    },
+    {
+        "id":  "patch/text/drama/214051347.txt",
+        "de":  "Vielleicht sehe ich dann klarer."
+    },
+    {
+        "id":  "patch/text/drama/214051348.txt",
+        "de":  "Du lässt die Prüfung\nentscheiden?"
+    },
+    {
+        "id":  "patch/text/drama/214051349.txt",
+        "de":  "Hör zu, das Ergebnis ist\negal."
+    },
+    {
+        "id":  "patch/text/drama/214051350.txt",
+        "de":  "Du glaubst, dass die Welt\ndich braucht."
+    },
+    {
+        "id":  "patch/text/drama/214051351.txt",
+        "de":  "Klingt, als wüsstest du schon, wohin dein Weg führt."
+    },
+    {
+        "id":  "patch/text/drama/214051352.txt",
+        "de":  "Es ist seltsam."
+    },
+    {
+        "id":  "patch/text/drama/214051353.txt",
+        "de":  "Irgendwie spüre ich, wohin ich gehen\nund was ich tun soll."
+    },
+    {
+        "id":  "patch/text/drama/214051354.txt",
+        "de":  "Ja, sogar dieser Mantel – er kommt mir irgendwie vertraut vor,"
+    },
+    {
+        "id":  "patch/text/drama/214051355.txt",
+        "de":  "als wäre er für mich bestimmt."
+    },
+    {
+        "id":  "patch/text/drama/214051357.txt",
+        "de":  "Nein ... du legst ihn bald ab."
+    },
+    {
+        "id":  "patch/text/drama/214051359.txt",
+        "de":  "Ich meine, eines Tages wirst\ndu ihm entwachsen."
+    },
+    {
+        "id":  "patch/text/drama/214051360.txt",
+        "de":  "Wie das?"
+    },
+    {
+        "id":  "patch/text/drama/214051361.txt",
+        "de":  "Wenn du wirklich große Macht\nbesitzt, kann die Dunkelheit\ndich nicht beherrschen."
+    },
+    {
+        "id":  "patch/text/drama/214051362.txt",
+        "de":  "Dann brauchst du keinen albernen alten Mantel mehr zum Schutz."
+    },
+    {
+        "id":  "patch/text/drama/214051363.txt",
+        "de":  "Im Gegenteil: Du wirst derjenige sein,\nder die Dunkelheit beherrscht."
+    },
+    {
+        "id":  "patch/text/drama/214051364.txt",
+        "de":  "Ich dagegen bin zu sehr ein Angsthase, um meinen je abzulegen."
+    },
+    {
+        "id":  "patch/text/drama/214051365.txt",
+        "de":  "Wer bist du wirklich?"
+    },
+    {
+        "id":  "patch/text/drama/214051366.txt",
+        "de":  "Eine Art Wahrsager?"
+    },
+    {
+        "id":  "patch/text/drama/214051367.txt",
+        "de":  "Nun, ich könnte lügen und behaupten,\ndas sei ich, obwohl ich in Wahrheit ein\ngenialer Künstler oder gar Gelehrter bin."
+    },
+    {
+        "id":  "patch/text/drama/214051368.txt",
+        "de":  "Ich könnte dir erzählen, dass ich von Weltfrieden träume, während ich in Wahrheit ihre Zerstörung plane."
+    },
+    {
+        "id":  "patch/text/drama/214051369.txt",
+        "de":  "Die Wahrheit ist, was du mit deinen Augen siehst, nicht was du hörst."
+    },
+    {
+        "id":  "patch/text/drama/214051370.txt",
+        "de":  "Also, dein Name?"
+    },
+    {
+        "id":  "patch/text/drama/214051371.txt",
+        "de":  "Was habe ich gerade –"
+    },
+    {
+        "id":  "patch/text/drama/214051372.txt",
+        "de":  "Ach, egal, es kann wohl nicht schaden."
+    },
+    {
+        "id":  "patch/text/drama/214051373.txt",
+        "de":  "Mein Name ist"
+    },
+    {
+        "id":  "patch/text/drama/214051374.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/drama/214051375.txt",
+        "de":  "Ich bin ein Verlorener Meister."
+    },
+    {
+        "id":  "patch/text/drama/214051376.txt",
+        "de":  "Verlorener ... Meister ..."
+    },
+    {
+        "id":  "patch/text/drama/214051377.txt",
+        "de":  "Möge dein Herz dein\nleitender Schlüssel sein."
+    },
+    {
+        "id":  "patch/text/drama/214060101.txt",
+        "de":  "Die Korridore der Dunkelheit."
+    },
+    {
+        "id":  "patch/text/drama/214060102.txt",
+        "de":  "Brücken, die jede einzelne Welt miteinander verbinden."
+    },
+    {
+        "id":  "patch/text/drama/214060103.txt",
+        "de":  "Nahe und ferne Ziele sind nur einen kurzen Weg entfernt."
+    },
+    {
+        "id":  "patch/text/drama/214060104.txt",
+        "de":  "Doch das hat einen hohen Preis."
+    },
+    {
+        "id":  "patch/text/drama/214060105.txt",
+        "de":  "Diese Gänge sind nicht für die Lebenden bestimmt, sondern für Geist und Gefühle."
+    },
+    {
+        "id":  "patch/text/drama/214060106.txt",
+        "de":  "Sie sammeln sich hier, und ihre Herzen ziehen andere an."
+    },
+    {
+        "id":  "patch/text/drama/214060107.txt",
+        "de":  "Wer versucht, diese Gefühle anzunehmen, dessen Herz wird zerfressen,"
+    },
+    {
+        "id":  "patch/text/drama/214060108.txt",
+        "de":  "bis er von der Dunkelheit überwältigt wird."
+    },
+    {
+        "id":  "patch/text/drama/214060109.txt",
+        "de":  "Deshalb sind diese Mäntel unverzichtbar."
+    },
+    {
+        "id":  "patch/text/drama/214060110.txt",
+        "de":  "Doch diese Warnungen gelten den Schwachen."
+    },
+    {
+        "id":  "patch/text/drama/214060111.txt",
+        "de":  "Ich glaube, ein Herz, das stark genug ist, kann der Belastung standhalten."
+    },
+    {
+        "id":  "patch/text/drama/214060112.txt",
+        "de":  "Für jemanden, der sein Herz verschlossen\nhat, spielt das wohl keine Rolle."
+    },
+    {
+        "id":  "patch/text/drama/214060113.txt",
+        "de":  "Mein erster Mentor erzählte mir vom Kind des Schicksals, das sein Herz mit anderen verbinden und fühlen kann, was sie fühlen."
+    },
+    {
+        "id":  "patch/text/drama/214060114.txt",
+        "de":  "Also muss ich diese Gefühle annehmen. Sie in mein Herz fließen lassen."
+    },
+    {
+        "id":  "patch/text/drama/214060115.txt",
+        "de":  "Werde ich endlich"
+    },
+    {
+        "id":  "patch/text/drama/214060116.txt",
+        "de":  "für würdig befunden ...?"
+    },
+    {
+        "id":  "main/text/drama/214060307.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/214060311.txt",
+        "de":  "Es tut mir leid."
+    },
+    {
+        "id":  "main/text/drama/214060313.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/214060318.txt",
+        "de":  "Bist du sicher?"
+    },
+    {
+        "id":  "patch/text/drama/214060301.txt",
+        "de":  "Wie ich sehe, hast du dich eingelebt."
+    },
+    {
+        "id":  "patch/text/drama/214060302.txt",
+        "de":  "Gut genug."
+    },
+    {
+        "id":  "patch/text/drama/214060303.txt",
+        "de":  "Du hast Schüler aufgenommen."
+    },
+    {
+        "id":  "patch/text/drama/214060304.txt",
+        "de":  "Sie scheinen recht aufgeweckt."
+    },
+    {
+        "id":  "patch/text/drama/214060305.txt",
+        "de":  "Besser spät als nie."
+    },
+    {
+        "id":  "patch/text/drama/214060306.txt",
+        "de":  "Du schriebst in deinem Brief, dass du\nselbst einen hast."
+    },
+    {
+        "id":  "patch/text/drama/214060308.txt",
+        "de":  "Aber Eraqus, ich –"
+    },
+    {
+        "id":  "patch/text/drama/214060309.txt",
+        "de":  "Das ist nicht nötig."
+    },
+    {
+        "id":  "patch/text/drama/214060310.txt",
+        "de":  "Dein Brief hat genug gesagt.\nSchnee von gestern."
+    },
+    {
+        "id":  "patch/text/drama/214060312.txt",
+        "de":  "Und? Ist er das? Der, den du meiner Obhut anvertrauen willst?"
+    },
+    {
+        "id":  "patch/text/drama/214060314.txt",
+        "de":  "Sein Name ist Ventus."
+    },
+    {
+        "id":  "patch/text/drama/214060315.txt",
+        "de":  "Du willst ihn nicht selbst\nausbilden?"
+    },
+    {
+        "id":  "patch/text/drama/214060316.txt",
+        "de":  "Ich habe ihn im letzten Jahr\nunter meine Fittiche genommen. Aber ..."
+    },
+    {
+        "id":  "patch/text/drama/214060317.txt",
+        "de":  "Ich glaube, er könnte das Kind des Schicksals sein."
+    },
+    {
+        "id":  "patch/text/drama/214060319.txt",
+        "de":  "Ja. Er ist ein besonderer Junge,"
+    },
+    {
+        "id":  "patch/text/drama/214060320.txt",
+        "de":  "einer, der es verdient, von einem wahren\nErben des Lichts geführt zu werden. Ich\nstehe der Dunkelheit zu nahe."
+    },
+    {
+        "id":  "patch/text/drama/214060321.txt",
+        "de":  "Könnte er wirklich ...?"
+    },
+    {
+        "id":  "patch/text/drama/214060322.txt",
+        "de":  "*schreit*"
+    },
+    {
+        "id":  "patch/text/drama/214060323.txt",
+        "de":  "?!"
+    },
+    {
+        "id":  "patch/text/drama/214060324.txt",
+        "de":  "Was – ?"
+    }
+]

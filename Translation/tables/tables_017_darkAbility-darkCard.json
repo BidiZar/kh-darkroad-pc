@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/darkAbility|$[69].name2lines",
+        "de":  "Sturmtanz"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[6].description",
+        "de":  "Ein schwächerer physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[6].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[6].name2lines",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[70].description",
+        "de":  "Ein starker nicht-elementarer physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[70].name",
+        "de":  "Extreme Arcana"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[70].name2lines",
+        "de":  "Extreme Arcana"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[71].description",
+        "de":  "Stärke +1 für 10 Sek. Gestapelte Karten erhöhen den Wert nicht. Mehrfach anwendbar."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[71].name",
+        "de":  "Angriffsschub 1"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[71].name2lines",
+        "de":  "Angriffsschub 1"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[72].description",
+        "de":  "Stärke +2 für 10 Sek. Gestapelte Karten erhöhen den Wert nicht. Mehrfach anwendbar."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[72].name",
+        "de":  "Angriffsschub 2"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[72].name2lines",
+        "de":  "Angriffsschub 2"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[73].description",
+        "de":  "Magie +2 für 10 Sek. Gestapelte Karten erhöhen den Wert nicht. Mehrfach anwendbar."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[73].name",
+        "de":  "Magieschub 2"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[73].name2lines",
+        "de":  "Magieschub 2"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[74].description",
+        "de":  "Stellt HP wieder her. Die Menge hängt von der Magie ab."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[74].name",
+        "de":  "Vita"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[74].name2lines",
+        "de":  "Vita"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[75].description",
+        "de":  "Stellt HP wieder her. Die Menge hängt von der Magie ab."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[75].name",
+        "de":  "Vita II"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[75].name2lines",
+        "de":  "Vita II"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[76].description",
+        "de":  "Abwehr des Ziels -3 für 10 Sek. Gestapelte Karten erhöhen den Wert nicht. Mehrfach anwendbar."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[76].name",
+        "de":  "Abwehrsenker 3"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[76].name2lines",
+        "de":  "Abwehrsenker 3"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[77].description",
+        "de":  "Füllt die Bonusleiste. Gestapelte Karten erhöhen den Wert nicht."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[77].name",
+        "de":  "Leistenschub"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[77].name2lines",
+        "de":  "Leistenschub"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[78].description",
+        "de":  "Magieresistenz des Ziels -3 für 10 Sek. Gestapelte Karten erhöhen den Wert nicht. Mehrfach anwendbar."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[78].name",
+        "de":  "Magie-DEF-Senker 3"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[78].name2lines",
+        "de":  "Magie-DEF-Senker 3"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[79].description",
+        "de":  "Geringe Chance zu vergiften."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[79].name",
+        "de":  "Gift"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[79].name2lines",
+        "de":  "Gift"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[7].description",
+        "de":  "Ein magischer Angriff mit Feuer-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[7].name",
+        "de":  "Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[7].name2lines",
+        "de":  "Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[80].description",
+        "de":  "Geringe Chance, einzuschläfern."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[80].name",
+        "de":  "Schlaf"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[80].name2lines",
+        "de":  "Schlaf"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[81].description",
+        "de":  "Geringe Chance zu lähmen."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[81].name",
+        "de":  "Lähmung"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[81].name2lines",
+        "de":  "Lähmung"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[8].description",
+        "de":  "Ein magischer Angriff mit Feuer-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[8].name",
+        "de":  "Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[8].name2lines",
+        "de":  "Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[9].description",
+        "de":  "Ein magischer Angriff mit Feuer-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[9].name",
+        "de":  "Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[9].name2lines",
+        "de":  "Feuer"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[0].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[10].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[11].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[12].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[13].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[14].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[15].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[16].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[17].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[18].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[19].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[1].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[20].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[21].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[22].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[23].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[24].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[25].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[26].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[27].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[28].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[29].name",
+        "de":  "sBfn_2"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[2].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[3].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[4].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[5].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[6].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[7].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[8].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkBuff|$[9].name",
+        "de":  "sBfn_1"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[0].flavor",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[0].name",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[10].flavor",
+        "de":  "Ein gewöhnlicher Herzloser."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[10].name",
+        "de":  "Schatten (Grün)"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[11].flavor",
+        "de":  "Ein gewöhnlicher Herzloser."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[11].name",
+        "de":  "Schatten (Blau)"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[12].flavor",
+        "de":  "Ein Herzloser, der Magie wirkt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[12].name",
+        "de":  "Rote Nocturne"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[13].flavor",
+        "de":  "Ein Herzloser, der Magie wirkt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[13].name",
+        "de":  "Blaue Rhapsodie"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[14].flavor",
+        "de":  "Ein Herzloser, der Magie wirkt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[14].name",
+        "de":  "Gelbe Oper"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[15].flavor",
+        "de":  "Ein Gegenstand, der HP wiederherstellt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[15].name",
+        "de":  "Trank"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[16].flavor",
+        "de":  "Die Königin von Schloss Disney."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[16].name",
+        "de":  "Königin Minnie"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[17].flavor",
+        "de":  "Der Hauptmann der Königlichen Ritter."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[17].name",
+        "de":  "Goofy"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[18].flavor",
+        "de":  "Der Hofmagier."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[18].name",
+        "de":  "Donald Nr. 1"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[19].flavor",
+        "de":  "Die Herrscherin des Wunderlands."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[19].name",
+        "de":  "Herzkönigin"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[1].flavor",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[1].name",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[20].flavor",
+        "de":  "Eine böse Fee mit gewaltigen Kräften."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[20].name",
+        "de":  "Malefiz"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[21].flavor",
+        "de":  "Der Anführer der Piraten, die die Gewässer von Nimmerland befahren."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[21].name",
+        "de":  "Käpt\u0027n Hook"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[22].flavor",
+        "de":  "Schlüsselszene Nr. 1"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[22].name",
+        "de":  "Schlüsselszene Nr. 1"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[23].flavor",
+        "de":  "Schlüsselszene Nr. 2"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[23].name",
+        "de":  "Schlüsselszene Nr. 2"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[24].flavor",
+        "de":  "Schlüsselszene Nr. 3"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[24].name",
+        "de":  "Schlüsselszene Nr. 3"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[25].flavor",
+        "de":  "Artwork Nr. 2"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[25].name",
+        "de":  "Artwork Nr. 2"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[26].flavor",
+        "de":  "Ein Mädchen, das sich ins Wunderland verirrt hat."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[26].name",
+        "de":  "Alice"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[27].flavor",
+        "de":  "Ein quirliger, ausgelassener Kerl, der in einer Wunderlampe lebt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[27].name",
+        "de":  "Dschinni"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[28].flavor",
+        "de":  "Ein Herzloser, der Magie wirkt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[28].name",
+        "de":  "Zauberer"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[29].flavor",
+        "de":  "Ein Junge, der auf derselben Insel lebte wie Sora."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[29].name",
+        "de":  "Tidus"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[2].flavor",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[2].name",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[30].flavor",
+        "de":  "Ein Mädchen, das auf derselben Insel lebte wie Sora."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[30].name",
+        "de":  "Selphie"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[31].flavor",
+        "de":  "Ein Junge, der auf derselben Insel lebte wie Sora."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[31].name",
+        "de":  "Wakka"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[32].flavor",
+        "de":  "Ein riesiger Herzloser."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[32].name",
+        "de":  "Dickwanst"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[33].flavor",
+        "de":  "Ein gewöhnlicher Herzloser."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[33].name",
+        "de":  "Soldat"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[34].flavor",
+        "de":  "Ein Herzloser, der in Agrabah auftaucht."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[34].name",
+        "de":  "Bandit"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[35].flavor",
+        "de":  "Artwork Nr. 1"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[35].name",
+        "de":  "Artwork Nr. 1"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[36].flavor",
+        "de":  "Aladdins treuer, pelziger Gefährte."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[36].name",
+        "de":  "Abu (Rot)"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[37].flavor",
+        "de":  "Aladdins treuer, pelziger Gefährte."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[37].name",
+        "de":  "Abu (Grün)"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[38].flavor",
+        "de":  "Aladdins treuer, pelziger Gefährte."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[38].name",
+        "de":  "Abu (Blau)"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[39].flavor",
+        "de":  "Wachen, die der Herzkönigin dienen."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[39].name",
+        "de":  "Spielkarten (Rot)"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[3].flavor",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[3].name",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[40].flavor",
+        "de":  "Wachen, die der Herzkönigin dienen."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[40].name",
+        "de":  "Spielkarten (Grün)"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[41].flavor",
+        "de":  "Wachen, die der Herzkönigin dienen."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[41].name",
+        "de":  "Spielkarten (Blau)"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[42].flavor",
+        "de":  "Ein gewaltiger Herzloser, der auf Soras Heimatinsel erschien."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[42].name",
+        "de":  "Darkside"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[43].flavor",
+        "de":  "Der König von Schloss Disney."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[43].name",
+        "de":  "König Micky"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[44].flavor",
+        "de":  "Die kleine Fee aus Nimmerland."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[44].name",
+        "de":  "Tinker Bell"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[45].flavor",
+        "de":  "Die jüngste Tochter von König Triton aus Atlantica."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[45].name",
+        "de":  "Arielle"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[46].flavor",
+        "de":  "Ein Herzloser, der auf die Stärke der Masse setzt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[46].name",
+        "de":  "Neoschatten"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[47].flavor",
+        "de":  "Eine aus Rikus Daten erschaffene Kopie."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[47].name",
+        "de":  "Riku-Replik"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[48].flavor",
+        "de":  "Artwork Nr. 3"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[48].name",
+        "de":  "Artwork Nr. 3"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[49].flavor",
+        "de":  "Soras und Rikus Kindheitsfreundin. Ein fürsorgliches, gutherziges Mädchen."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[49].name",
+        "de":  "Kairi"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[4].flavor",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[4].name",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[50].flavor",
+        "de":  "Das 8. Mitglied der Organisation XIII."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[50].name",
+        "de":  "Axel"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[51].flavor",
+        "de":  "Schlüsselszene Nr. 4"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[51].name",
+        "de":  "Schlüsselszene Nr. 4"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[52].flavor",
+        "de":  "Ein junger Mann, der danach strebt, Schlüsselschwertmeister zu werden."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[52].name",
+        "de":  "Terra"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[53].flavor",
+        "de":  "Der einzige Schüler von Meister Eraqus,\nder als Schlüsselschwertmeister\nanerkannt wurde."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[53].name",
+        "de":  "Aqua"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[54].flavor",
+        "de":  "Ein Lehrling von Meister Eraqus."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[54].name",
+        "de":  "Ventus"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[55].flavor",
+        "de":  "Er war einst einer der Schutzgeister der Familie Fa."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[55].name",
+        "de":  "Mushu"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[56].flavor",
+        "de":  "Ein Herzloser, der Magie wirkt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[56].name",
+        "de":  "Smaragd-Blues"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[57].flavor",
+        "de":  "Die Gestalt, die die Königin annahm, um Schneewittchen zum Essen eines vergifteten Apfels zu verleiten."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[57].name",
+        "de":  "Hexe"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[58].flavor",
+        "de":  "Der Hofmagier."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[58].name",
+        "de":  "Donald Nr. 2"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[59].flavor",
+        "de":  "Ein Krieger, der ein mächtiges Schwert führt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[59].name",
+        "de":  "Cloud"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[5].flavor",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[5].name",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[60].flavor",
+        "de":  "Ein unübertroffener Schwertkämpfer, einst als Held verehrt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[60].name",
+        "de":  "Sephiroth"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[61].flavor",
+        "de":  "Artwork Nr. 4"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[61].name",
+        "de":  "Artwork Nr. 4"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[62].flavor",
+        "de":  "Das 13. Mitglied der Organisation XIII."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[62].name",
+        "de":  "Roxas"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[63].flavor",
+        "de":  "Ein Mädchen mit der Macht, Erinnerungen zu manipulieren."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[63].name",
+        "de":  "Naminé"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[64].flavor",
+        "de":  "Ein kleiner Bär, der im Hundertmorgenwald lebt."
+    }
+]

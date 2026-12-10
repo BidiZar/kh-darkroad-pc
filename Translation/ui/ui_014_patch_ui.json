@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "patch/text/ui/111000260.txt",
+        "de":  "Licht"
+    },
+    {
+        "id":  "patch/text/ui/111000261.txt",
+        "de":  "Dunkelheit"
+    },
+    {
+        "id":  "patch/text/ui/111000262.txt",
+        "de":  "Filter AN"
+    },
+    {
+        "id":  "patch/text/ui/111000263.txt",
+        "de":  "Nächstes LV"
+    },
+    {
+        "id":  "patch/text/ui/111000264.txt",
+        "de":  "Xehanort"
+    },
+    {
+        "id":  "patch/text/ui/111000265.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000266.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000267.txt",
+        "de":  "Status"
+    },
+    {
+        "id":  "patch/text/ui/111000268.txt",
+        "de":  "Abbrechen"
+    },
+    {
+        "id":  "patch/text/ui/111000269.txt",
+        "de":  "Xehanort"
+    },
+    {
+        "id":  "patch/text/ui/111000270.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000301.txt",
+        "de":  "Geschafft"
+    },
+    {
+        "id":  "patch/text/ui/111000302.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000303.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000304.txt",
+        "de":  "Kaufe Juwelenbox + zum Freischalten."
+    },
+    {
+        "id":  "patch/text/ui/111000305.txt",
+        "de":  "Schalte die Tafel frei!"
+    },
+    {
+        "id":  "patch/text/ui/111000306.txt",
+        "de":  "Missions-Lohn"
+    },
+    {
+        "id":  "patch/text/ui/111000307.txt",
+        "de":  "%s erhalten!"
+    },
+    {
+        "id":  "patch/text/ui/111000309.txt",
+        "de":  "Lohn-Details"
+    },
+    {
+        "id":  "patch/text/ui/111000310.txt",
+        "de":  "Abschlussbelohnung"
+    },
+    {
+        "id":  "patch/text/ui/111000311.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000401.txt",
+        "de":  "Ziehen"
+    },
+    {
+        "id":  "patch/text/ui/111000402.txt",
+        "de":  "Items"
+    },
+    {
+        "id":  "patch/text/ui/111000403.txt",
+        "de":  "Chancen"
+    },
+    {
+        "id":  "patch/text/ui/111000404.txt",
+        "de":  "Details"
+    },
+    {
+        "id":  "patch/text/ui/111000405.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000406.txt",
+        "de":  "${1:%s} garantiert in \u003cimportant\u003e${2:%d :#10er-Ziehung:#10er-Ziehungen}\u003c/important\u003e!"
+    },
+    {
+        "id":  "patch/text/ui/111000407.txt",
+        "de":  "${1:%s} garantiert in \u003cimportant\u003e${2:%d :#10er-Ziehung:#10er-Ziehungen}\u003c/important\u003e!"
+    },
+    {
+        "id":  "patch/text/ui/111000408.txt",
+        "de":  ","
+    },
+    {
+        "id":  "patch/text/ui/111000409.txt",
+        "de":  " oder"
+    },
+    {
+        "id":  "patch/text/ui/111000410.txt",
+        "de":  "${1:%s} garantiert in \u003cimportant\u003e${2:%d :#10er-Ziehung:#10er-Ziehungen}\u003c/important\u003e!"
+    },
+    {
+        "id":  "patch/text/ui/111000411.txt",
+        "de":  "${1:%s} garantiert in \u003cimportant\u003e${2:%d :#10er-Ziehung:#10er-Ziehungen}\u003c/important\u003e!"
+    },
+    {
+        "id":  "patch/text/ui/111000412.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e ziehen"
+    },
+    {
+        "id":  "patch/text/ui/111000413.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e ziehen"
+    },
+    {
+        "id":  "patch/text/ui/111000414.txt",
+        "de":  "Tägliche Ziehungen: \u003cimportant\u003e${1:%d}\u003c/important\u003e"
+    },
+    {
+        "id":  "patch/text/ui/111000415.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eJuwel:#\u003c/important\u003eJuwelen} ausgeben,\num ${2:%d-#mal:#mal} zu ziehen?"
+    },
+    {
+        "id":  "patch/text/ui/111000416.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e BP ausgeben,\num ${2:%d-#mal:#mal} zu ziehen?"
+    },
+    {
+        "id":  "patch/text/ui/111000417.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eKartenziehticket:#\u003c/important\u003eKartenziehtickets} einsetzen,\num ${2:%d-#mal:#mal} zu ziehen."
+    },
+    {
+        "id":  "patch/text/ui/111000418.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "patch/text/ui/111000421.txt",
+        "de":  "Tippe für Details."
+    },
+    {
+        "id":  "patch/text/ui/111000422.txt",
+        "de":  "Shop-Punkte\n+%d"
+    },
+    {
+        "id":  "patch/text/ui/111000423.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000424.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000425.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000426.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "patch/text/ui/111000427.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "patch/text/ui/111000428.txt",
+        "de":  "Tauschen"
+    },
+    {
+        "id":  "patch/text/ui/111000429.txt",
+        "de":  "Ausverkauft"
+    },
+    {
+        "id":  "patch/text/ui/111000430.txt",
+        "de":  "Noch \u003cimportant\u003e${1:%d}\u003c/important\u003e"
+    },
+    {
+        "id":  "patch/text/ui/111000431.txt",
+        "de":  "Alle"
+    },
+    {
+        "id":  "patch/text/ui/111000432.txt",
+        "de":  "BP"
+    },
+    {
+        "id":  "patch/text/ui/111000433.txt",
+        "de":  "Juwelen"
+    },
+    {
+        "id":  "patch/text/ui/111000434.txt",
+        "de":  "Shop-Punkte"
+    },
+    {
+        "id":  "patch/text/ui/111000435.txt",
+        "de":  "Shop-Punkte"
+    },
+    {
+        "id":  "patch/text/ui/111000436.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e Juwelen gegen\n\u003cimportant\u003e${2:%s}\u003c/important\u003e tauschen?"
+    },
+    {
+        "id":  "patch/text/ui/111000437.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e BP gegen\n\u003cimportant\u003e${2:%s}\u003c/important\u003e tauschen?"
+    },
+    {
+        "id":  "patch/text/ui/111000438.txt",
+        "de":  "\u003cimportant\u003e${1:%d}\u003c/important\u003e Shop-Punkte gegen\n\u003cimportant\u003e${2:%s}\u003c/important\u003e tauschen?"
+    },
+    {
+        "id":  "patch/text/ui/111000439.txt",
+        "de":  "\u003cimportant\u003e${1:%s}\u003c/important\u003e erhalten."
+    },
+    {
+        "id":  "patch/text/ui/111000440.txt",
+        "de":  "Neu"
+    },
+    {
+        "id":  "patch/text/ui/111000441.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#Karte:#Karten}\u003c/important\u003e gratis!"
+    },
+    {
+        "id":  "patch/text/ui/111000442.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#Karte:#Karten}\u003c/important\u003e gratis!"
+    },
+    {
+        "id":  "patch/text/ui/111000443.txt",
+        "de":  "Keine Items verfügbar."
+    },
+    {
+        "id":  "patch/text/ui/111000444.txt",
+        "de":  "Gratis"
+    },
+    {
+        "id":  "patch/text/ui/111000445.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000446.txt",
+        "de":  "BP\n+%d"
+    },
+    {
+        "id":  "patch/text/ui/111000451.txt",
+        "de":  "Besiegt"
+    },
+    {
+        "id":  "patch/text/ui/111000452.txt",
+        "de":  "Besiegt gesamt"
+    },
+    {
+        "id":  "patch/text/ui/111000453.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000454.txt",
+        "de":  "%d besiegen"
+    },
+    {
+        "id":  "patch/text/ui/111000455.txt",
+        "de":  "Gesammelt"
+    },
+    {
+        "id":  "patch/text/ui/111000456.txt",
+        "de":  "Gesammelt"
+    },
+    {
+        "id":  "patch/text/ui/111000457.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000458.txt",
+        "de":  "%d sammeln"
+    },
+    {
+        "id":  "patch/text/ui/111000459.txt",
+        "de":  "HP +%d"
+    },
+    {
+        "id":  "patch/text/ui/111000460.txt",
+        "de":  "Stärke +%d"
+    },
+    {
+        "id":  "patch/text/ui/111000461.txt",
+        "de":  "Abwehr +%d"
+    },
+    {
+        "id":  "patch/text/ui/111000462.txt",
+        "de":  "Magie +%d"
+    },
+    {
+        "id":  "patch/text/ui/111000463.txt",
+        "de":  "Mag.-Abw. +%d"
+    },
+    {
+        "id":  "patch/text/ui/111000464.txt",
+        "de":  "Nr. %d"
+    },
+    {
+        "id":  "patch/text/ui/111000465.txt",
+        "de":  "Du hast einen passiven Effekt erhalten!"
+    },
+    {
+        "id":  "patch/text/ui/111000501.txt",
+        "de":  "Du hast nicht genug Juwelen.\nMöchtest du welche kaufen?"
+    },
+    {
+        "id":  "patch/text/ui/111000502.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "patch/text/ui/111000503.txt",
+        "de":  "Zahlungsdienste"
+    },
+    {
+        "id":  "patch/text/ui/111000504.txt",
+        "de":  "Gesetz über bestimmte\nHandelsgeschäfte"
+    },
+    {
+        "id":  "patch/text/ui/111000505.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000506.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000507.txt",
+        "de":  "+%d gratis!"
+    },
+    {
+        "id":  "patch/text/ui/111000508.txt",
+        "de":  "Das sind deine aktuellen Juwelen.\n\n\u003cimportant\u003eGratis-Juwelen werden vor\ngekauften Juwelen verwendet.\u003c/important\u003e"
+    },
+    {
+        "id":  "patch/text/ui/111000509.txt",
+        "de":  "Gekaufte Juwelen"
+    },
+    {
+        "id":  "patch/text/ui/111000510.txt",
+        "de":  "Gratis"
+    },
+    {
+        "id":  "patch/text/ui/111000511.txt",
+        "de":  "Juwelenkäufe diesen Monat: $%d"
+    },
+    {
+        "id":  "patch/text/ui/111000512.txt",
+        "de":  "Monatliches Kauflimit: $%d"
+    },
+    {
+        "id":  "patch/text/ui/111000513.txt",
+        "de":  "Du hast dein Juwelen-Limit erreicht\nund kannst keine weiteren kaufen.\n\n\u003cimportant\u003eVerbrauche erst Juwelen.\u003c/important\u003e"
+    },
+    {
+        "id":  "patch/text/ui/111000514.txt",
+        "de":  "Zahlungsdienste"
+    },
+    {
+        "id":  "patch/text/ui/111000515.txt",
+        "de":  "Gesetz über bestimmte Handelsgeschäfte"
+    },
+    {
+        "id":  "patch/text/ui/111000516.txt",
+        "de":  "${1:%d :#Kartenziehticket:#Kartenziehtickets}"
+    },
+    {
+        "id":  "patch/text/ui/111000517.txt",
+        "de":  "Alles verfügbar bis So. 23:59 (PT)\n+1300 Juwelen"
+    },
+    {
+        "id":  "patch/text/ui/111000518.txt",
+        "de":  "\u003cimportant\u003e%s\u003c/important\u003e gekauft."
+    },
+    {
+        "id":  "patch/text/ui/111000519.txt",
+        "de":  "Du hast \u003cimportant\u003e${1:%d}\u003c/important\u003e Juwelen erhalten."
+    },
+    {
+        "id":  "patch/text/ui/111000520.txt",
+        "de":  "Du hast \u003cimportant\u003e${1:%d :#\u003c/important\u003eKartenziehticket:#\u003c/important\u003eKartenziehtickets} erhalten."
+    },
+    {
+        "id":  "patch/text/ui/111000521.txt",
+        "de":  "Du hast außerdem \u003cimportant\u003e${1:%d :#\u003c/important\u003eGratis-Skip-Ticket+:#\u003c/important\u003eGratis-Skip-Tickets+}\nfür Union Cross erhalten!"
+    },
+    {
+        "id":  "patch/text/ui/111000522.txt",
+        "de":  "Produktinformationen konnten nicht abgerufen werden."
+    },
+    {
+        "id":  "patch/text/ui/111000523.txt",
+        "de":  "Kaufen"
+    },
+    {
+        "id":  "patch/text/ui/111000525.txt",
+        "de":  "Ungültiges Item."
+    },
+    {
+        "id":  "patch/text/ui/111000526.txt",
+        "de":  "Transaktion abgeschlossen."
+    },
+    {
+        "id":  "patch/text/ui/111000527.txt",
+        "de":  "Du hast eine offene Transaktion.\nBitte schließe sie ab."
+    },
+    {
+        "id":  "patch/text/ui/111000528.txt",
+        "de":  "Kauf abgebrochen."
+    },
+    {
+        "id":  "patch/text/ui/111000529.txt",
+        "de":  "Transaktion fehlgeschlagen."
+    },
+    {
+        "id":  "patch/text/ui/111000530.txt",
+        "de":  "Transaktion abgeschlossen."
+    },
+    {
+        "id":  "patch/text/ui/111000531.txt",
+        "de":  "Du hast dieses Item bereits gekauft.\n\nUm es erneut zu kaufen, versuche es später\nan einem Ort mit stabiler Verbindung."
+    },
+    {
+        "id":  "patch/text/ui/111000532.txt",
+        "de":  "SP-Angebot!"
+    },
+    {
+        "id":  "patch/text/ui/111000551.txt",
+        "de":  "Doppelte Karten über dem Limit in\nBP oder Shop-Punkte umwandeln."
+    },
+    {
+        "id":  "patch/text/ui/111000552.txt",
+        "de":  "Umwandeln"
+    },
+    {
+        "id":  "patch/text/ui/111000553.txt",
+        "de":  "Umwandeln"
+    },
+    {
+        "id":  "patch/text/ui/111000554.txt",
+        "de":  "Alles in BP"
+    },
+    {
+        "id":  "patch/text/ui/111000555.txt",
+        "de":  "Alles Shop-Pkt."
+    },
+    {
+        "id":  "patch/text/ui/111000556.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000557.txt",
+        "de":  "Umwandeln"
+    },
+    {
+        "id":  "patch/text/ui/111000558.txt",
+        "de":  "Fertig!"
+    },
+    {
+        "id":  "patch/text/ui/111000559.txt",
+        "de":  "Doppelte Karten über dem Limit"
+    },
+    {
+        "id":  "patch/text/ui/111000560.txt",
+        "de":  "Immer nachfragen"
+    },
+    {
+        "id":  "patch/text/ui/111000561.txt",
+        "de":  "In BP umwandeln"
+    },
+    {
+        "id":  "patch/text/ui/111000562.txt",
+        "de":  "In Shop-Punkte umwandeln"
+    },
+    {
+        "id":  "patch/text/ui/111000563.txt",
+        "de":  "Deine Wahl kannst du in den Einstellungen speichern."
+    },
+    {
+        "id":  "patch/text/ui/111000601.txt",
+        "de":  "News"
+    },
+    {
+        "id":  "patch/text/ui/111000602.txt",
+        "de":  "Credits"
+    },
+    {
+        "id":  "patch/text/ui/111000603.txt",
+        "de":  "Optionen"
+    },
+    {
+        "id":  "patch/text/ui/111000604.txt",
+        "de":  "Anfragen"
+    },
+    {
+        "id":  "patch/text/ui/111000605.txt",
+        "de":  "Rechtliches"
+    },
+    {
+        "id":  "patch/text/ui/111000606.txt",
+        "de":  "Datentransfer"
+    },
+    {
+        "id":  "patch/text/ui/111000608.txt",
+        "de":  "BGM"
+    },
+    {
+        "id":  "patch/text/ui/111000609.txt",
+        "de":  "SE"
+    },
+    {
+        "id":  "patch/text/ui/111000610.txt",
+        "de":  "Event-Hinweise"
+    },
+    {
+        "id":  "patch/text/ui/111000611.txt",
+        "de":  "Supportseite öffnen?"
+    },
+    {
+        "id":  "patch/text/ui/111000612.txt",
+        "de":  "Nutzungsbed."
+    },
+    {
+        "id":  "patch/text/ui/111000614.txt",
+        "de":  "Registrierungsseite öffnen?"
+    },
+    {
+        "id":  "patch/text/ui/111000615.txt",
+        "de":  "News"
+    },
+    {
+        "id":  "patch/text/ui/111000819.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000902.txt",
+        "de":  "Dein Name wird in Union Cross und Dark Road verwendet."
+    },
+    {
+        "id":  "patch/text/ui/111000903.txt",
+        "de":  "Sonderzeichen werden im Spiel nicht korrekt angezeigt."
+    },
+    {
+        "id":  "patch/text/ui/111000904.txt",
+        "de":  "Bitte gib deinen Namen ein."
+    },
+    {
+        "id":  "patch/text/ui/111001001.txt",
+        "de":  "Max. %d Zeichen"
+    },
+    {
+        "id":  "patch/text/ui/111001002.txt",
+        "de":  "Anmeldung fehlgeschlagen."
+    },
+    {
+        "id":  "patch/text/ui/111001101.txt",
+        "de":  "KINGDOM HEARTS Dark Road kann mit\ndiesem Konto nicht gespielt werden."
+    },
+    {
+        "id":  "patch/text/ui/111001201.txt",
+        "de":  "(Ca. %.2f KB)"
+    },
+    {
+        "id":  "patch/text/ui/111001202.txt",
+        "de":  "(Ca. %.2f MB)"
+    },
+    {
+        "id":  "patch/text/ui/111001203.txt",
+        "de":  "(Ca. %.2f GB)"
+    },
+    {
+        "id":  "patch/text/ui/111001204.txt",
+        "de":  "Tippe auf „Download“, um das Spiel herunterzuladen."
+    },
+    {
+        "id":  "patch/text/ui/111001205.txt",
+        "de":  "Wir empfehlen den Download per WLAN\nmit stabiler Verbindung."
+    },
+    {
+        "id":  "patch/text/ui/111001206.txt",
+        "de":  "Download (%d/%d) ... %.1f%%"
+    },
+    {
+        "id":  "patch/text/ui/111001207.txt",
+        "de":  "Fertig"
+    },
+    {
+        "id":  "patch/text/ui/111001208.txt",
+        "de":  "Download ... %.1f%%"
+    },
+    {
+        "id":  "patch/text/ui/111001209.txt",
+        "de":  "Sonderzeichen werden im Spiel nicht korrekt angezeigt."
+    },
+    {
+        "id":  "patch/text/ui/111001210.txt",
+        "de":  "Verarbeitung ... %.1f%%"
+    },
+    {
+        "id":  "patch/text/ui/111001301.txt",
+        "de":  "Tippe auf „Download“, um die Dark-Road-\nRessourcen zu löschen und neu zu laden."
+    },
+    {
+        "id":  "patch/text/ui/111001302.txt",
+        "de":  "Tippe auf „Download“, um die Union-Cross-\nRessourcen zu löschen und neu zu laden."
+    },
+    {
+        "id":  "patch/text/ui/111001303.txt",
+        "de":  "Das Spiel startet nach dem\nDownload automatisch."
+    },
+    {
+        "id":  "patch/text/ui/111001401.txt",
+        "de":  "Du wurdest wegen Inaktivität abgemeldet.\nDu kehrst zum Titelbildschirm zurück."
+    },
+    {
+        "id":  "patch/text/ui/111001402.txt",
+        "de":  "Das Datum hat sich geändert.\nDu kehrst zum Titelbildschirm zurück."
+    },
+    {
+        "id":  "patch/text/ui/111001501.txt",
+        "de":  "Wartung"
+    },
+    {
+        "id":  "patch/text/ui/111001601.txt",
+        "de":  "Eine neue Version ist verfügbar.\nBitte aktualisiere die App."
+    },
+    {
+        "id":  "patch/text/ui/111001602.txt",
+        "de":  "Aktualisieren"
+    },
+    {
+        "id":  "patch/text/ui/111001603.txt",
+        "de":  "Die Spieldaten wurden aktualisiert.\nDu kehrst zum Titelbildschirm zurück."
+    },
+    {
+        "id":  "patch/text/ui/111001604.txt",
+        "de":  "Download"
+    },
+    {
+        "id":  "patch/text/ui/111001605.txt",
+        "de":  "App-Update"
+    },
+    {
+        "id":  "patch/text/ui/111001701.txt",
+        "de":  "Ein Verbindungsfehler ist aufgetreten.\n\nBitte prüfe deine Netzwerkverbindung\nund versuche es erneut."
+    },
+    {
+        "id":  "patch/text/ui/111001702.txt",
+        "de":  "Ein Serverfehler ist aufgetreten."
+    },
+    {
+        "id":  "patch/text/ui/111001703.txt",
+        "de":  "Suche einen Ort mit stabiler Verbindung\nund versuche es erneut."
+    },
+    {
+        "id":  "patch/text/ui/111001704.txt",
+        "de":  "Wiederholen"
+    },
+    {
+        "id":  "patch/text/ui/111001705.txt",
+        "de":  "Suche einen Ort mit stabiler Verbindung\nund versuche es erneut. Neu verbinden?"
+    },
+    {
+        "id":  "patch/text/ui/111001706.txt",
+        "de":  "Fehlercode: %s"
+    },
+    {
+        "id":  "patch/text/ui/111001707.txt",
+        "de":  "Bitte starte die App an einem Ort\nmit stabiler Verbindung neu."
+    },
+    {
+        "id":  "patch/text/ui/111001708.txt",
+        "de":  "Bitte prüfe deine Verbindung."
+    },
+    {
+        "id":  "patch/text/ui/111001709.txt",
+        "de":  "Speicherfehler. Bitte prüfe den freien\nSpeicher deines Geräts."
+    },
+    {
+        "id":  "patch/text/ui/111001710.txt",
+        "de":  "Fehler in den Stammdaten."
+    },
+    {
+        "id":  "patch/text/ui/111001801.txt",
+        "de":  "Wähle eine Option zur Registrierung und Datenübertragung."
+    },
+    {
+        "id":  "patch/text/ui/111001802.txt",
+        "de":  "Daten sind auf diesem Konto gesichert.\nKonto entfernen?"
+    },
+    {
+        "id":  "patch/text/ui/111001803.txt",
+        "de":  "Daten sind auf einem Apple-Konto gesichert.\nKonto entfernen?"
+    },
+    {
+        "id":  "patch/text/ui/111001804.txt",
+        "de":  "Konto entfernt.\n\nUm Spieldaten zu sichern,\nregistriere bitte ein Konto."
+    },
+    {
+        "id":  "patch/text/ui/111001805.txt",
+        "de":  "Sicherung abgeschlossen.\n\nDie Daten können nun auf ein\nanderes Gerät übertragen werden."
+    },
+    {
+        "id":  "patch/text/ui/111001806.txt",
+        "de":  "Dieses Konto wird bereits verwendet.\nBitte registriere ein anderes Konto."
+    },
+    {
+        "id":  "patch/text/ui/111001807.txt",
+        "de":  "Nutze bitte ein Facebook-Konto, um Daten auf ein Gerät\nmit iOS 12 oder älter bzw. eine andere Plattform zu übertragen."
+    },
+    {
+        "id":  "patch/text/ui/111001808.txt",
+        "de":  "Nutze bitte ein Facebook-Konto, um Daten auf ein Gerät\nmit iOS 12 oder älter bzw. eine andere Plattform zu übertragen."
+    },
+    {
+        "id":  "patch/text/ui/111001901.txt",
+        "de":  "Optionen"
+    },
+    {
+        "id":  "patch/text/ui/111001902.txt",
+        "de":  "Tippen"
+    },
+    {
+        "id":  "patch/text/ui/111001903.txt",
+        "de":  "Wischen"
+    },
+    {
+        "id":  "patch/text/ui/111001904.txt",
+        "de":  "Talisman-Auto"
+    },
+    {
+        "id":  "patch/text/ui/111001905.txt",
+        "de":  "Kampf abbrechen und zum\nHome-Bildschirm zurückkehren?\n\nErhaltene BP gehen nicht verloren."
+    },
+    {
+        "id":  "patch/text/ui/111001906.txt",
+        "de":  "Event abbrechen und zum\nHome-Bildschirm zurückkehren?"
+    },
+    {
+        "id":  "patch/text/ui/111001907.txt",
+        "de":  "Quest abbrechen und zum\nHome-Bildschirm zurückkehren?\n\n(Alles Verdiente geht verloren.)"
+    },
+    {
+        "id":  "patch/text/ui/111001908.txt",
+        "de":  "Einen Talisman nutzen und weiterkämpfen?\n\nTippe auf „Abbrechen“, um zum Home-Bildschirm zurückzukehren."
+    },
+    {
+        "id":  "patch/text/ui/111001909.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "patch/text/ui/111001910.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111001911.txt",
+        "de":  "Talisman-Auto"
+    },
+    {
+        "id":  "patch/text/ui/111001912.txt",
+        "de":  "Belohnungen"
+    },
+    {
+        "id":  "patch/text/ui/111001913.txt",
+        "de":  "Gut gemacht!"
+    },
+    {
+        "id":  "patch/text/ui/111001914.txt",
+        "de":  "Besiegte Gegner"
+    },
+    {
+        "id":  "patch/text/ui/111001915.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111001916.txt",
+        "de":  "Erhaltene BP"
+    },
+    {
+        "id":  "patch/text/ui/111001917.txt",
+        "de":  ""
+    }
+]

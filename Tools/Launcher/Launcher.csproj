@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>KH DarkRoad</AssemblyName>
+    <RootNamespace>KhLauncher</RootNamespace>
+    <ApplicationIcon Condition="Exists('app.ico')">app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+  <!-- banner.jpg / app.ico are game artwork and not part of the repository; the launcher works without them -->
+  <ItemGroup Condition="Exists('banner.jpg')">
+    <EmbeddedResource Include="banner.jpg" LogicalName="KhLauncher.banner.jpg" />
+  </ItemGroup>
+</Project>

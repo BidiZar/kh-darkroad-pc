@@ -1,0 +1,762 @@
+[
+    {
+        "id":  "patch/text/ui/111001918.txt",
+        "de":  "Kartenwahl"
+    },
+    {
+        "id":  "patch/text/ui/111001919.txt",
+        "de":  "%s freigeschaltet!"
+    },
+    {
+        "id":  "patch/text/ui/111001920.txt",
+        "de":  "Während des Tutorials kannst du ohne\nTalismane fortfahren."
+    },
+    {
+        "id":  "patch/text/ui/111001921.txt",
+        "de":  "Besitz:"
+    },
+    {
+        "id":  "patch/text/ui/111001922.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111001923.txt",
+        "de":  "Xehanort"
+    },
+    {
+        "id":  "patch/text/ui/111001924.txt",
+        "de":  "Gegner"
+    },
+    {
+        "id":  "patch/text/ui/111001925.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111002001.txt",
+        "de":  "Du hast BP erhalten!\nTippe in Dark Road auf den BP-Button, um sie abzuholen."
+    },
+    {
+        "id":  "patch/text/ui/111002101.txt",
+        "de":  "Der Film wurde pausiert.\nTippe auf OK, um fortzufahren."
+    },
+    {
+        "id":  "patch/text/ui/111002201.txt",
+        "de":  "Anfragen"
+    },
+    {
+        "id":  "patch/text/ui/111002202.txt",
+        "de":  "Supportseite öffnen?"
+    },
+    {
+        "id":  "patch/text/ui/111002203.txt",
+        "de":  "Anfragen"
+    },
+    {
+        "id":  "patch/text/ui/111010101.txt",
+        "de":  "Herstellen"
+    },
+    {
+        "id":  "patch/text/ui/111010103.txt",
+        "de":  "Sortieren"
+    },
+    {
+        "id":  "patch/text/ui/111010104.txt",
+        "de":  "Materialien"
+    },
+    {
+        "id":  "patch/text/ui/111010105.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "patch/text/ui/111010106.txt",
+        "de":  "Effekte"
+    },
+    {
+        "id":  "patch/text/ui/111010107.txt",
+        "de":  "Materialien"
+    },
+    {
+        "id":  "patch/text/ui/111010108.txt",
+        "de":  "Zu wenig BP"
+    },
+    {
+        "id":  "patch/text/ui/111010109.txt",
+        "de":  "Zu wenig Mat."
+    },
+    {
+        "id":  "patch/text/ui/111010110.txt",
+        "de":  "Ausgerüstet: %d"
+    },
+    {
+        "id":  "patch/text/ui/111010111.txt",
+        "de":  "Herstellen"
+    },
+    {
+        "id":  "patch/text/ui/111010112.txt",
+        "de":  "Kosten"
+    },
+    {
+        "id":  "patch/text/ui/111010113.txt",
+        "de":  "Effekte"
+    },
+    {
+        "id":  "patch/text/ui/111010114.txt",
+        "de":  "Materialien"
+    },
+    {
+        "id":  "patch/text/ui/111010115.txt",
+        "de":  "Zu wenig BP"
+    },
+    {
+        "id":  "patch/text/ui/111010116.txt",
+        "de":  "Zu wenig Mat."
+    },
+    {
+        "id":  "patch/text/ui/111010117.txt",
+        "de":  "Ausgerüstet: %d"
+    },
+    {
+        "id":  "patch/text/ui/111010118.txt",
+        "de":  "Herstellen"
+    },
+    {
+        "id":  "patch/text/ui/111010119.txt",
+        "de":  "Effekte"
+    },
+    {
+        "id":  "patch/text/ui/111010120.txt",
+        "de":  "Materialien"
+    },
+    {
+        "id":  "patch/text/ui/111010121.txt",
+        "de":  "Kosten"
+    },
+    {
+        "id":  "patch/text/ui/111010122.txt",
+        "de":  "Item mit BP und Materialien herstellen?"
+    },
+    {
+        "id":  "patch/text/ui/111010124.txt",
+        "de":  "Keine Materialien verfügbar."
+    },
+    {
+        "id":  "patch/text/ui/111010151.txt",
+        "de":  "Accessoires"
+    },
+    {
+        "id":  "patch/text/ui/111010153.txt",
+        "de":  "HP"
+    },
+    {
+        "id":  "patch/text/ui/111010154.txt",
+        "de":  "Stärke"
+    },
+    {
+        "id":  "patch/text/ui/111010155.txt",
+        "de":  "Abwehr"
+    },
+    {
+        "id":  "patch/text/ui/111010156.txt",
+        "de":  "Magie"
+    },
+    {
+        "id":  "patch/text/ui/111010157.txt",
+        "de":  "Mag.-Abw."
+    },
+    {
+        "id":  "patch/text/ui/111010158.txt",
+        "de":  "Giftresistenz"
+    },
+    {
+        "id":  "patch/text/ui/111010159.txt",
+        "de":  "Schlaf-Res."
+    },
+    {
+        "id":  "patch/text/ui/111010160.txt",
+        "de":  "Lähmungsresistenz"
+    },
+    {
+        "id":  "patch/text/ui/111010161.txt",
+        "de":  "BP"
+    },
+    {
+        "id":  "patch/text/ui/111010162.txt",
+        "de":  "Bonus-Boost"
+    },
+    {
+        "id":  "patch/text/ui/111010163.txt",
+        "de":  "Phys. Hilfe"
+    },
+    {
+        "id":  "patch/text/ui/111010164.txt",
+        "de":  "Elementresistenz"
+    },
+    {
+        "id":  "patch/text/ui/111010165.txt",
+        "de":  "Mag. Hilfe"
+    },
+    {
+        "id":  "patch/text/ui/111010166.txt",
+        "de":  "Ausgerüstet"
+    },
+    {
+        "id":  "patch/text/ui/111010168.txt",
+        "de":  "Accessoire-Plätze freigeschaltet!"
+    },
+    {
+        "id":  "patch/text/ui/111010169.txt",
+        "de":  "Ausgerüstet"
+    },
+    {
+        "id":  "patch/text/ui/111010170.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111010171.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111010172.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111010173.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111010174.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111010175.txt",
+        "de":  "Stärke %s"
+    },
+    {
+        "id":  "patch/text/ui/111010176.txt",
+        "de":  "Abwehr %s"
+    },
+    {
+        "id":  "patch/text/ui/111010177.txt",
+        "de":  "Magie %s"
+    },
+    {
+        "id":  "patch/text/ui/111010178.txt",
+        "de":  "Mag.-Abw. %s"
+    },
+    {
+        "id":  "patch/text/ui/111010179.txt",
+        "de":  "Giftresistenz %s"
+    },
+    {
+        "id":  "patch/text/ui/111010180.txt",
+        "de":  "Schlafresistenz %s"
+    },
+    {
+        "id":  "patch/text/ui/111010181.txt",
+        "de":  "Lähmungsresistenz %s"
+    },
+    {
+        "id":  "patch/text/ui/111010182.txt",
+        "de":  "BP %s"
+    },
+    {
+        "id":  "patch/text/ui/111010183.txt",
+        "de":  "Bonus-Boost %s"
+    },
+    {
+        "id":  "patch/text/ui/111010184.txt",
+        "de":  "Phys. Hilfe %s"
+    },
+    {
+        "id":  "patch/text/ui/111010185.txt",
+        "de":  "Elementresistenz %s"
+    },
+    {
+        "id":  "patch/text/ui/111010186.txt",
+        "de":  "Mag. Hilfe %s"
+    },
+    {
+        "id":  "patch/text/ui/111010187.txt",
+        "de":  "HP %s"
+    },
+    {
+        "id":  "patch/text/ui/111010188.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111010201.txt",
+        "de":  "Neueste"
+    },
+    {
+        "id":  "patch/text/ui/111010202.txt",
+        "de":  "Effekte"
+    },
+    {
+        "id":  "patch/text/ui/111010203.txt",
+        "de":  "Herstellbar"
+    },
+    {
+        "id":  "patch/text/ui/111010204.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "patch/text/ui/111010205.txt",
+        "de":  "Seltenheit"
+    },
+    {
+        "id":  "patch/text/ui/111010206.txt",
+        "de":  "Effekt %"
+    },
+    {
+        "id":  "patch/text/ui/111010221.txt",
+        "de":  "HP"
+    },
+    {
+        "id":  "patch/text/ui/111010222.txt",
+        "de":  "Stärke"
+    },
+    {
+        "id":  "patch/text/ui/111010223.txt",
+        "de":  "Abwehr"
+    },
+    {
+        "id":  "patch/text/ui/111010224.txt",
+        "de":  "Magie"
+    },
+    {
+        "id":  "patch/text/ui/111010225.txt",
+        "de":  "Mag.-Abw."
+    },
+    {
+        "id":  "patch/text/ui/111010226.txt",
+        "de":  "Giftresistenz"
+    },
+    {
+        "id":  "patch/text/ui/111010227.txt",
+        "de":  "Schlaf-Res."
+    },
+    {
+        "id":  "patch/text/ui/111010228.txt",
+        "de":  "Lähmungsresistenz"
+    },
+    {
+        "id":  "patch/text/ui/111010229.txt",
+        "de":  "BP"
+    },
+    {
+        "id":  "patch/text/ui/111010230.txt",
+        "de":  "Bonus-Boost"
+    },
+    {
+        "id":  "patch/text/ui/111010231.txt",
+        "de":  "Phys. Hilfe"
+    },
+    {
+        "id":  "patch/text/ui/111010232.txt",
+        "de":  "Mag. Hilfe"
+    },
+    {
+        "id":  "patch/text/ui/111010233.txt",
+        "de":  "Elementresistenz"
+    },
+    {
+        "id":  "patch/text/ui/111010234.txt",
+        "de":  "Mag.-Abw."
+    },
+    {
+        "id":  "patch/text/ui/111010301.txt",
+        "de":  "Union-Cross-BP"
+    },
+    {
+        "id":  "patch/text/ui/111010321.txt",
+        "de":  "Keine Material-ID."
+    },
+    {
+        "id":  "patch/text/ui/111010331.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111010351.txt",
+        "de":  "RANG"
+    },
+    {
+        "id":  "patch/text/ui/111010352.txt",
+        "de":  "SPEZIAL"
+    },
+    {
+        "id":  "patch/text/ui/111010353.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020201.txt",
+        "de":  "Neue Welt freigeschaltet!"
+    },
+    {
+        "id":  "patch/text/ui/111020202.txt",
+        "de":  "Endet in %s"
+    },
+    {
+        "id":  "patch/text/ui/111020203.txt",
+        "de":  "Ziel: ${1:%s}"
+    },
+    {
+        "id":  "patch/text/ui/111020204.txt",
+        "de":  "Aktuell: ${1:%s}"
+    },
+    {
+        "id":  "patch/text/ui/111020205.txt",
+        "de":  "Etage %d/%d"
+    },
+    {
+        "id":  "patch/text/ui/111020206.txt",
+        "de":  "Belohnungen"
+    },
+    {
+        "id":  "patch/text/ui/111020207.txt",
+        "de":  "Rangliste"
+    },
+    {
+        "id":  "patch/text/ui/111020208.txt",
+        "de":  "Turm-\nbelohnungen"
+    },
+    {
+        "id":  "patch/text/ui/111020209.txt",
+        "de":  "Start"
+    },
+    {
+        "id":  "patch/text/ui/111020210.txt",
+        "de":  "Etage %d"
+    },
+    {
+        "id":  "patch/text/ui/111020211.txt",
+        "de":  "Diese Quest ist nicht verfügbar."
+    },
+    {
+        "id":  "patch/text/ui/111020212.txt",
+        "de":  "Ziel: ---"
+    },
+    {
+        "id":  "patch/text/ui/111020214.txt",
+        "de":  "Nächster Rang: Etage %d"
+    },
+    {
+        "id":  "patch/text/ui/111020215.txt",
+        "de":  "Etage"
+    },
+    {
+        "id":  "patch/text/ui/111020216.txt",
+        "de":  "Aktuell:"
+    },
+    {
+        "id":  "patch/text/ui/111020217.txt",
+        "de":  "Ziel:"
+    },
+    {
+        "id":  "patch/text/ui/111020218.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020219.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020220.txt",
+        "de":  "Ziel:"
+    },
+    {
+        "id":  "patch/text/ui/111020221.txt",
+        "de":  "Turmbelohnungen"
+    },
+    {
+        "id":  "patch/text/ui/111020222.txt",
+        "de":  "Zurück nach oben"
+    },
+    {
+        "id":  "patch/text/ui/111020223.txt",
+        "de":  "Abgeschlossen"
+    },
+    {
+        "id":  "patch/text/ui/111020224.txt",
+        "de":  "Etage %d"
+    },
+    {
+        "id":  "patch/text/ui/111020225.txt",
+        "de":  "Belohnungen"
+    },
+    {
+        "id":  "patch/text/ui/111020241.txt",
+        "de":  "Rangliste"
+    },
+    {
+        "id":  "patch/text/ui/111020242.txt",
+        "de":  "Etage %d/%d"
+    },
+    {
+        "id":  "patch/text/ui/111020243.txt",
+        "de":  "Ich"
+    },
+    {
+        "id":  "patch/text/ui/111020244.txt",
+        "de":  "Top 10"
+    },
+    {
+        "id":  "patch/text/ui/111020245.txt",
+        "de":  "Grenzrang"
+    },
+    {
+        "id":  "patch/text/ui/111020246.txt",
+        "de":  "Spielerinfo"
+    },
+    {
+        "id":  "patch/text/ui/111020247.txt",
+        "de":  "Vor ${1:%d :#Tag:#Tagen}"
+    },
+    {
+        "id":  "patch/text/ui/111020248.txt",
+        "de":  "Vor ${1:%d :#Stunde:#Stunden}"
+    },
+    {
+        "id":  "patch/text/ui/111020249.txt",
+        "de":  "Vor ${1:%d :#Minute:#Minuten}"
+    },
+    {
+        "id":  "patch/text/ui/111020250.txt",
+        "de":  "Ranglisten-Lohn"
+    },
+    {
+        "id":  "patch/text/ui/111020251.txt",
+        "de":  "Spielerinfo"
+    },
+    {
+        "id":  "patch/text/ui/111020252.txt",
+        "de":  "Ranglisten-Lohn"
+    },
+    {
+        "id":  "patch/text/ui/111020253.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020254.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020255.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020256.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020257.txt",
+        "de":  "Ergebnis"
+    },
+    {
+        "id":  "patch/text/ui/111020258.txt",
+        "de":  "Dein Rang"
+    },
+    {
+        "id":  "patch/text/ui/111020259.txt",
+        "de":  "Du hast nicht an der Rangliste teilgenommen."
+    },
+    {
+        "id":  "patch/text/ui/111020260.txt",
+        "de":  "Die Ranglisten sind noch nicht einsehbar."
+    },
+    {
+        "id":  "patch/text/ui/111020261.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020301.txt",
+        "de":  "Rang F"
+    },
+    {
+        "id":  "patch/text/ui/111020302.txt",
+        "de":  "Rang E"
+    },
+    {
+        "id":  "patch/text/ui/111020303.txt",
+        "de":  "Rang D"
+    },
+    {
+        "id":  "patch/text/ui/111020304.txt",
+        "de":  "Rang C"
+    },
+    {
+        "id":  "patch/text/ui/111020305.txt",
+        "de":  "Rang B"
+    },
+    {
+        "id":  "patch/text/ui/111020306.txt",
+        "de":  "Rang A"
+    },
+    {
+        "id":  "patch/text/ui/111020307.txt",
+        "de":  "Rang A+"
+    },
+    {
+        "id":  "patch/text/ui/111020308.txt",
+        "de":  "Rang A++"
+    },
+    {
+        "id":  "patch/text/ui/111020309.txt",
+        "de":  "Rang A+++"
+    },
+    {
+        "id":  "patch/text/ui/111020401.txt",
+        "de":  "Ranglisten-Log"
+    },
+    {
+        "id":  "patch/text/ui/111020402.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020403.txt",
+        "de":  "Turm der Prüfungen"
+    },
+    {
+        "id":  "patch/text/ui/111020501.txt",
+        "de":  "Allgemein"
+    },
+    {
+        "id":  "patch/text/ui/111020502.txt",
+        "de":  "Je Funktion"
+    },
+    {
+        "id":  "patch/text/ui/111020503.txt",
+        "de":  "Schoner"
+    },
+    {
+        "id":  "patch/text/ui/111020505.txt",
+        "de":  "Heilung priorisieren"
+    },
+    {
+        "id":  "patch/text/ui/111020508.txt",
+        "de":  "HP"
+    },
+    {
+        "id":  "patch/text/ui/111020509.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020510.txt",
+        "de":  "% oder weniger"
+    },
+    {
+        "id":  "patch/text/ui/111020511.txt",
+        "de":  "Nicht festgelegt"
+    },
+    {
+        "id":  "patch/text/ui/111020512.txt",
+        "de":  "Immer"
+    },
+    {
+        "id":  "patch/text/ui/111020601.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020611.txt",
+        "de":  "Aktuelles Gebiet\nEtage %d (%s)"
+    },
+    {
+        "id":  "patch/text/ui/111020613.txt",
+        "de":  "Kampf abbrechen?"
+    },
+    {
+        "id":  "patch/text/ui/111020614.txt",
+        "de":  "Ergebnis"
+    },
+    {
+        "id":  "patch/text/ui/111020615.txt",
+        "de":  "GLÜCKWUNSCH!"
+    },
+    {
+        "id":  "patch/text/ui/111020616.txt",
+        "de":  "Höchste erreichte Etage"
+    },
+    {
+        "id":  "patch/text/ui/111020617.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020618.txt",
+        "de":  "Alle Etagen geschafft!"
+    },
+    {
+        "id":  "patch/text/ui/111020619.txt",
+        "de":  "Belohnung für Etage %d"
+    },
+    {
+        "id":  "patch/text/ui/111020631.txt",
+        "de":  "Rang F"
+    },
+    {
+        "id":  "patch/text/ui/111020632.txt",
+        "de":  "Rang E"
+    },
+    {
+        "id":  "patch/text/ui/111020633.txt",
+        "de":  "Rang D"
+    },
+    {
+        "id":  "patch/text/ui/111020634.txt",
+        "de":  "Rang C"
+    },
+    {
+        "id":  "patch/text/ui/111020635.txt",
+        "de":  "Rang B"
+    },
+    {
+        "id":  "patch/text/ui/111020636.txt",
+        "de":  "Rang A"
+    },
+    {
+        "id":  "patch/text/ui/111020637.txt",
+        "de":  "Rang A+"
+    },
+    {
+        "id":  "patch/text/ui/111020638.txt",
+        "de":  "Rang A++"
+    },
+    {
+        "id":  "patch/text/ui/111020639.txt",
+        "de":  "Rang A+++"
+    },
+    {
+        "id":  "patch/text/ui/111020701.txt",
+        "de":  "Juwelen kaufen"
+    },
+    {
+        "id":  "patch/text/ui/111020801.txt",
+        "de":  "Anzahl"
+    },
+    {
+        "id":  "patch/text/ui/111020802.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020803.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111020804.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111030101.txt",
+        "de":  "Du hast nicht genug Juwelen."
+    },
+    {
+        "id":  "patch/text/ui/111030401.txt",
+        "de":  "Film überspringen."
+    },
+    {
+        "id":  "patch/text/ui/111050201.txt",
+        "de":  "Gruppe bearbeiten."
+    },
+    {
+        "id":  "patch/text/ui/111050202.txt",
+        "de":  ""
+    }
+]

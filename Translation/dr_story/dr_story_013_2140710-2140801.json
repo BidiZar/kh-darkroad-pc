@@ -1,0 +1,906 @@
+[
+    {
+        "id":  "main/text/drama/214071004.txt",
+        "de":  "Was ist los?"
+    },
+    {
+        "id":  "main/text/drama/214071007.txt",
+        "de":  "Halt!"
+    },
+    {
+        "id":  "main/text/drama/214071012.txt",
+        "de":  "Ich ..."
+    },
+    {
+        "id":  "main/text/drama/214071037.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/214071041.txt",
+        "de":  "Nein ..."
+    },
+    {
+        "id":  "patch/text/drama/214071001.txt",
+        "de":  "Jetzt, Xehanort! Treib die Dunkelheit aus!"
+    },
+    {
+        "id":  "patch/text/drama/214071002.txt",
+        "de":  "Warte! Wir können ihn noch retten!"
+    },
+    {
+        "id":  "patch/text/drama/214071003.txt",
+        "de":  "Xehanort, nicht ..."
+    },
+    {
+        "id":  "patch/text/drama/214071005.txt",
+        "de":  "Xehanort, steck das weg."
+    },
+    {
+        "id":  "patch/text/drama/214071006.txt",
+        "de":  "Baldr ..."
+    },
+    {
+        "id":  "patch/text/drama/214071008.txt",
+        "de":  "Ihr haltet mich für die wahre Dunkelheit,\naber ihr irrt euch."
+    },
+    {
+        "id":  "patch/text/drama/214071009.txt",
+        "de":  "Dann beweise es."
+    },
+    {
+        "id":  "patch/text/drama/214071010.txt",
+        "de":  "Herzen werden nicht nur von Licht oder Dunkelheit beherrscht; so einfach ist das nicht."
+    },
+    {
+        "id":  "patch/text/drama/214071011.txt",
+        "de":  "Nimm zum Beispiel dich. Was beherrscht\ndein Herz?"
+    },
+    {
+        "id":  "patch/text/drama/214071013.txt",
+        "de":  "Kannst du schwören, dass dein Herz nicht von einem Hauch Schatten befleckt ist?"
+    },
+    {
+        "id":  "patch/text/drama/214071014.txt",
+        "de":  "Dass du wie das Licht bist, strahlend hell, stets an unserer Seite?"
+    },
+    {
+        "id":  "patch/text/drama/214071015.txt",
+        "de":  "Glaubst du wirklich, dass du\nwie sie bist?"
+    },
+    {
+        "id":  "patch/text/drama/214071016.txt",
+        "de":  "Wir sind gleich, Xehanort."
+    },
+    {
+        "id":  "patch/text/drama/214071017.txt",
+        "de":  "Du und ich, wir stehen nur beim Licht, um Schatten zu werfen und Dunkelheit zu erzeugen; du bei Eraqus, ich bei meiner Schwester."
+    },
+    {
+        "id":  "patch/text/drama/214071018.txt",
+        "de":  "Und wenn dieses Licht verschwindet,\nverlieren wir unseren Sinn und werden\nvon der Leere verschlungen."
+    },
+    {
+        "id":  "patch/text/drama/214071019.txt",
+        "de":  "Du weißt nicht, wovon du redest."
+    },
+    {
+        "id":  "patch/text/drama/214071020.txt",
+        "de":  "Glaub, was du willst, aber ich bin nicht die uralte Dunkelheit, die du vermutest."
+    },
+    {
+        "id":  "patch/text/drama/214071021.txt",
+        "de":  "Ich bin das Unbekannte – das, was ihr\nfürchtet –, und diese Furcht hat mir\nGestalt und Form gegeben."
+    },
+    {
+        "id":  "patch/text/drama/214071022.txt",
+        "de":  "Ich bin der Schrecken in euren Köpfen,"
+    },
+    {
+        "id":  "patch/text/drama/214071023.txt",
+        "de":  "der Schatten, der in den vergessenen Winkeln eurer Herzen lauert."
+    },
+    {
+        "id":  "patch/text/drama/214071024.txt",
+        "de":  "Du bist aus Baldrs Herz entstanden?"
+    },
+    {
+        "id":  "patch/text/drama/214071025.txt",
+        "de":  "Aus euer aller Herzen."
+    },
+    {
+        "id":  "patch/text/drama/214071026.txt",
+        "de":  "Baldr war besonders empfänglich für\ndie Herzen anderer,"
+    },
+    {
+        "id":  "patch/text/drama/214071027.txt",
+        "de":  "so wie du, Xehanort."
+    },
+    {
+        "id":  "patch/text/drama/214071028.txt",
+        "de":  "Und kaum ein Gefühl ist mächtiger als Feindseligkeit."
+    },
+    {
+        "id":  "patch/text/drama/214071029.txt",
+        "de":  "Als Baldr die Dunkelheit in euch spürte –\nDunkelheit, geboren aus eurer uner-\nschütterlichen Hingabe an das Licht –,"
+    },
+    {
+        "id":  "patch/text/drama/214071030.txt",
+        "de":  "wuchs sie und wuchs, bis sie zu seiner eigenen wurde."
+    },
+    {
+        "id":  "patch/text/drama/214071031.txt",
+        "de":  "Und jetzt, da das Licht über uns wacht\nund du mir gegenüberstehst, sieht er,\nwas in der Tiefe deines Herzens verborgen ist."
+    },
+    {
+        "id":  "patch/text/drama/214071032.txt",
+        "de":  "Die Dunkelheit wuchs und\nwurde zu seiner eigenen ..."
+    },
+    {
+        "id":  "patch/text/drama/214071033.txt",
+        "de":  "So sind wir alle – auch die wahre Dunkelheit –\nüber viele Jahre an Stärke und Zahl\ngewachsen."
+    },
+    {
+        "id":  "patch/text/drama/214071034.txt",
+        "de":  "Nichts davon spielt eine Rolle. Es\nendet, wenn ich dich besiege."
+    },
+    {
+        "id":  "patch/text/drama/214071035.txt",
+        "de":  "Aber das kannst du nicht, und genau das hat\nüberhaupt erst zu all diesen Opfern geführt!"
+    },
+    {
+        "id":  "patch/text/drama/214071036.txt",
+        "de":  "Dieser Zorn ... Halte daran fest."
+    },
+    {
+        "id":  "patch/text/drama/214071038.txt",
+        "de":  "Bleib stark, Baldr."
+    },
+    {
+        "id":  "patch/text/drama/214071039.txt",
+        "de":  "Hödur ... bist du das?"
+    },
+    {
+        "id":  "patch/text/drama/214071040.txt",
+        "de":  "Baldr, es tut mir leid. Ich\nwollte dir nicht so viel\nSchmerz bereiten."
+    },
+    {
+        "id":  "patch/text/drama/214071042.txt",
+        "de":  "Es ist nicht deine Schuld."
+    },
+    {
+        "id":  "patch/text/drama/214071043.txt",
+        "de":  "Ich habe beschlossen, dir\nzu folgen, und deshalb\nhast du –"
+    },
+    {
+        "id":  "patch/text/drama/214071044.txt",
+        "de":  "Baldr, schon gut. Ich hätte es nicht anders gemacht."
+    },
+    {
+        "id":  "patch/text/drama/214071045.txt",
+        "de":  "Hör mir zu – ich habe mir Xehanorts\nHerz für diese Chance geliehen, weil ich\nmir Sorgen um dich gemacht habe."
+    },
+    {
+        "id":  "patch/text/drama/214071046.txt",
+        "de":  "Weil ich dir sagen wollte, dass die\nWelt gar nicht so schlecht ist."
+    },
+    {
+        "id":  "patch/text/drama/214071047.txt",
+        "de":  "Darum geht es nicht, Hödur. Ich hatte Angst."
+    },
+    {
+        "id":  "patch/text/drama/214071101.txt",
+        "de":  "Schon als ich klein war, konnte ich spüren, was in den Herzen der Menschen ist ..."
+    },
+    {
+        "id":  "patch/text/drama/214071102.txt",
+        "de":  "... aber ich glaubte, bei dir sicher zu sein, weil da nichts als Licht war."
+    },
+    {
+        "id":  "patch/text/drama/214071201.txt",
+        "de":  "Doch je mehr Dunkelheit ich spürte, desto\ntiefer sank mein Herz in den Abgrund."
+    },
+    {
+        "id":  "patch/text/drama/214071202.txt",
+        "de":  "Sie begann mich zu verzehren, bis mir eines\nTages klar wurde, dass die Dunkelheit, die\nich für ihre hielt, in Wahrheit meine war."
+    },
+    {
+        "id":  "patch/text/drama/214071203.txt",
+        "de":  "Ich fand mich damit ab, weil ich dachte, so sei es eben."
+    },
+    {
+        "id":  "patch/text/drama/214071301.txt",
+        "de":  "Und dann traf ich andere wie dich ..."
+    },
+    {
+        "id":  "patch/text/drama/214071302.txt",
+        "de":  "... Herzen, erfüllt von nichts als Licht."
+    },
+    {
+        "id":  "main/text/drama/214071406.txt",
+        "de":  "Okay."
+    },
+    {
+        "id":  "main/text/drama/214071410.txt",
+        "de":  "Warte!"
+    },
+    {
+        "id":  "main/text/drama/214071425.txt",
+        "de":  "Neeein!"
+    },
+    {
+        "id":  "patch/text/drama/214071401.txt",
+        "de":  "Da verstand ich, dass es zwei Arten von\nMenschen gibt: Menschen wie dich und\nEraqus, und Menschen wie mich."
+    },
+    {
+        "id":  "patch/text/drama/214071402.txt",
+        "de":  "Ich wusste, dass ich zurückbleiben würde."
+    },
+    {
+        "id":  "patch/text/drama/214071403.txt",
+        "de":  "Deshalb bin ich dir und deinem Licht gefolgt."
+    },
+    {
+        "id":  "patch/text/drama/214071404.txt",
+        "de":  "Zwei Arten von Menschen ..."
+    },
+    {
+        "id":  "patch/text/drama/214071405.txt",
+        "de":  "Du musst keine Angst mehr haben."
+    },
+    {
+        "id":  "patch/text/drama/214071407.txt",
+        "de":  "Warum tust du das?"
+    },
+    {
+        "id":  "patch/text/drama/214071408.txt",
+        "de":  "Das könnte ich dich auch\nfragen."
+    },
+    {
+        "id":  "patch/text/drama/214071409.txt",
+        "de":  "Ich wusste, du würdest es nie verstehen ..."
+    },
+    {
+        "id":  "patch/text/drama/214071411.txt",
+        "de":  "Du und dein schwaches Herz."
+    },
+    {
+        "id":  "patch/text/drama/214071412.txt",
+        "de":  "Was – ? Diese Ketten – !"
+    },
+    {
+        "id":  "patch/text/drama/214071413.txt",
+        "de":  "Meister Odin!"
+    },
+    {
+        "id":  "patch/text/drama/214071414.txt",
+        "de":  "Meister Odin!"
+    },
+    {
+        "id":  "patch/text/drama/214071415.txt",
+        "de":  "Das ist unsere einzige Chance."
+    },
+    {
+        "id":  "patch/text/drama/214071416.txt",
+        "de":  "Xehanort, befreie ihn von der Dunkelheit!"
+    },
+    {
+        "id":  "patch/text/drama/214071417.txt",
+        "de":  "Xehanort!"
+    },
+    {
+        "id":  "patch/text/drama/214071418.txt",
+        "de":  "Xehanort ... Siehst du es jetzt?"
+    },
+    {
+        "id":  "patch/text/drama/214071419.txt",
+        "de":  "Es gibt sie ... und es gibt uns."
+    },
+    {
+        "id":  "patch/text/drama/214071420.txt",
+        "de":  "Wenn wir die Kraft finden, unsere Ziele zu verfolgen,"
+    },
+    {
+        "id":  "patch/text/drama/214071421.txt",
+        "de":  "verurteilen sie uns und beharren darauf,\ndass unsere Kraft aus der Dunkelheit stammt."
+    },
+    {
+        "id":  "patch/text/drama/214071422.txt",
+        "de":  "Dass die Freunde, die wir verloren haben ...\nnur Trittsteine auf unserem\nWeg waren."
+    },
+    {
+        "id":  "patch/text/drama/214071423.txt",
+        "de":  "Ich sehe mich selbst ... in dir ..."
+    },
+    {
+        "id":  "patch/text/drama/214071424.txt",
+        "de":  "Such nach Antworten ... auf die Ungerechtigkeit der Welt ... auf die Dunkelheit ..."
+    },
+    {
+        "id":  "patch/text/drama/214071426.txt",
+        "de":  "Xehanort ..."
+    },
+    {
+        "id":  "patch/text/drama/214071427.txt",
+        "de":  "Endlich erkenne ich die Wahrheit dieser Worte."
+    },
+    {
+        "id":  "patch/text/drama/214071428.txt",
+        "de":  "Das Schicksal kann so grausam sein ..."
+    },
+    {
+        "id":  "main/text/drama/214071508.txt",
+        "de":  "Oh ..."
+    },
+    {
+        "id":  "main/text/drama/214071532.txt",
+        "de":  "Hey!"
+    },
+    {
+        "id":  "main/text/drama/214071541.txt",
+        "de":  "Oh ..."
+    },
+    {
+        "id":  "main/text/drama/214071549.txt",
+        "de":  "Na gut."
+    },
+    {
+        "id":  "main/text/drama/214071552.txt",
+        "de":  "Hm?"
+    },
+    {
+        "id":  "main/text/drama/214071558.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "patch/text/drama/214071501.txt",
+        "de":  "Hermod ..."
+    },
+    {
+        "id":  "patch/text/drama/214071502.txt",
+        "de":  "Urd ..."
+    },
+    {
+        "id":  "patch/text/drama/214071503.txt",
+        "de":  "Bragi ..."
+    },
+    {
+        "id":  "patch/text/drama/214071504.txt",
+        "de":  "Vor ..."
+    },
+    {
+        "id":  "patch/text/drama/214071505.txt",
+        "de":  "Baldr ..."
+    },
+    {
+        "id":  "patch/text/drama/214071506.txt",
+        "de":  "Jetzt bist du für immer mit deiner Schwester vereint."
+    },
+    {
+        "id":  "patch/text/drama/214071507.txt",
+        "de":  "Ihr werdet immer das Licht\nteilen."
+    },
+    {
+        "id":  "patch/text/drama/214071509.txt",
+        "de":  "Eraqus."
+    },
+    {
+        "id":  "patch/text/drama/214071510.txt",
+        "de":  "Ich hatte nicht erwartet, dich\nso früh hier zu sehen."
+    },
+    {
+        "id":  "patch/text/drama/214071511.txt",
+        "de":  "So früh ja wohl nicht."
+    },
+    {
+        "id":  "patch/text/drama/214071512.txt",
+        "de":  "Du bist mir mit den Blumen zuvorgekommen."
+    },
+    {
+        "id":  "patch/text/drama/214071513.txt",
+        "de":  "Ich glaube, zu viele kann es gar nicht geben."
+    },
+    {
+        "id":  "patch/text/drama/214071514.txt",
+        "de":  "Vielleicht nicht."
+    },
+    {
+        "id":  "patch/text/drama/214071515.txt",
+        "de":  "Wie geht es Meister Odin?"
+    },
+    {
+        "id":  "patch/text/drama/214071516.txt",
+        "de":  "Warum siehst du nicht selbst nach?"
+    },
+    {
+        "id":  "patch/text/drama/214071517.txt",
+        "de":  "Seit ... allem hast du dich in deinem Zimmer eingeschlossen."
+    },
+    {
+        "id":  "patch/text/drama/214071518.txt",
+        "de":  "Und Meister Odin? Ich erkenne ihn kaum wieder."
+    },
+    {
+        "id":  "patch/text/drama/214071519.txt",
+        "de":  "Nur noch ein trübsinniger alter Mann."
+    },
+    {
+        "id":  "patch/text/drama/214071520.txt",
+        "de":  "Ich werde ihm ausrichten, dass du das gesagt hast."
+    },
+    {
+        "id":  "patch/text/drama/214071521.txt",
+        "de":  "Whoa, so läuft das also?"
+    },
+    {
+        "id":  "patch/text/drama/214071522.txt",
+        "de":  "Ich dachte, du hättest in unserer Zeit getrennt ein wenig Demut gelernt,"
+    },
+    {
+        "id":  "patch/text/drama/214071523.txt",
+        "de":  "aber wie ich sehe, bist du immer noch du."
+    },
+    {
+        "id":  "patch/text/drama/214071524.txt",
+        "de":  "Und du bist immer noch du.\nImmer der Spaßvogel."
+    },
+    {
+        "id":  "patch/text/drama/214071525.txt",
+        "de":  "Ich persönlich"
+    },
+    {
+        "id":  "patch/text/drama/214071526.txt",
+        "de":  "bevorzuge „sonnig und\nreizend“."
+    },
+    {
+        "id":  "patch/text/drama/214071527.txt",
+        "de":  "So siehst du dich wirklich?"
+    },
+    {
+        "id":  "patch/text/drama/214071528.txt",
+        "de":  "Endlich hab ich dich zum Lachen gebracht!"
+    },
+    {
+        "id":  "patch/text/drama/214071529.txt",
+        "de":  "Bei dir ist das schwer zu vermeiden."
+    },
+    {
+        "id":  "patch/text/drama/214071530.txt",
+        "de":  "Das Leben soll doch Spaß machen, oder?"
+    },
+    {
+        "id":  "patch/text/drama/214071531.txt",
+        "de":  "Sagt der, der Nacht für Nacht allein\nin seinem Zimmer laut weint."
+    },
+    {
+        "id":  "patch/text/drama/214071533.txt",
+        "de":  "Lauschen ist nicht cool."
+    },
+    {
+        "id":  "patch/text/drama/214071534.txt",
+        "de":  "Du bist im Nebenzimmer. Ich könnte\ndich nicht überhören, selbst wenn ich wollte."
+    },
+    {
+        "id":  "patch/text/drama/214071535.txt",
+        "de":  "Auch wieder wahr."
+    },
+    {
+        "id":  "patch/text/drama/214071536.txt",
+        "de":  "Klingt, als wolle Meister Odin wieder\nNormalität einkehren lassen."
+    },
+    {
+        "id":  "patch/text/drama/214071537.txt",
+        "de":  "Er denkt darüber nach, uns die\nMeisterprüfung ablegen zu lassen."
+    },
+    {
+        "id":  "patch/text/drama/214071538.txt",
+        "de":  "Wirklich? Schon?"
+    },
+    {
+        "id":  "patch/text/drama/214071539.txt",
+        "de":  "Anscheinend nimmt er keine neuen Schüler mehr an."
+    },
+    {
+        "id":  "patch/text/drama/214071540.txt",
+        "de":  "Er will, dass wir seinen Platz einnehmen, damit er sich zur Ruhe setzen kann."
+    },
+    {
+        "id":  "patch/text/drama/214071542.txt",
+        "de":  "Er plant, Scala ad Caelum zu verlassen ..."
+    },
+    {
+        "id":  "patch/text/drama/214071543.txt",
+        "de":  "... und sich in irgendeiner gemütlichen\nkleinen Welt niederzulassen."
+    },
+    {
+        "id":  "patch/text/drama/214071544.txt",
+        "de":  "Nicht sofort, wohlgemerkt."
+    },
+    {
+        "id":  "patch/text/drama/214071545.txt",
+        "de":  "Aber nach allem, was passiert ist, und so wenige, wie wir noch sind ..."
+    },
+    {
+        "id":  "patch/text/drama/214071546.txt",
+        "de":  "Er sagte, es sei Zeit für eine Veränderung."
+    },
+    {
+        "id":  "patch/text/drama/214071547.txt",
+        "de":  "Vielleicht ist es das."
+    },
+    {
+        "id":  "patch/text/drama/214071548.txt",
+        "de":  "Hey, hast du Lust auf eine Partie? Wir haben\nschon ewig nicht mehr gespielt!"
+    },
+    {
+        "id":  "patch/text/drama/214071550.txt",
+        "de":  "Licht, was?"
+    },
+    {
+        "id":  "patch/text/drama/214071551.txt",
+        "de":  "Halt an diesem Traum\nfest."
+    },
+    {
+        "id":  "patch/text/drama/214071553.txt",
+        "de":  "Hast du was gesagt?"
+    },
+    {
+        "id":  "patch/text/drama/214071554.txt",
+        "de":  "Wie um alles in der Welt\nhast du das gehört?!"
+    },
+    {
+        "id":  "patch/text/drama/214071555.txt",
+        "de":  "War er\u0027s wohl doch nicht."
+    },
+    {
+        "id":  "patch/text/drama/214071556.txt",
+        "de":  "Willst du wirklich so gern\nverlieren?"
+    },
+    {
+        "id":  "patch/text/drama/214071557.txt",
+        "de":  "Ich sehe es lieber so, dass\nich von jemand Erfahrenerem\nlerne."
+    },
+    {
+        "id":  "patch/text/drama/214071559.txt",
+        "de":  "Du machst das schon länger\nals ich."
+    },
+    {
+        "id":  "patch/text/drama/214071560.txt",
+        "de":  "Ja, aber du bist älter."
+    },
+    {
+        "id":  "patch/text/drama/214071561.txt",
+        "de":  "Nur ein bisschen. Ich glaube\nnicht, dass das zählt."
+    },
+    {
+        "id":  "patch/text/drama/214071562.txt",
+        "de":  "Doch!"
+    },
+    {
+        "id":  "patch/text/drama/214071563.txt",
+        "de":  "Du warst mir immer weit\nvoraus."
+    },
+    {
+        "id":  "patch/text/drama/214071564.txt",
+        "de":  "Schließlich"
+    },
+    {
+        "id":  "patch/text/drama/214071565.txt",
+        "de":  "bin ich derjenige, der dir\nständig hinterherläuft."
+    },
+    {
+        "id":  "main/text/drama/214071602.txt",
+        "de":  "Du ..."
+    },
+    {
+        "id":  "main/text/drama/214071603.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/214071608.txt",
+        "de":  "Nein ..."
+    },
+    {
+        "id":  "main/text/drama/214071610.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/214071616.txt",
+        "de":  "Hm ..."
+    },
+    {
+        "id":  "patch/text/drama/214071601.txt",
+        "de":  "Die Dunkelheit hier ist dicht. Eure üblichen Methoden funktionieren nicht."
+    },
+    {
+        "id":  "patch/text/drama/214071604.txt",
+        "de":  "Du warst es ..."
+    },
+    {
+        "id":  "patch/text/drama/214071605.txt",
+        "de":  "Wie tragisch ..."
+    },
+    {
+        "id":  "patch/text/drama/214071606.txt",
+        "de":  "Unsere Freunde werden am Boden zerstört sein,\nwenn sie hören, dass Zerberus dich uns\ngenommen hat."
+    },
+    {
+        "id":  "patch/text/drama/214071607.txt",
+        "de":  "Irgendwelche letzten Worte, die ich\nausrichten soll?"
+    },
+    {
+        "id":  "patch/text/drama/214071609.txt",
+        "de":  "Das ist das Ende.\nFür uns beide."
+    },
+    {
+        "id":  "patch/text/drama/214071611.txt",
+        "de":  "Xehanort ist dir auf der Spur."
+    },
+    {
+        "id":  "patch/text/drama/214071612.txt",
+        "de":  "Wenn du ohne mich zurückkehrst,"
+    },
+    {
+        "id":  "patch/text/drama/214071613.txt",
+        "de":  "bestätigt das seinen Verdacht."
+    },
+    {
+        "id":  "patch/text/drama/214071614.txt",
+        "de":  "Dann kehre ich eben nicht zurück."
+    },
+    {
+        "id":  "patch/text/drama/214071615.txt",
+        "de":  "Das muss ich auch nicht. Du musst mir\nnur aus dem Weg."
+    },
+    {
+        "id":  "patch/text/drama/214071617.txt",
+        "de":  "Du bringst mich in eine Zwickmühle."
+    },
+    {
+        "id":  "patch/text/drama/214071618.txt",
+        "de":  "Bei all dem Ärger, den du verursacht hast, würdest du als Gefäß zu viel Aufmerksamkeit erregen."
+    },
+    {
+        "id":  "patch/text/drama/214071619.txt",
+        "de":  "Ich glaube, ich behalte diesen Körper\nlieber noch eine Weile."
+    },
+    {
+        "id":  "patch/text/drama/214071620.txt",
+        "de":  "Wovon redest du?"
+    },
+    {
+        "id":  "patch/text/drama/214071621.txt",
+        "de":  "Du glaubst, du bist stark genug, um\nmich zu besiegen? Von wegen!"
+    },
+    {
+        "id":  "patch/text/drama/214071622.txt",
+        "de":  "Aber ich will dir eigentlich nicht im\nWeg stehen oder kämpfen oder so."
+    },
+    {
+        "id":  "patch/text/drama/214071623.txt",
+        "de":  "Also verschwinde ich einfach,"
+    },
+    {
+        "id":  "patch/text/drama/214071624.txt",
+        "de":  "und alle werden mich vergessen."
+    },
+    {
+        "id":  "patch/text/drama/214071625.txt",
+        "de":  "... Wer bist du?"
+    },
+    {
+        "id":  "patch/text/drama/214071701.txt",
+        "de":  "Pech gehabt. Noch kein Auserwählter."
+    },
+    {
+        "id":  "patch/text/drama/214071702.txt",
+        "de":  "Aber Xehanort könnte\nnützlich sein ..."
+    },
+    {
+        "id":  "patch/text/drama/214071703.txt",
+        "de":  "Es wird schwer, mein Gesicht\nzu zeigen ..."
+    },
+    {
+        "id":  "patch/text/drama/214071704.txt",
+        "de":  "... wenn ich doch hier\nbegraben sein soll."
+    },
+    {
+        "id":  "main/text/drama/214080102.txt",
+        "de":  "Ich?"
+    },
+    {
+        "id":  "main/text/drama/214080103.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/214080113.txt",
+        "de":  "Wirklich?"
+    },
+    {
+        "id":  "main/text/drama/214080134.txt",
+        "de":  "Was ist los?"
+    },
+    {
+        "id":  "main/text/drama/214080137.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "patch/text/drama/214080101.txt",
+        "de":  "Das Kind des Schicksals?"
+    },
+    {
+        "id":  "patch/text/drama/214080104.txt",
+        "de":  "In dir fließt das Blut eines\nberühmten Schlüsselschwertträgers."
+    },
+    {
+        "id":  "patch/text/drama/214080105.txt",
+        "de":  "Das hast du mir schon\nhundertmal erzählt."
+    },
+    {
+        "id":  "patch/text/drama/214080106.txt",
+        "de":  "Aber was ist ein Kind des\nSchicksals?"
+    },
+    {
+        "id":  "patch/text/drama/214080107.txt",
+        "de":  "Ein besonderes Kind, das die\nWelt vor der Dunkelheit rettet."
+    },
+    {
+        "id":  "patch/text/drama/214080108.txt",
+        "de":  "Das verstehe ich nicht."
+    },
+    {
+        "id":  "patch/text/drama/214080109.txt",
+        "de":  "Du wirst vielen Menschen begegnen\nund mit ihnen zu tun haben."
+    },
+    {
+        "id":  "patch/text/drama/214080110.txt",
+        "de":  "Diese Begegnungen werden deine Gefühle\nund Gedanken formen und dich auf deinen\nvorbestimmten Pfad führen."
+    },
+    {
+        "id":  "patch/text/drama/214080111.txt",
+        "de":  "Aber wir sind die Einzigen hier."
+    },
+    {
+        "id":  "patch/text/drama/214080112.txt",
+        "de":  "Der Tag wird kommen, an dem du diese Insel verlässt."
+    },
+    {
+        "id":  "patch/text/drama/214080114.txt",
+        "de":  "Aber ich dachte, ich muss\nhier leben, damit die\nDunkelheit mich nicht findet."
+    },
+    {
+        "id":  "patch/text/drama/214080115.txt",
+        "de":  "Gewiss, aber nur, bis du stark genug\nbist, die Dunkelheit zu überwinden."
+    },
+    {
+        "id":  "patch/text/drama/214080116.txt",
+        "de":  "Wenn ich stark genug bin, darf\nich dann auch meine Mama wiedersehen?"
+    },
+    {
+        "id":  "patch/text/drama/214080117.txt",
+        "de":  "Du möchtest sie sehen?"
+    },
+    {
+        "id":  "patch/text/drama/214080118.txt",
+        "de":  "Ja, sie ist meine Mama."
+    },
+    {
+        "id":  "patch/text/drama/214080119.txt",
+        "de":  "Aber ich kann mich nicht\nrichtig an sie erinnern."
+    },
+    {
+        "id":  "patch/text/drama/214080120.txt",
+        "de":  "Oh! Ich kenne ein paar Leute,\ndie ich treffen will."
+    },
+    {
+        "id":  "patch/text/drama/214080121.txt",
+        "de":  "Die Kinder aus meinen Träumen."
+    },
+    {
+        "id":  "patch/text/drama/214080122.txt",
+        "de":  "Ich weiß nicht, wer sie sind,"
+    },
+    {
+        "id":  "patch/text/drama/214080123.txt",
+        "de":  "aber sie mögen sich sehr."
+    },
+    {
+        "id":  "patch/text/drama/214080124.txt",
+        "de":  "Ist es so, wenn man Freunde\nhat?"
+    },
+    {
+        "id":  "patch/text/drama/214080125.txt",
+        "de":  "Erzähl mir von ihnen."
+    },
+    {
+        "id":  "patch/text/drama/214080126.txt",
+        "de":  "Ähm ..."
+    },
+    {
+        "id":  "patch/text/drama/214080127.txt",
+        "de":  "Einer ist ein Junge mit lockigem Silberhaar."
+    },
+    {
+        "id":  "patch/text/drama/214080128.txt",
+        "de":  "Ein anderer Junge trägt schwarze Kleidung und einen Hut,"
+    },
+    {
+        "id":  "patch/text/drama/214080129.txt",
+        "de":  "ein dünner Junge mit rosa Haaren"
+    },
+    {
+        "id":  "patch/text/drama/214080130.txt",
+        "de":  "und ein stiller Junge mit\nblonden Haaren."
+    },
+    {
+        "id":  "patch/text/drama/214080131.txt",
+        "de":  "Ach ja, und ein Mädchen mit dunklen Haaren,\ngenau wie meine Mama."
+    },
+    {
+        "id":  "patch/text/drama/214080132.txt",
+        "de":  "Und dann ist da noch\njemand."
+    },
+    {
+        "id":  "patch/text/drama/214080133.txt",
+        "de":  "So ähnlich wie du."
+    },
+    {
+        "id":  "patch/text/drama/214080135.txt",
+        "de":  "Du kannst spüren, was in den Herzen anderer ist."
+    },
+    {
+        "id":  "patch/text/drama/214080136.txt",
+        "de":  "Ohne Zweifel bist du das Kind des Schicksals."
+    },
+    {
+        "id":  "patch/text/drama/214080138.txt",
+        "de":  "Ich habe in meinen zwei Leben viel erlebt, und manches davon mit dir geteilt."
+    },
+    {
+        "id":  "patch/text/drama/214080139.txt",
+        "de":  "Doch es gibt noch so viel zu erzählen."
+    },
+    {
+        "id":  "patch/text/drama/214080140.txt",
+        "de":  "Vielleicht ist es an der Zeit."
+    },
+    {
+        "id":  "patch/text/drama/214080141.txt",
+        "de":  "In meinem ersten Leben gab es eine Schrift, die die Zukunft beschrieb – das Buch der Prophezeiungen."
+    },
+    {
+        "id":  "patch/text/drama/214080142.txt",
+        "de":  "Es wurde einem lieben Freund übergeben,"
+    },
+    {
+        "id":  "patch/text/drama/214080143.txt",
+        "de":  "doch das meiste, was darin stand, sollte geheim bleiben."
+    },
+    {
+        "id":  "patch/text/drama/214080144.txt",
+        "de":  "In meinem zweiten Leben"
+    },
+    {
+        "id":  "patch/text/drama/214080145.txt",
+        "de":  "erfuhr ich, dass das Licht erlöschen und die Dunkelheit siegen würde,"
+    },
+    {
+        "id":  "patch/text/drama/214080146.txt",
+        "de":  "doch dass das Kind des Schicksals diesen Ausgang ändern würde."
+    },
+    {
+        "id":  "patch/text/drama/214080147.txt",
+        "de":  "Es hätte die Fähigkeit, zu fühlen, zu teilen\nund anzunehmen, was andere in ihren\nHerzen fühlen,"
+    },
+    {
+        "id":  "patch/text/drama/214080148.txt",
+        "de":  "und sogar sein Herz mit einem anderen\nzu verbinden, um eins zu werden."
+    },
+    {
+        "id":  "patch/text/drama/214080149.txt",
+        "de":  "Es würde von den Inseln des Schicksals stammen."
+    },
+    {
+        "id":  "patch/text/drama/214080150.txt",
+        "de":  "Vielleicht ist es noch zu früh."
+    }
+]

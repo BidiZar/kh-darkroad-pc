@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/109160002.txt",
+        "de":  "Nach dem Download erhältst du 300 Juwelen,\nmit denen du Medaillen für den Kampf\nkaufen kannst."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109160003.txt",
+        "de":  "*Wir empfehlen den Download per WLAN\nmit stabiler Verbindung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109160004.txt",
+        "de":  "Download abgeschlossen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109160005.txt",
+        "de":  "Du hast %d Juwelen erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109160006.txt",
+        "de":  "Der Film wurde pausiert.\nTippe auf OK, um fortzufahren."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109160007.txt",
+        "de":  "Nach dem Download erhältst du %d Juwelen!\nTausche sie gegen starke Medaillen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109162008.txt",
+        "de":  "Tippe auf den Download-Button! Nach dem\nDownload erhältst du %d Juwelen!\nWir empfehlen den Download per WLAN\nmit stabiler Verbindung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109162009.txt",
+        "de":  "Tippe auf den Download-Button! Nach dem\nDownload erhältst du %d Juwelen!\nTausche sie gegen starke Medaillen!\nWir empfehlen den Download per WLAN\nmit stabiler Verbindung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/109190001.txt",
+        "de":  "App beenden?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109200001.txt",
+        "de":  "Spieldaten herunterladen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109200002.txt",
+        "de":  "(Das Spiel belegt ca. %d an Daten.\nTippe auf Start, um den Download zu beginnen.)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109200003.txt",
+        "de":  "WLAN: %d Minuten\nLTE: %d Minuten\n3G: %d Minuten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/109200004.txt",
+        "de":  "Download ... %d%"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111000002.txt",
+        "de":  "OK"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111000003.txt",
+        "de":  "Abbrechen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111000711.txt",
+        "de":  "Ressourcen\nwiederherstellen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111000901.txt",
+        "de":  "Name"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111000902.txt",
+        "de":  "Dein Name wird in Union Cross und Dark Road verwendet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111000904.txt",
+        "de":  "Bitte gib deinen Namen ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001001.txt",
+        "de":  "Max. %d Zeichen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001101.txt",
+        "de":  "KINGDOM HEARTS Dark Road kann mit\ndiesem Konto nicht gespielt werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001201.txt",
+        "de":  "(Ca. %.2f KB)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001202.txt",
+        "de":  "(Ca. %.2f MB)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001203.txt",
+        "de":  "(Ca. %.2f GB)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001204.txt",
+        "de":  "Tippe auf „Download“, um das Spiel herunterzuladen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001205.txt",
+        "de":  "Wir empfehlen den Download per WLAN\nmit stabiler Verbindung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001206.txt",
+        "de":  "Download (%d/%d) ... %.1f%%"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001207.txt",
+        "de":  "Fertig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001208.txt",
+        "de":  "Download ... %.1f%%"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001209.txt",
+        "de":  "Sonderzeichen werden im Spiel nicht korrekt angezeigt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001210.txt",
+        "de":  "Verarbeitung ... %.1f%%"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001301.txt",
+        "de":  "Tippe auf „Download“, um die Dark-Road-\nRessourcen zu löschen und neu zu laden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001302.txt",
+        "de":  "Die Dark-Road-Ressourcen werden\ngelöscht und neu heruntergeladen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001303.txt",
+        "de":  "Das Spiel startet nach dem\nDownload automatisch."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001401.txt",
+        "de":  "Du wurdest wegen Inaktivität abgemeldet.\nDu kehrst zum Titelbildschirm zurück."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001402.txt",
+        "de":  "Das Datum hat sich geändert.\nDu kehrst zum Titelbildschirm zurück."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001601.txt",
+        "de":  "Eine neue Version ist verfügbar.\nBitte aktualisiere die App."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001603.txt",
+        "de":  "Die Spieldaten wurden aktualisiert.\nDu kehrst zum Titelbildschirm zurück."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001604.txt",
+        "de":  "Download"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001711.txt",
+        "de":  "Benötigte Dateien nicht gefunden.\nSie werden von Google Play geladen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111001712.txt",
+        "de":  "Download fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111002001.txt",
+        "de":  "Du hast BP angesammelt.\nTippe in Dark Road auf den\nBP-Button, um sie abzuholen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030201.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030202.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030203.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030204.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030205.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030206.txt",
+        "de":  "KINGDOM HEARTS Union χ Dark Road wurde am\nDienstag, 29.06.2021, eingestellt.\n\nEine Offline-Version von KINGDOM HEARTS Union χ Dark Road mit\neingeschränktem Umfang ist nun verfügbar. Details findest du in der\nMitteilung zum Ende des Dienstes und zur Offline-Version.\n\nWir hoffen, dass du deine Reise durch die Welt von KINGDOM HEARTS\nUnion χ Dark Road mit dieser Offline-Version weiter genießt.\nUnser aufrichtiger Dank gilt dir und allen Spielern, die dieses Spiel\nüber die Jahre unterstützt und mitgestaltet haben."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030207.txt",
+        "de":  "KINGDOM HEARTS Union χ Dark Road wurde am\nDienstag, 29.06.2021, eingestellt.\n\nDetails findest du in der Mitteilung zum Ende des Dienstes.\n\nUnser aufrichtiger Dank gilt dir und allen Spielern, die dieses Spiel\nüber die Jahre unterstützt und mitgestaltet haben."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030208.txt",
+        "de":  "Mitteilung zum Ende des Dienstes"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030209.txt",
+        "de":  "News"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030210.txt",
+        "de":  "ID"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030301.txt",
+        "de":  "Daten speichern"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030305.txt",
+        "de":  "Gespeichert: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030308.txt",
+        "de":  "Daten für eine spätere Version speichern?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111030309.txt",
+        "de":  "Daten gespeichert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111040100.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/111040101.txt",
+        "de":  "KINGDOM HEARTS Union χ Dark Road wurde am\nDienstag, 29.06.2021, eingestellt.\n\nDetails findest du in der Mitteilung zum Ende des Dienstes\nund zur Offline-Version.\n\nWir hoffen, dass du deine Reise durch die Welt von KINGDOM HEARTS\nUnion χ Dark Road mit dieser Offline-Version weiter genießt.\n\nUnser aufrichtiger Dank gilt dir und allen Spielern, die dieses Spiel\nüber die Jahre unterstützt und mitgestaltet haben."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111040102.txt",
+        "de":  "News"
+    },
+    {
+        "id":  "misc_mp4/text/ui/111040103.txt",
+        "de":  "Die Offline-Version wird in einem\nspäteren Update spielbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/111040110.txt",
+        "de":  "Rückerstattung"
+    },
+    {
+        "id":  "patch/text/ui/111000001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000002.txt",
+        "de":  "OK"
+    },
+    {
+        "id":  "patch/text/ui/111000003.txt",
+        "de":  "Abbrechen"
+    },
+    {
+        "id":  "patch/text/ui/111000004.txt",
+        "de":  "Noch ${1:%d :#Tag:#Tage}"
+    },
+    {
+        "id":  "patch/text/ui/111000005.txt",
+        "de":  "Noch ${1:%d :#Stunde:#Stunden}"
+    },
+    {
+        "id":  "patch/text/ui/111000006.txt",
+        "de":  "Noch ${1:%d :#Minute:#Minuten}"
+    },
+    {
+        "id":  "patch/text/ui/111000007.txt",
+        "de":  "AN"
+    },
+    {
+        "id":  "patch/text/ui/111000008.txt",
+        "de":  "AUS"
+    },
+    {
+        "id":  "patch/text/ui/111000009.txt",
+        "de":  "Bildschirm tippen"
+    },
+    {
+        "id":  "patch/text/ui/111000051.txt",
+        "de":  "Juwel"
+    },
+    {
+        "id":  "patch/text/ui/111000052.txt",
+        "de":  "Karte"
+    },
+    {
+        "id":  "patch/text/ui/111000053.txt",
+        "de":  "BP"
+    },
+    {
+        "id":  "patch/text/ui/111000054.txt",
+        "de":  "Talisman"
+    },
+    {
+        "id":  "patch/text/ui/111000055.txt",
+        "de":  "Shop-Punkt"
+    },
+    {
+        "id":  "patch/text/ui/111000056.txt",
+        "de":  "Questschlüssel"
+    },
+    {
+        "id":  "patch/text/ui/111000057.txt",
+        "de":  "Premium-Questschlüssel"
+    },
+    {
+        "id":  "patch/text/ui/111000058.txt",
+        "de":  "Kartenziehticket"
+    },
+    {
+        "id":  "patch/text/ui/111000059.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000060.txt",
+        "de":  "Zum Titelbildschirm zurückkehren?"
+    },
+    {
+        "id":  "patch/text/ui/111000101.txt",
+        "de":  "BP"
+    },
+    {
+        "id":  "patch/text/ui/111000102.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000103.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000111.txt",
+        "de":  "Home"
+    },
+    {
+        "id":  "patch/text/ui/111000112.txt",
+        "de":  "Status"
+    },
+    {
+        "id":  "patch/text/ui/111000113.txt",
+        "de":  "Album"
+    },
+    {
+        "id":  "patch/text/ui/111000114.txt",
+        "de":  "Missionen"
+    },
+    {
+        "id":  "patch/text/ui/111000115.txt",
+        "de":  "Shop"
+    },
+    {
+        "id":  "patch/text/ui/111000121.txt",
+        "de":  "Weltkampf"
+    },
+    {
+        "id":  "patch/text/ui/111000122.txt",
+        "de":  "Quests"
+    },
+    {
+        "id":  "patch/text/ui/111000123.txt",
+        "de":  "Events"
+    },
+    {
+        "id":  "patch/text/ui/111000124.txt",
+        "de":  "Spielanleitung"
+    },
+    {
+        "id":  "patch/text/ui/111000125.txt",
+        "de":  "Nr. %d"
+    },
+    {
+        "id":  "patch/text/ui/111000126.txt",
+        "de":  "Ändern"
+    },
+    {
+        "id":  "patch/text/ui/111000127.txt",
+        "de":  "Menü"
+    },
+    {
+        "id":  "patch/text/ui/111000128.txt",
+        "de":  "Geschenke"
+    },
+    {
+        "id":  "patch/text/ui/111000129.txt",
+        "de":  "Anfänger"
+    },
+    {
+        "id":  "patch/text/ui/111000130.txt",
+        "de":  "Standard"
+    },
+    {
+        "id":  "patch/text/ui/111000131.txt",
+        "de":  "Profi"
+    },
+    {
+        "id":  "patch/text/ui/111000132.txt",
+        "de":  "Kritisch"
+    },
+    {
+        "id":  "patch/text/ui/111000133.txt",
+        "de":  "Kritisch+"
+    },
+    {
+        "id":  "patch/text/ui/111000134.txt",
+        "de":  "Gruppe bearbeiten."
+    },
+    {
+        "id":  "patch/text/ui/111000135.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000136.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000137.txt",
+        "de":  "Details"
+    },
+    {
+        "id":  "patch/text/ui/111000138.txt",
+        "de":  "Gratis-Versuche: \u003cimportant\u003e%d\u003c/important\u003e"
+    },
+    {
+        "id":  "patch/text/ui/111000139.txt",
+        "de":  "Tägliche Gratis-Versuche: \u003cimportant\u003e%d\u003c/important\u003e"
+    },
+    {
+        "id":  "patch/text/ui/111000140.txt",
+        "de":  "Schlüssel nutzen"
+    },
+    {
+        "id":  "patch/text/ui/111000141.txt",
+        "de":  "Nutzungen: \u003cimportant\u003e%d\u003c/important\u003e"
+    },
+    {
+        "id":  "patch/text/ui/111000142.txt",
+        "de":  "Tägliche Nutzungen: \u003cimportant\u003e%d\u003c/important\u003e"
+    },
+    {
+        "id":  "patch/text/ui/111000143.txt",
+        "de":  "%s für das Event nutzen?"
+    },
+    {
+        "id":  "patch/text/ui/111000144.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "patch/text/ui/111000146.txt",
+        "de":  "Geschenke"
+    },
+    {
+        "id":  "patch/text/ui/111000147.txt",
+        "de":  "Alle annehmen"
+    },
+    {
+        "id":  "patch/text/ui/111000148.txt",
+        "de":  "Annehmen"
+    },
+    {
+        "id":  "patch/text/ui/111000149.txt",
+        "de":  "Einige Geschenke können nicht angenommen werden."
+    },
+    {
+        "id":  "patch/text/ui/111000150.txt",
+        "de":  "Keine Geschenke zum Annehmen."
+    },
+    {
+        "id":  "patch/text/ui/111000151.txt",
+        "de":  "Erhalten:"
+    },
+    {
+        "id":  "patch/text/ui/111000152.txt",
+        "de":  "Läuft ab:"
+    },
+    {
+        "id":  "patch/text/ui/111000153.txt",
+        "de":  "Alle Geschenke wurden angenommen."
+    },
+    {
+        "id":  "patch/text/ui/111000154.txt",
+        "de":  "Hier kannst du Geschenke annehmen.\n\nGeschenke über dem Limit von 200 werden gelöscht,\ndie ältesten zuerst, ebenso abgelaufene."
+    },
+    {
+        "id":  "patch/text/ui/111000155.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000156.txt",
+        "de":  "%s erhalten!"
+    },
+    {
+        "id":  "patch/text/ui/111000157.txt",
+        "de":  "%s x %d erhalten!"
+    },
+    {
+        "id":  "patch/text/ui/111000158.txt",
+        "de":  "Items konnten nicht empfangen werden."
+    },
+    {
+        "id":  "patch/text/ui/111000159.txt",
+        "de":  "Läuft ab in %s"
+    },
+    {
+        "id":  "patch/text/ui/111000160.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000161.txt",
+        "de":  "${3:%02d}.${2:%02d}.${1:%4d} ${4:%02d}:${5:%02d}"
+    },
+    {
+        "id":  "patch/text/ui/111000162.txt",
+        "de":  "Dir fehlt der nötige Schlüssel."
+    },
+    {
+        "id":  "patch/text/ui/111000163.txt",
+        "de":  "Typ"
+    },
+    {
+        "id":  "patch/text/ui/111000164.txt",
+        "de":  "Juwel"
+    },
+    {
+        "id":  "patch/text/ui/111000165.txt",
+        "de":  "Sonstiges"
+    },
+    {
+        "id":  "patch/text/ui/111000166.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000167.txt",
+        "de":  "Doppelte Karten über dem Limit wurden in Shop-Punkte umgewandelt."
+    },
+    {
+        "id":  "patch/text/ui/111000168.txt",
+        "de":  "Erhalten"
+    },
+    {
+        "id":  "patch/text/ui/111000170.txt",
+        "de":  "KHDR max. Auto-BP: %d"
+    },
+    {
+        "id":  "patch/text/ui/111000171.txt",
+        "de":  "Neuer Weltkampf freigeschaltet!"
+    },
+    {
+        "id":  "patch/text/ui/111000172.txt",
+        "de":  "Neue Welt freigeschaltet!"
+    },
+    {
+        "id":  "patch/text/ui/111000181.txt",
+        "de":  "Angriffsplus"
+    },
+    {
+        "id":  "patch/text/ui/111000182.txt",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "patch/text/ui/111000183.txt",
+        "de":  "Schutz"
+    },
+    {
+        "id":  "patch/text/ui/111000184.txt",
+        "de":  "Eis"
+    },
+    {
+        "id":  "patch/text/ui/111000185.txt",
+        "de":  "Magieplus"
+    },
+    {
+        "id":  "patch/text/ui/111000201.txt",
+        "de":  "ID"
+    },
+    {
+        "id":  "patch/text/ui/111000202.txt",
+        "de":  "Ändern"
+    },
+    {
+        "id":  "patch/text/ui/111000203.txt",
+        "de":  "Max. %d Zeichen"
+    },
+    {
+        "id":  "patch/text/ui/111000204.txt",
+        "de":  "Benötigte BP"
+    },
+    {
+        "id":  "patch/text/ui/111000205.txt",
+        "de":  "Level Up"
+    },
+    {
+        "id":  "patch/text/ui/111000206.txt",
+        "de":  "LV"
+    },
+    {
+        "id":  "patch/text/ui/111000207.txt",
+        "de":  "HP"
+    },
+    {
+        "id":  "patch/text/ui/111000208.txt",
+        "de":  "Stärke"
+    },
+    {
+        "id":  "patch/text/ui/111000209.txt",
+        "de":  "Verteidigung"
+    },
+    {
+        "id":  "patch/text/ui/111000210.txt",
+        "de":  "Magie"
+    },
+    {
+        "id":  "patch/text/ui/111000211.txt",
+        "de":  "Mag.-Abw."
+    },
+    {
+        "id":  "patch/text/ui/111000212.txt",
+        "de":  "Optimieren"
+    },
+    {
+        "id":  "patch/text/ui/111000213.txt",
+        "de":  "Stark"
+    },
+    {
+        "id":  "patch/text/ui/111000214.txt",
+        "de":  "Physisch"
+    },
+    {
+        "id":  "patch/text/ui/111000215.txt",
+        "de":  "Magisch"
+    },
+    {
+        "id":  "patch/text/ui/111000216.txt",
+        "de":  "Deck ändern"
+    },
+    {
+        "id":  "patch/text/ui/111000218.txt",
+        "de":  "Karten"
+    },
+    {
+        "id":  "patch/text/ui/111000219.txt",
+        "de":  "Sortieren"
+    },
+    {
+        "id":  "patch/text/ui/111000220.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000221.txt",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "patch/text/ui/111000222.txt",
+        "de":  "Nr. %d"
+    },
+    {
+        "id":  "patch/text/ui/111000223.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000224.txt",
+        "de":  "Hauptfähigkeit"
+    },
+    {
+        "id":  "patch/text/ui/111000225.txt",
+        "de":  "Nebenfähigkeit"
+    },
+    {
+        "id":  "patch/text/ui/111000226.txt",
+        "de":  "Element"
+    },
+    {
+        "id":  "patch/text/ui/111000227.txt",
+        "de":  "Stärke"
+    },
+    {
+        "id":  "patch/text/ui/111000228.txt",
+        "de":  "Effekt"
+    },
+    {
+        "id":  "patch/text/ui/111000229.txt",
+        "de":  "Sortieren"
+    },
+    {
+        "id":  "patch/text/ui/111000230.txt",
+        "de":  "Neueste"
+    },
+    {
+        "id":  "patch/text/ui/111000231.txt",
+        "de":  "Anzahl"
+    },
+    {
+        "id":  "patch/text/ui/111000232.txt",
+        "de":  "Farbe"
+    },
+    {
+        "id":  "patch/text/ui/111000233.txt",
+        "de":  "Stärke"
+    },
+    {
+        "id":  "patch/text/ui/111000234.txt",
+        "de":  "Niedrigste"
+    },
+    {
+        "id":  "patch/text/ui/111000235.txt",
+        "de":  "Höchste"
+    },
+    {
+        "id":  "patch/text/ui/111000236.txt",
+        "de":  "Filter"
+    },
+    {
+        "id":  "patch/text/ui/111000237.txt",
+        "de":  "Physisch"
+    },
+    {
+        "id":  "patch/text/ui/111000238.txt",
+        "de":  "Magie"
+    },
+    {
+        "id":  "patch/text/ui/111000239.txt",
+        "de":  "Spezial"
+    },
+    {
+        "id":  "patch/text/ui/111000240.txt",
+        "de":  "Element der Hauptfähigkeit"
+    },
+    {
+        "id":  "patch/text/ui/111000242.txt",
+        "de":  "Keins"
+    },
+    {
+        "id":  "patch/text/ui/111000243.txt",
+        "de":  "Feuer"
+    },
+    {
+        "id":  "patch/text/ui/111000244.txt",
+        "de":  "Wasser"
+    },
+    {
+        "id":  "patch/text/ui/111000245.txt",
+        "de":  "Blitz"
+    },
+    {
+        "id":  "patch/text/ui/111000246.txt",
+        "de":  "Wind"
+    },
+    {
+        "id":  "patch/text/ui/111000247.txt",
+        "de":  "Licht"
+    },
+    {
+        "id":  "patch/text/ui/111000248.txt",
+        "de":  "Dunkelheit"
+    },
+    {
+        "id":  "patch/text/ui/111000249.txt",
+        "de":  "Zurücksetzen"
+    },
+    {
+        "id":  "patch/text/ui/111000250.txt",
+        "de":  "Mit Nebenfähigkeit"
+    },
+    {
+        "id":  "patch/text/ui/111000251.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000252.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000253.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000254.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/ui/111000255.txt",
+        "de":  "Keins"
+    },
+    {
+        "id":  "patch/text/ui/111000256.txt",
+        "de":  "Feuer"
+    },
+    {
+        "id":  "patch/text/ui/111000257.txt",
+        "de":  "Wasser"
+    },
+    {
+        "id":  "patch/text/ui/111000258.txt",
+        "de":  "Blitz"
+    },
+    {
+        "id":  "patch/text/ui/111000259.txt",
+        "de":  "Wind"
+    }
+]

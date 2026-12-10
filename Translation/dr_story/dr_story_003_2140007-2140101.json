@@ -1,0 +1,822 @@
+[
+    {
+        "id":  "patch/text/drama/214000701.txt",
+        "de":  "Alles klar?"
+    },
+    {
+        "id":  "patch/text/drama/214000702.txt",
+        "de":  "\fMeister Odin:"
+    },
+    {
+        "id":  "patch/text/drama/214000703.txt",
+        "de":  "Es gibt mehrere Wege, zwischen den Welten zu reisen."
+    },
+    {
+        "id":  "patch/text/drama/214000704.txt",
+        "de":  "\fMeister Odin:"
+    },
+    {
+        "id":  "patch/text/drama/214000705.txt",
+        "de":  "Zu eurem Schutz tragt ihr eine Rüstung, die die Dunkelheit abwehrt, und euer Schlüsselschwert wird zu einem Reisegefährt."
+    },
+    {
+        "id":  "patch/text/drama/214000801.txt",
+        "de":  "Haben wir es geschafft?"
+    },
+    {
+        "id":  "patch/text/drama/214000802.txt",
+        "de":  "Sieht so aus."
+    },
+    {
+        "id":  "patch/text/drama/214000803.txt",
+        "de":  "Sieht gar nicht so übel aus."
+    },
+    {
+        "id":  "patch/text/drama/214000804.txt",
+        "de":  "Da hab ich mich wohl geirrt."
+    },
+    {
+        "id":  "patch/text/drama/214000805.txt",
+        "de":  "Wir sind doch gerade erst angekommen!"
+    },
+    {
+        "id":  "patch/text/drama/214000806.txt",
+        "de":  "Das müssen Herzlose sein."
+    },
+    {
+        "id":  "patch/text/drama/214000901.txt",
+        "de":  "Nicht schlecht für unseren\nersten Kampf."
+    },
+    {
+        "id":  "patch/text/drama/214000902.txt",
+        "de":  "Ja, aber wir müssen wachsam\nbleiben."
+    },
+    {
+        "id":  "patch/text/drama/214000903.txt",
+        "de":  "Hoffentlich geht es den anderen gut."
+    },
+    {
+        "id":  "patch/text/drama/214000904.txt",
+        "de":  "Bestimmt. Konzentrieren wir uns erst\nmal darauf, Hinweise zu finden."
+    },
+    {
+        "id":  "main/text/drama/214001002.txt",
+        "de":  "Jep."
+    },
+    {
+        "id":  "patch/text/drama/214001001.txt",
+        "de":  "Fällt dir was Seltsames auf?"
+    },
+    {
+        "id":  "patch/text/drama/214001003.txt",
+        "de":  "Wo sind denn alle?"
+    },
+    {
+        "id":  "patch/text/drama/214001004.txt",
+        "de":  "Vielleicht hat hier nie\njemand gewohnt."
+    },
+    {
+        "id":  "patch/text/drama/214001005.txt",
+        "de":  "Bezweifle ich. Sieh dir die Gebäude an."
+    },
+    {
+        "id":  "patch/text/drama/214001006.txt",
+        "de":  "Vielleicht werden Lebewesen\nzuletzt wiederhergestellt."
+    },
+    {
+        "id":  "patch/text/drama/214001007.txt",
+        "de":  "Diese Welt ist also noch nicht vollständig."
+    },
+    {
+        "id":  "patch/text/drama/214001008.txt",
+        "de":  "Gab es in der Welt, aus der du kommst,\nMonster?"
+    },
+    {
+        "id":  "patch/text/drama/214001009.txt",
+        "de":  "Hm, wenn eine Welt wiederaufgebaut wird, sind die Bewohner also der letzte Schritt."
+    },
+    {
+        "id":  "patch/text/drama/214001010.txt",
+        "de":  "Bis dahin streifen Monster frei\numher."
+    },
+    {
+        "id":  "patch/text/drama/214001011.txt",
+        "de":  "Sind das die Herzlosen, von denen\nder Meister erzählt hat?"
+    },
+    {
+        "id":  "patch/text/drama/214001012.txt",
+        "de":  "Gut möglich."
+    },
+    {
+        "id":  "patch/text/drama/214001013.txt",
+        "de":  "Es gibt zwei Arten von\nHerzlosen, oder?"
+    },
+    {
+        "id":  "patch/text/drama/214001014.txt",
+        "de":  "Embleme und Reinblütige."
+    },
+    {
+        "id":  "patch/text/drama/214001015.txt",
+        "de":  "Okay, aber die Emblem-Herzlosen gab es\nin zukünftigen Welten, die das Buch der\nProphezeiungen vor langer Zeit zeigte."
+    },
+    {
+        "id":  "patch/text/drama/214001016.txt",
+        "de":  "Warum sind sie dann hier?"
+    },
+    {
+        "id":  "patch/text/drama/214001017.txt",
+        "de":  "Gute Frage."
+    },
+    {
+        "id":  "patch/text/drama/214001018.txt",
+        "de":  "Vielleicht ist das ein Hinweis."
+    },
+    {
+        "id":  "patch/text/drama/214001019.txt",
+        "de":  "Glaubst du, die Herzlosen haben die vermissten Schüler angegriffen?"
+    },
+    {
+        "id":  "patch/text/drama/214001020.txt",
+        "de":  "Möglicherweise."
+    },
+    {
+        "id":  "patch/text/drama/214001021.txt",
+        "de":  "Aber diese Herzlosen waren nicht\nbesonders stark."
+    },
+    {
+        "id":  "patch/text/drama/214001022.txt",
+        "de":  "Die, gegen die wir gekämpft haben, nicht."
+    },
+    {
+        "id":  "patch/text/drama/214001023.txt",
+        "de":  "Jetzt mache ich mir echt Sorgen\num die anderen."
+    },
+    {
+        "id":  "patch/text/drama/214001024.txt",
+        "de":  "Versuchen wir, mehr herauszufinden."
+    },
+    {
+        "id":  "patch/text/drama/214001025.txt",
+        "de":  "Wir kehren zurück, sobald wir etwas finden."
+    },
+    {
+        "id":  "main/text/drama/214001104.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/214001114.txt",
+        "de":  "Genau."
+    },
+    {
+        "id":  "patch/text/drama/214001101.txt",
+        "de":  "Siehst du?"
+    },
+    {
+        "id":  "patch/text/drama/214001102.txt",
+        "de":  "Was soll ich sehen?"
+    },
+    {
+        "id":  "patch/text/drama/214001103.txt",
+        "de":  "Ich hab doch gesagt, dass es hier stärkere Herzlose gibt."
+    },
+    {
+        "id":  "patch/text/drama/214001105.txt",
+        "de":  "Das nennst du stark?"
+    },
+    {
+        "id":  "patch/text/drama/214001106.txt",
+        "de":  "Ja, allerdings."
+    },
+    {
+        "id":  "patch/text/drama/214001107.txt",
+        "de":  "Aber wir sind gut mit ihnen\nfertiggeworden."
+    },
+    {
+        "id":  "patch/text/drama/214001108.txt",
+        "de":  "WIR schon, aber die vermissten Träger\nwaren alle auf sich allein gestellt."
+    },
+    {
+        "id":  "patch/text/drama/214001109.txt",
+        "de":  "Was würdest du tun?"
+    },
+    {
+        "id":  "patch/text/drama/214001110.txt",
+        "de":  "Wenn was?"
+    },
+    {
+        "id":  "patch/text/drama/214001111.txt",
+        "de":  "Wenn du allein wärst und auf diese Monster träfst."
+    },
+    {
+        "id":  "patch/text/drama/214001112.txt",
+        "de":  "Weglaufen."
+    },
+    {
+        "id":  "patch/text/drama/214001113.txt",
+        "de":  "Kämpfen."
+    },
+    {
+        "id":  "patch/text/drama/214001115.txt",
+        "de":  "Manche würden fliehen, manche\nwürden kämpfen."
+    },
+    {
+        "id":  "patch/text/drama/214001116.txt",
+        "de":  "Selbst wenn sie allein auf solche Herzlosen gestoßen sind,"
+    },
+    {
+        "id":  "patch/text/drama/214001117.txt",
+        "de":  "bezweifle ich, dass diese Monster der\nGrund sind, warum ALLE verschwunden sind."
+    },
+    {
+        "id":  "patch/text/drama/214001118.txt",
+        "de":  "Guter Punkt."
+    },
+    {
+        "id":  "patch/text/drama/214001119.txt",
+        "de":  "Aber was, wenn es da draußen noch\nstärkere Monster gibt?"
+    },
+    {
+        "id":  "patch/text/drama/214001120.txt",
+        "de":  "Welche, vor denen man nicht fliehen kann?"
+    },
+    {
+        "id":  "patch/text/drama/214001121.txt",
+        "de":  "Ach komm, im Ernst?"
+    },
+    {
+        "id":  "patch/text/drama/214001122.txt",
+        "de":  "Man weiß nie."
+    },
+    {
+        "id":  "patch/text/drama/214001123.txt",
+        "de":  "Dann renne ich schneller\nals je zuvor."
+    },
+    {
+        "id":  "patch/text/drama/214001124.txt",
+        "de":  "Natürlich würdest du das."
+    },
+    {
+        "id":  "main/text/drama/214001204.txt",
+        "de":  "Hm?"
+    },
+    {
+        "id":  "main/text/drama/214001212.txt",
+        "de":  "Ja ..."
+    },
+    {
+        "id":  "main/text/drama/214001215.txt",
+        "de":  "Und jetzt?"
+    },
+    {
+        "id":  "main/text/drama/214001218.txt",
+        "de":  "Hm?"
+    },
+    {
+        "id":  "patch/text/drama/214001201.txt",
+        "de":  "Ihr seid schon zurück?"
+    },
+    {
+        "id":  "patch/text/drama/214001202.txt",
+        "de":  "Wir sind gerade erst angekommen."
+    },
+    {
+        "id":  "patch/text/drama/214001203.txt",
+        "de":  "Wette, du hast Angst bekommen und bist weggerannt."
+    },
+    {
+        "id":  "patch/text/drama/214001205.txt",
+        "de":  "Das ist doch DEINE Masche."
+    },
+    {
+        "id":  "patch/text/drama/214001206.txt",
+        "de":  "Ich bin froh, dass es allen gut geht."
+    },
+    {
+        "id":  "patch/text/drama/214001207.txt",
+        "de":  "Wir sind auf Herzlose gestoßen."
+    },
+    {
+        "id":  "patch/text/drama/214001208.txt",
+        "de":  "Wir auch."
+    },
+    {
+        "id":  "patch/text/drama/214001209.txt",
+        "de":  "Aber keine Spur von echten Menschen."
+    },
+    {
+        "id":  "patch/text/drama/214001210.txt",
+        "de":  "Bei uns auch nicht."
+    },
+    {
+        "id":  "patch/text/drama/214001211.txt",
+        "de":  "Waren die Herzlosen stark?"
+    },
+    {
+        "id":  "patch/text/drama/214001213.txt",
+        "de":  "Ich sag\u0027s nicht gern,"
+    },
+    {
+        "id":  "patch/text/drama/214001214.txt",
+        "de":  "aber ich weiß nicht, ob selbst ein älterer\nSchüler allein gegen sie bestanden hätte."
+    },
+    {
+        "id":  "patch/text/drama/214001216.txt",
+        "de":  "Sollten wir dem Meister Bericht\nerstatten?"
+    },
+    {
+        "id":  "patch/text/drama/214001217.txt",
+        "de":  "Auf keinen Fall."
+    },
+    {
+        "id":  "patch/text/drama/214001219.txt",
+        "de":  "Finde ich auch. Lieber nicht."
+    },
+    {
+        "id":  "patch/text/drama/214001220.txt",
+        "de":  "Was machen wir also?"
+    },
+    {
+        "id":  "patch/text/drama/214001221.txt",
+        "de":  "Diese Mission ist ziemlich\ngefährlich, weißt du."
+    },
+    {
+        "id":  "patch/text/drama/214001222.txt",
+        "de":  "Wir sind Schlüsselschwert-\nträger, oder?"
+    },
+    {
+        "id":  "patch/text/drama/214001223.txt",
+        "de":  "Sehen wir einen Herzlosen,\nerledigen wir ihn."
+    },
+    {
+        "id":  "patch/text/drama/214001224.txt",
+        "de":  "Wir können nicht weglaufen,\nwenn es hart wird."
+    },
+    {
+        "id":  "patch/text/drama/214001225.txt",
+        "de":  "Der Meister hat uns alles über die\nHerzlosen beigebracht ..."
+    },
+    {
+        "id":  "patch/text/drama/214001226.txt",
+        "de":  "... und wie gefährlich sie sind."
+    },
+    {
+        "id":  "patch/text/drama/214001227.txt",
+        "de":  "Die vermissten Schüler wussten, was sie\nerwarten könnte, und waren zweifellos\ndarauf vorbereitet."
+    },
+    {
+        "id":  "patch/text/drama/214001228.txt",
+        "de":  "Und wir? Können wir das\nnicht auch?"
+    },
+    {
+        "id":  "patch/text/drama/214001229.txt",
+        "de":  "Haben wir nicht dieselbe Entschlossenheit und denselben Antrieb?"
+    },
+    {
+        "id":  "patch/text/drama/214001230.txt",
+        "de":  "Haben wir, und du hast recht. Aber wenn\nsich einer von euch in echter Gefahr\nsieht, lauft weg."
+    },
+    {
+        "id":  "patch/text/drama/214001231.txt",
+        "de":  "Dreht euch nicht um, wartet nicht auf\ndie anderen."
+    },
+    {
+        "id":  "patch/text/drama/214001232.txt",
+        "de":  "Lauft wie der Wind!"
+    },
+    {
+        "id":  "patch/text/drama/214001233.txt",
+        "de":  "Eraqus ..."
+    },
+    {
+        "id":  "patch/text/drama/214001234.txt",
+        "de":  "Eraqus ..."
+    },
+    {
+        "id":  "patch/text/drama/214001235.txt",
+        "de":  "Eraqus ..."
+    },
+    {
+        "id":  "patch/text/drama/214001236.txt",
+        "de":  "Eraqus ..."
+    },
+    {
+        "id":  "patch/text/drama/214001237.txt",
+        "de":  "Eraqus ..."
+    },
+    {
+        "id":  "patch/text/drama/214001238.txt",
+        "de":  "Versuchen wir, diesmal eine echte\nSpur zu finden."
+    },
+    {
+        "id":  "patch/text/drama/214001239.txt",
+        "de":  "Sollen wir die Gruppen tauschen?"
+    },
+    {
+        "id":  "patch/text/drama/214001301.txt",
+        "de":  "Na gut! Runde zwei."
+    },
+    {
+        "id":  "patch/text/drama/214001302.txt",
+        "de":  "Nur damit ich es weiß: Das mit dem Weg-\nlaufen war kein Witz, oder?"
+    },
+    {
+        "id":  "patch/text/drama/214001303.txt",
+        "de":  "Ach komm, Vor."
+    },
+    {
+        "id":  "patch/text/drama/214001304.txt",
+        "de":  "Weglaufen kann Eraqus doch\nam besten!"
+    },
+    {
+        "id":  "patch/text/drama/214001305.txt",
+        "de":  "Passt auf euch auf. Wir treffen\nuns bald wieder hier."
+    },
+    {
+        "id":  "main/text/drama/214001401.txt",
+        "de":  "Du gehst?"
+    },
+    {
+        "id":  "main/text/drama/214001402.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/214001404.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/214001406.txt",
+        "de":  "..."
+    },
+    {
+        "id":  "main/text/drama/214001413.txt",
+        "de":  "..."
+    },
+    {
+        "id":  "main/text/drama/214001417.txt",
+        "de":  "Wie auch immer."
+    },
+    {
+        "id":  "patch/text/drama/214001403.txt",
+        "de":  "Wir hatten gute Zeiten, was?"
+    },
+    {
+        "id":  "patch/text/drama/214001405.txt",
+        "de":  "Du musst nicht gehen."
+    },
+    {
+        "id":  "patch/text/drama/214001407.txt",
+        "de":  "Was passiert ist, war nicht\ndeine Schuld."
+    },
+    {
+        "id":  "patch/text/drama/214001408.txt",
+        "de":  "Ich will vor der Meisterprüfung nur\nmehr von der Welt da draußen sehen."
+    },
+    {
+        "id":  "patch/text/drama/214001409.txt",
+        "de":  "Bis dahin dauert\u0027s noch."
+    },
+    {
+        "id":  "patch/text/drama/214001410.txt",
+        "de":  "Außerdem hast du die Welt da draußen schon gesehen."
+    },
+    {
+        "id":  "patch/text/drama/214001411.txt",
+        "de":  "Nicht alles."
+    },
+    {
+        "id":  "patch/text/drama/214001412.txt",
+        "de":  "Wonach suchst du?"
+    },
+    {
+        "id":  "patch/text/drama/214001414.txt",
+        "de":  "Na gut, aber komm ja zurück.\nWir haben noch eine Rechnung\noffen."
+    },
+    {
+        "id":  "patch/text/drama/214001415.txt",
+        "de":  "Ich stehe bei 117 Siegen, 312\nNiederlagen und 8 Unentschieden."
+    },
+    {
+        "id":  "patch/text/drama/214001416.txt",
+        "de":  "Du meinst 107 Siege, 323 Niederlagen und 7 Unentschieden."
+    },
+    {
+        "id":  "patch/text/drama/214001418.txt",
+        "de":  "So ungefähr."
+    },
+    {
+        "id":  "patch/text/drama/214001419.txt",
+        "de":  "Meinst du das ernst?"
+    },
+    {
+        "id":  "patch/text/drama/214001420.txt",
+        "de":  "Wusste ich doch, dass du dich\numdrehst."
+    },
+    {
+        "id":  "patch/text/drama/214001421.txt",
+        "de":  "Bis bald, Kumpel."
+    },
+    {
+        "id":  "patch/text/drama/214001422.txt",
+        "de":  "Bis dann."
+    },
+    {
+        "id":  "main/text/drama/214001504.txt",
+        "de":  "Hm?"
+    },
+    {
+        "id":  "main/text/drama/214001512.txt",
+        "de":  "Ja ..."
+    },
+    {
+        "id":  "main/text/drama/214001515.txt",
+        "de":  "Und jetzt?"
+    },
+    {
+        "id":  "main/text/drama/214001518.txt",
+        "de":  "Hm?"
+    },
+    {
+        "id":  "main/text/drama/214001525.txt",
+        "de":  "Hm?"
+    },
+    {
+        "id":  "main/text/drama/214001533.txt",
+        "de":  "Ja ..."
+    },
+    {
+        "id":  "main/text/drama/214001536.txt",
+        "de":  "Und jetzt?"
+    },
+    {
+        "id":  "main/text/drama/214001539.txt",
+        "de":  "Hm?"
+    },
+    {
+        "id":  "main/text/drama/214001546.txt",
+        "de":  "Hm?"
+    },
+    {
+        "id":  "main/text/drama/214001554.txt",
+        "de":  "Ja ..."
+    },
+    {
+        "id":  "main/text/drama/214001557.txt",
+        "de":  "Und jetzt?"
+    },
+    {
+        "id":  "main/text/drama/214001560.txt",
+        "de":  "Hm?"
+    },
+    {
+        "id":  "patch/text/drama/214001501.txt",
+        "de":  "Ihr seid schon zurück?"
+    },
+    {
+        "id":  "patch/text/drama/214001502.txt",
+        "de":  "Wir sind gerade erst angekommen."
+    },
+    {
+        "id":  "patch/text/drama/214001503.txt",
+        "de":  "Wette, du hast Angst bekommen und bist weggerannt."
+    },
+    {
+        "id":  "patch/text/drama/214001505.txt",
+        "de":  "Das ist doch DEINE Masche."
+    },
+    {
+        "id":  "patch/text/drama/214001506.txt",
+        "de":  "Ich bin froh, dass es allen gut geht."
+    },
+    {
+        "id":  "patch/text/drama/214001507.txt",
+        "de":  "Wir sind auf Herzlose gestoßen."
+    },
+    {
+        "id":  "patch/text/drama/214001508.txt",
+        "de":  "Wir auch."
+    },
+    {
+        "id":  "patch/text/drama/214001509.txt",
+        "de":  "Aber keine Spur von echten Menschen."
+    },
+    {
+        "id":  "patch/text/drama/214001510.txt",
+        "de":  "Bei uns auch nicht."
+    },
+    {
+        "id":  "patch/text/drama/214001511.txt",
+        "de":  "Waren die Herzlosen stark?"
+    },
+    {
+        "id":  "patch/text/drama/214001513.txt",
+        "de":  "Ich sag\u0027s nicht gern,"
+    },
+    {
+        "id":  "patch/text/drama/214001514.txt",
+        "de":  "aber ich weiß nicht, ob selbst ein älterer\nSchüler allein gegen sie bestanden hätte."
+    },
+    {
+        "id":  "patch/text/drama/214001516.txt",
+        "de":  "Sollten wir dem Meister Bericht\nerstatten?"
+    },
+    {
+        "id":  "patch/text/drama/214001517.txt",
+        "de":  "Auf keinen Fall."
+    },
+    {
+        "id":  "patch/text/drama/214001519.txt",
+        "de":  "Finde ich auch. Lieber nicht."
+    },
+    {
+        "id":  "patch/text/drama/214001520.txt",
+        "de":  "Was machen wir also?"
+    },
+    {
+        "id":  "patch/text/drama/214001521.txt",
+        "de":  "Diese Mission ist ziemlich\ngefährlich, weißt du."
+    },
+    {
+        "id":  "patch/text/drama/214001522.txt",
+        "de":  "Ihr seid schon zurück?"
+    },
+    {
+        "id":  "patch/text/drama/214001523.txt",
+        "de":  "Wir sind gerade erst angekommen."
+    },
+    {
+        "id":  "patch/text/drama/214001524.txt",
+        "de":  "Wette, du hast Angst bekommen und bist weggerannt."
+    },
+    {
+        "id":  "patch/text/drama/214001526.txt",
+        "de":  "Das ist doch DEINE Masche."
+    },
+    {
+        "id":  "patch/text/drama/214001527.txt",
+        "de":  "Ich bin froh, dass es allen gut geht."
+    },
+    {
+        "id":  "patch/text/drama/214001528.txt",
+        "de":  "Wir sind auf Herzlose gestoßen."
+    },
+    {
+        "id":  "patch/text/drama/214001529.txt",
+        "de":  "Wir auch."
+    },
+    {
+        "id":  "patch/text/drama/214001530.txt",
+        "de":  "Aber keine Spur von echten Menschen."
+    },
+    {
+        "id":  "patch/text/drama/214001531.txt",
+        "de":  "Bei uns auch nicht."
+    },
+    {
+        "id":  "patch/text/drama/214001532.txt",
+        "de":  "Waren die Herzlosen stark?"
+    },
+    {
+        "id":  "patch/text/drama/214001534.txt",
+        "de":  "Ich sag\u0027s nicht gern,"
+    },
+    {
+        "id":  "patch/text/drama/214001535.txt",
+        "de":  "aber ich weiß nicht, ob selbst ein älterer\nSchüler allein gegen sie bestanden hätte."
+    },
+    {
+        "id":  "patch/text/drama/214001537.txt",
+        "de":  "Sollten wir dem Meister Bericht\nerstatten?"
+    },
+    {
+        "id":  "patch/text/drama/214001538.txt",
+        "de":  "Auf keinen Fall."
+    },
+    {
+        "id":  "patch/text/drama/214001540.txt",
+        "de":  "Finde ich auch. Lieber nicht."
+    },
+    {
+        "id":  "patch/text/drama/214001541.txt",
+        "de":  "Was machen wir also?"
+    },
+    {
+        "id":  "patch/text/drama/214001542.txt",
+        "de":  "Diese Mission ist ziemlich\ngefährlich, weißt du."
+    },
+    {
+        "id":  "patch/text/drama/214001543.txt",
+        "de":  "Ihr seid schon zurück?"
+    },
+    {
+        "id":  "patch/text/drama/214001544.txt",
+        "de":  "Wir sind gerade erst angekommen."
+    },
+    {
+        "id":  "patch/text/drama/214001545.txt",
+        "de":  "Wette, du hast Angst bekommen und bist weggerannt."
+    },
+    {
+        "id":  "patch/text/drama/214001547.txt",
+        "de":  "Das ist doch DEINE Masche."
+    },
+    {
+        "id":  "patch/text/drama/214001548.txt",
+        "de":  "Ich bin froh, dass es allen gut geht."
+    },
+    {
+        "id":  "patch/text/drama/214001549.txt",
+        "de":  "Wir sind auf Herzlose gestoßen."
+    },
+    {
+        "id":  "patch/text/drama/214001550.txt",
+        "de":  "Wir auch."
+    },
+    {
+        "id":  "patch/text/drama/214001551.txt",
+        "de":  "Aber keine Spur von echten Menschen."
+    },
+    {
+        "id":  "patch/text/drama/214001552.txt",
+        "de":  "Bei uns auch nicht."
+    },
+    {
+        "id":  "patch/text/drama/214001553.txt",
+        "de":  "Waren die Herzlosen stark?"
+    },
+    {
+        "id":  "patch/text/drama/214001555.txt",
+        "de":  "Ich sag\u0027s nicht gern,"
+    },
+    {
+        "id":  "patch/text/drama/214001556.txt",
+        "de":  "aber ich weiß nicht, ob selbst ein älterer\nSchüler allein gegen sie bestanden hätte."
+    },
+    {
+        "id":  "patch/text/drama/214001558.txt",
+        "de":  "Sollten wir dem Meister Bericht\nerstatten?"
+    },
+    {
+        "id":  "patch/text/drama/214001559.txt",
+        "de":  "Auf keinen Fall."
+    },
+    {
+        "id":  "patch/text/drama/214001561.txt",
+        "de":  "Finde ich auch. Lieber nicht."
+    },
+    {
+        "id":  "patch/text/drama/214001562.txt",
+        "de":  "Was machen wir also?"
+    },
+    {
+        "id":  "patch/text/drama/214001563.txt",
+        "de":  "Diese Mission ist ziemlich\ngefährlich, weißt du."
+    },
+    {
+        "id":  "patch/text/drama/214010101.txt",
+        "de":  "Ich habe nie wirklich darüber nachgedacht, wer ich bin."
+    },
+    {
+        "id":  "patch/text/drama/214010102.txt",
+        "de":  "Nicht, bis ich mich fragte, wer die anderen sind."
+    },
+    {
+        "id":  "patch/text/drama/214010103.txt",
+        "de":  "Tag für Tag verbringe ich meine Zeit mit denselben\nMitschülern im selben Klassenzimmer."
+    },
+    {
+        "id":  "patch/text/drama/214010104.txt",
+        "de":  "Die Tage sind friedlich und ein wenig langweilig,"
+    },
+    {
+        "id":  "patch/text/drama/214010105.txt",
+        "de":  "aber auch vertraut und behaglich."
+    },
+    {
+        "id":  "patch/text/drama/214010106.txt",
+        "de":  "Und doch ist mein neues Leben wie das alte."
+    },
+    {
+        "id":  "patch/text/drama/214010107.txt",
+        "de":  "Eine andere Welt,"
+    },
+    {
+        "id":  "patch/text/drama/214010108.txt",
+        "de":  "aber dieselben Tage, die sich immer\nund immer wiederholen."
+    },
+    {
+        "id":  "patch/text/drama/214010109.txt",
+        "de":  "Ich habe die Insel verlassen, um hierherzukommen, und doch ..."
+    },
+    {
+        "id":  "patch/text/drama/214010110.txt",
+        "de":  "Vielleicht liegt es nicht am Ort. Vielleicht liegt es an mir ..."
+    },
+    {
+        "id":  "patch/text/drama/214010111.txt",
+        "de":  "... und daran, wie ich mit anderen umgehe. Wie wir einander und die Welt um uns beeinflussen."
+    },
+    {
+        "id":  "patch/text/drama/214010112.txt",
+        "de":  "Vielleicht ist es das, was unsere Herzen formt und wer wir sind ... und wer wir sein werden."
+    }
+]

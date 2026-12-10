@@ -1,0 +1,858 @@
+[
+    {
+        "id":  "patch/text/drama/214030201.txt",
+        "de":  "Na toll, jetzt ist es offiziell.\nIch habe mich verlaufen."
+    },
+    {
+        "id":  "patch/text/drama/214030202.txt",
+        "de":  "Aber ich habe dieses tolle Schloss gefunden!"
+    },
+    {
+        "id":  "patch/text/drama/214030203.txt",
+        "de":  "Ob wohl jemand zu Hause ist?"
+    },
+    {
+        "id":  "patch/text/drama/214030204.txt",
+        "de":  "Oh, ich glaube, ich höre jemanden."
+    },
+    {
+        "id":  "main/text/drama/214030305.txt",
+        "de":  "Vielleicht ..."
+    },
+    {
+        "id":  "patch/text/drama/214030301.txt",
+        "de":  "Was wollt Ihr nun wissen,\nmeine Königin?"
+    },
+    {
+        "id":  "patch/text/drama/214030302.txt",
+        "de":  "Spieglein, Spieglein an der Wand,\nwer herrscht auf ewig über das Land?"
+    },
+    {
+        "id":  "patch/text/drama/214030303.txt",
+        "de":  "Ihr, meine Gebieterin."
+    },
+    {
+        "id":  "patch/text/drama/214030304.txt",
+        "de":  "Wow, dieser Spiegel kennt\nalle Antworten!"
+    },
+    {
+        "id":  "patch/text/drama/214030306.txt",
+        "de":  "kann er auch mir helfen."
+    },
+    {
+        "id":  "main/text/drama/214030410.txt",
+        "de":  "Oh, danke!"
+    },
+    {
+        "id":  "patch/text/drama/214030401.txt",
+        "de":  "Wer bist du? Und was\nglotzt du so!?"
+    },
+    {
+        "id":  "patch/text/drama/214030402.txt",
+        "de":  "Ach, ärger ... äh, nein,\nbeachte ihn nicht."
+    },
+    {
+        "id":  "patch/text/drama/214030403.txt",
+        "de":  "Ja, schön, dich kennen-\nzulernen!"
+    },
+    {
+        "id":  "patch/text/drama/214030404.txt",
+        "de":  "Wir dachten, ihr könntet\nHilfe gebrauchen."
+    },
+    {
+        "id":  "patch/text/drama/214030405.txt",
+        "de":  "Also ist jemand hinter diesem\nFelsen eingeschlossen ..."
+    },
+    {
+        "id":  "patch/text/drama/214030406.txt",
+        "de":  "Was hast du vor?"
+    },
+    {
+        "id":  "patch/text/drama/214030407.txt",
+        "de":  "Keine schlechte Idee."
+    },
+    {
+        "id":  "patch/text/drama/214030408.txt",
+        "de":  "Ein Schlüsselschwert könnte\nhelfen."
+    },
+    {
+        "id":  "patch/text/drama/214030409.txt",
+        "de":  "Oder auch nicht ...?"
+    },
+    {
+        "id":  "patch/text/drama/214030411.txt",
+        "de":  "Ha-ha-hatschi!"
+    },
+    {
+        "id":  "patch/text/drama/214030412.txt",
+        "de":  "*schnief* Es war furchtbar\nstaubig."
+    },
+    {
+        "id":  "patch/text/drama/214030413.txt",
+        "de":  "Uaaah ..."
+    },
+    {
+        "id":  "patch/text/drama/214030414.txt",
+        "de":  "Ja, da drin war\u0027s zu dunkel,\num gut zu schlafen."
+    },
+    {
+        "id":  "patch/text/drama/214030415.txt",
+        "de":  "Wir sind euch mächtig dankbar\nfür eure Hilfe, Freunde!"
+    },
+    {
+        "id":  "patch/text/drama/214030416.txt",
+        "de":  "Pah! Wir hätten das auch\nallein geschafft."
+    },
+    {
+        "id":  "patch/text/drama/214030417.txt",
+        "de":  "Aber ... ich schätze, wir\nsollten uns bedanken."
+    },
+    {
+        "id":  "patch/text/drama/214030418.txt",
+        "de":  "Jetzt können wir alle sieben\nwieder an die Arbeit gehen."
+    },
+    {
+        "id":  "patch/text/drama/214030419.txt",
+        "de":  "Sieben, was? Genau wie wir."
+    },
+    {
+        "id":  "patch/text/drama/214030420.txt",
+        "de":  "Das war klasse!"
+    },
+    {
+        "id":  "patch/text/drama/214030421.txt",
+        "de":  "Wir bekommen Besuch."
+    },
+    {
+        "id":  "patch/text/drama/214030422.txt",
+        "de":  "Ach, du meine Güte! Was\ndenn jetzt schon wieder!?"
+    },
+    {
+        "id":  "patch/text/drama/214030423.txt",
+        "de":  "Wenn das nicht aufhört, stürzt\ndie ganze Mine ein!"
+    },
+    {
+        "id":  "patch/text/drama/214030424.txt",
+        "de":  "Bringt euch in Sicherheit!"
+    },
+    {
+        "id":  "patch/text/drama/214030425.txt",
+        "de":  "Glaubst du, es hat den\nEinsturz verursacht?"
+    },
+    {
+        "id":  "patch/text/drama/214030426.txt",
+        "de":  "Keine Ahnung, aber jetzt\nbleibt uns nur noch eins –"
+    },
+    {
+        "id":  "patch/text/drama/214030427.txt",
+        "de":  "Es verdreschen!"
+    },
+    {
+        "id":  "main/text/drama/214030518.txt",
+        "de":  "Wer bist du?"
+    },
+    {
+        "id":  "main/text/drama/214030530.txt",
+        "de":  "Was!?"
+    },
+    {
+        "id":  "main/text/drama/214030531.txt",
+        "de":  "Hä!?"
+    },
+    {
+        "id":  "main/text/drama/214030532.txt",
+        "de":  "Hey!"
+    },
+    {
+        "id":  "patch/text/drama/214030501.txt",
+        "de":  "Das ist er also."
+    },
+    {
+        "id":  "patch/text/drama/214030502.txt",
+        "de":  "Was wollt ihr wissen?"
+    },
+    {
+        "id":  "patch/text/drama/214030503.txt",
+        "de":  "Oh, darf ich zuerst?"
+    },
+    {
+        "id":  "patch/text/drama/214030504.txt",
+        "de":  "Ich will wissen, wie ich Xehanort\nim Schach schlage!"
+    },
+    {
+        "id":  "patch/text/drama/214030505.txt",
+        "de":  "... Eraqus."
+    },
+    {
+        "id":  "patch/text/drama/214030506.txt",
+        "de":  "... Eraqus."
+    },
+    {
+        "id":  "patch/text/drama/214030507.txt",
+        "de":  "Bitte ignoriere ihn."
+    },
+    {
+        "id":  "patch/text/drama/214030508.txt",
+        "de":  "Ooch ..."
+    },
+    {
+        "id":  "patch/text/drama/214030509.txt",
+        "de":  "Wir suchen einige Mitschüler,\ndie verschwunden sind."
+    },
+    {
+        "id":  "patch/text/drama/214030510.txt",
+        "de":  "Weißt du, wo sie sind?"
+    },
+    {
+        "id":  "patch/text/drama/214030511.txt",
+        "de":  "Die Freunde, die ihr sucht,\nreisen hierhin und dorthin."
+    },
+    {
+        "id":  "patch/text/drama/214030512.txt",
+        "de":  "Auf getrennten Pfaden ziehen\nsie allein dahin."
+    },
+    {
+        "id":  "patch/text/drama/214030513.txt",
+        "de":  "Sie sind also auf sich allein gestellt."
+    },
+    {
+        "id":  "patch/text/drama/214030514.txt",
+        "de":  "Versuchen wir, wenigstens einen\nvon ihnen aufzuspüren."
+    },
+    {
+        "id":  "patch/text/drama/214030515.txt",
+        "de":  "Kannst du uns sagen, wo Vidar ist?"
+    },
+    {
+        "id":  "patch/text/drama/214030516.txt",
+        "de":  "Derjenige –"
+    },
+    {
+        "id":  "patch/text/drama/214030517.txt",
+        "de":  "Schweig! Muss ich dich erinnern,\nwem du dienst!?"
+    },
+    {
+        "id":  "patch/text/drama/214030519.txt",
+        "de":  "Unverschämter Junge! Von diesem\nSchloss aus herrsche ich über alles."
+    },
+    {
+        "id":  "patch/text/drama/214030520.txt",
+        "de":  "Oh, äh ..."
+    },
+    {
+        "id":  "patch/text/drama/214030521.txt",
+        "de":  "Also, wir – äh – wir haben von dem Spiegel\ngehört und wollten ihn uns ansehen."
+    },
+    {
+        "id":  "patch/text/drama/214030522.txt",
+        "de":  "Dürfen wir ihm ein paar Fragen\nstellen?"
+    },
+    {
+        "id":  "patch/text/drama/214030523.txt",
+        "de":  "Ihr dringt in meine Burg ein und wagt\nes, um einen Gefallen zu bitten?"
+    },
+    {
+        "id":  "patch/text/drama/214030524.txt",
+        "de":  "Der Spiegel gehört mir ..."
+    },
+    {
+        "id":  "patch/text/drama/214030525.txt",
+        "de":  "... mir ganz allein!"
+    },
+    {
+        "id":  "patch/text/drama/214030526.txt",
+        "de":  "Hmm ... Aber ihr dürft euch ihm\ndieses eine Mal nähern ..."
+    },
+    {
+        "id":  "patch/text/drama/214030527.txt",
+        "de":  "... wenn ihr wollt."
+    },
+    {
+        "id":  "patch/text/drama/214030528.txt",
+        "de":  "Ich habe ein mieses Gefühl\ndabei."
+    },
+    {
+        "id":  "patch/text/drama/214030529.txt",
+        "de":  "Spieglein, Spieglein an der Wand,\nverschlinge diese Narren allesamt!"
+    },
+    {
+        "id":  "patch/text/drama/214030533.txt",
+        "de":  "Ein Spiel mit schwarzen und\nweißen Figuren namens Alba\nund Ater, und –"
+    },
+    {
+        "id":  "main/text/drama/214030603.txt",
+        "de":  "Vorsicht!"
+    },
+    {
+        "id":  "main/text/drama/214030609.txt",
+        "de":  "Natürlich!"
+    },
+    {
+        "id":  "patch/text/drama/214030601.txt",
+        "de":  "Wo sind wir?"
+    },
+    {
+        "id":  "patch/text/drama/214030602.txt",
+        "de":  "Jedenfalls nicht im Schloss,\nso viel ist sicher."
+    },
+    {
+        "id":  "patch/text/drama/214030604.txt",
+        "de":  "Es ist der Zauberspiegel!"
+    },
+    {
+        "id":  "patch/text/drama/214030605.txt",
+        "de":  "Warum stinkt er so nach\nDunkelheit?"
+    },
+    {
+        "id":  "patch/text/drama/214030606.txt",
+        "de":  "Ich bezweifle, dass er jetzt noch\nunsere Fragen beantwortet."
+    },
+    {
+        "id":  "patch/text/drama/214030607.txt",
+        "de":  "Seid ihr zwei bereit?"
+    },
+    {
+        "id":  "patch/text/drama/214030608.txt",
+        "de":  "Na klar!"
+    },
+    {
+        "id":  "main/text/drama/214030702.txt",
+        "de":  "Ich glaube schon."
+    },
+    {
+        "id":  "main/text/drama/214030721.txt",
+        "de":  "Hm?"
+    },
+    {
+        "id":  "main/text/drama/214030726.txt",
+        "de":  "Was ist?"
+    },
+    {
+        "id":  "main/text/drama/214030727.txt",
+        "de":  "Du wirst sehen."
+    },
+    {
+        "id":  "main/text/drama/214030729.txt",
+        "de":  "Was sagst du?"
+    },
+    {
+        "id":  "patch/text/drama/214030701.txt",
+        "de":  "Sind wir zurück?"
+    },
+    {
+        "id":  "patch/text/drama/214030703.txt",
+        "de":  "Puh! Sie scheint auch weg zu sein."
+    },
+    {
+        "id":  "patch/text/drama/214030704.txt",
+        "de":  "Gut, finden wir heraus, wo\nVidar ist."
+    },
+    {
+        "id":  "patch/text/drama/214030705.txt",
+        "de":  "Das ist nicht nötig."
+    },
+    {
+        "id":  "patch/text/drama/214030706.txt",
+        "de":  "Hallo, alle zusammen."
+    },
+    {
+        "id":  "patch/text/drama/214030707.txt",
+        "de":  "Vidar!"
+    },
+    {
+        "id":  "patch/text/drama/214030708.txt",
+        "de":  "Wir haben dich gesucht!"
+    },
+    {
+        "id":  "patch/text/drama/214030709.txt",
+        "de":  "Ich dachte mir, dass ihr kommt."
+    },
+    {
+        "id":  "patch/text/drama/214030710.txt",
+        "de":  "Meister Odin hat euch geschickt,\nnicht wahr?"
+    },
+    {
+        "id":  "patch/text/drama/214030711.txt",
+        "de":  "Ja. ... Moment, du wusstest es? Warum\nbist du dann nicht nach Hause gekommen?"
+    },
+    {
+        "id":  "patch/text/drama/214030712.txt",
+        "de":  "Bist du allein?"
+    },
+    {
+        "id":  "patch/text/drama/214030713.txt",
+        "de":  "Du musst Xehanort sein."
+    },
+    {
+        "id":  "patch/text/drama/214030714.txt",
+        "de":  "Der Fremde."
+    },
+    {
+        "id":  "patch/text/drama/214030715.txt",
+        "de":  "Ich verstehe, warum du dem\nMeister aufgefallen bist."
+    },
+    {
+        "id":  "patch/text/drama/214030716.txt",
+        "de":  "Du hast etwas ... Besonderes\nan dir."
+    },
+    {
+        "id":  "patch/text/drama/214030717.txt",
+        "de":  "Und du, Vor."
+    },
+    {
+        "id":  "patch/text/drama/214030718.txt",
+        "de":  "Dich beschäftigt etwas,\nnicht wahr?"
+    },
+    {
+        "id":  "patch/text/drama/214030719.txt",
+        "de":  "Du fragst dich, ob du wirklich zu\ndiesen Freunden gehörst."
+    },
+    {
+        "id":  "patch/text/drama/214030720.txt",
+        "de":  "Warum schließt du dich dann\nnicht uns an?"
+    },
+    {
+        "id":  "patch/text/drama/214030722.txt",
+        "de":  "Wovon redest du?"
+    },
+    {
+        "id":  "patch/text/drama/214030723.txt",
+        "de":  "Kommst du nicht mit uns\nzurück?"
+    },
+    {
+        "id":  "patch/text/drama/214030724.txt",
+        "de":  "Ich kann nicht. Noch nicht."
+    },
+    {
+        "id":  "patch/text/drama/214030725.txt",
+        "de":  "Ich muss noch etwas\nerledigen."
+    },
+    {
+        "id":  "patch/text/drama/214030728.txt",
+        "de":  "Ich brauche deine Hilfe."
+    },
+    {
+        "id":  "patch/text/drama/214030730.txt",
+        "de":  "Ich ... ich gehöre ..."
+    },
+    {
+        "id":  "patch/text/drama/214030731.txt",
+        "de":  "Vor, du kommst doch mit uns,\noder?"
+    },
+    {
+        "id":  "patch/text/drama/214030732.txt",
+        "de":  "Weißt du, ich ... ich habe dem\nSpiegel selbst eine Frage gestellt."
+    },
+    {
+        "id":  "main/text/drama/214030801.txt",
+        "de":  "Vielleicht ..."
+    },
+    {
+        "id":  "main/text/drama/214030808.txt",
+        "de":  "Das stimmt nicht!"
+    },
+    {
+        "id":  "patch/text/drama/214030802.txt",
+        "de":  "kann er auch mir helfen."
+    },
+    {
+        "id":  "patch/text/drama/214030803.txt",
+        "de":  "Darf ich dich etwas fragen?"
+    },
+    {
+        "id":  "patch/text/drama/214030804.txt",
+        "de":  "Was willst du wissen?"
+    },
+    {
+        "id":  "patch/text/drama/214030805.txt",
+        "de":  "Werde ich je eine Schlüsselschwertmeisterin?"
+    },
+    {
+        "id":  "patch/text/drama/214030806.txt",
+        "de":  "Bei deinen Freunden liegt dein Herz,\nzufrieden und frei von Schmerz."
+    },
+    {
+        "id":  "patch/text/drama/214030807.txt",
+        "de":  "In bequemer, träger Ruh\nschreitest du nicht vorwärts zu."
+    },
+    {
+        "id":  "patch/text/drama/214030809.txt",
+        "de":  "Ich will genauso eine Schlüsselschwert-\nmeisterin werden wie alle anderen."
+    },
+    {
+        "id":  "patch/text/drama/214030810.txt",
+        "de":  "Hör auf, dir Dinge auszudenken!"
+    },
+    {
+        "id":  "patch/text/drama/214030811.txt",
+        "de":  "Keine Macht hab ich, als zu offenbaren,\nwas wahr ist."
+    },
+    {
+        "id":  "patch/text/drama/214030812.txt",
+        "de":  "... Oh."
+    },
+    {
+        "id":  "patch/text/drama/214030901.txt",
+        "de":  "In letzter Zeit merke ich langsam,\nwas ich wirklich fühle."
+    },
+    {
+        "id":  "patch/text/drama/214030902.txt",
+        "de":  "Ich mag, was wir jetzt haben, aber wenn\nwir alle weiterlernen und irgendwann die\nPrüfung bestehen,"
+    },
+    {
+        "id":  "patch/text/drama/214030903.txt",
+        "de":  "gehen wir getrennte Wege."
+    },
+    {
+        "id":  "patch/text/drama/214030904.txt",
+        "de":  "Und ich weiß nicht, ob ich\ndafür bereit bin."
+    },
+    {
+        "id":  "patch/text/drama/214030905.txt",
+        "de":  "Vor, du und ich –"
+    },
+    {
+        "id":  "patch/text/drama/214030906.txt",
+        "de":  "wir werden uns nie ändern."
+    },
+    {
+        "id":  "patch/text/drama/214030907.txt",
+        "de":  "Stimmt doch, oder?"
+    },
+    {
+        "id":  "patch/text/drama/214030908.txt",
+        "de":  "Veränderung ist unvermeidlich."
+    },
+    {
+        "id":  "patch/text/drama/214030909.txt",
+        "de":  "Du solltest sie annehmen und\nlernen, neue Beziehungen\naufzubauen."
+    },
+    {
+        "id":  "patch/text/drama/214030910.txt",
+        "de":  "... Das hättest du nicht sagen\nsollen."
+    },
+    {
+        "id":  "patch/text/drama/214030911.txt",
+        "de":  "Danke, Eraqus."
+    },
+    {
+        "id":  "patch/text/drama/214030912.txt",
+        "de":  "Danke, Xehanort."
+    },
+    {
+        "id":  "patch/text/drama/214030913.txt",
+        "de":  "... Ich habe mich entschieden."
+    },
+    {
+        "id":  "patch/text/drama/214030914.txt",
+        "de":  "Je länger ich in dieser Blase bleibe,\ndesto schwerer fällt mir der Abschied."
+    },
+    {
+        "id":  "patch/text/drama/214030915.txt",
+        "de":  "Gehen wir, Vidar."
+    },
+    {
+        "id":  "patch/text/drama/214030916.txt",
+        "de":  "Ihr Herz und ihr Verstand\nhaben entschieden."
+    },
+    {
+        "id":  "patch/text/drama/214030917.txt",
+        "de":  "Vor ..."
+    },
+    {
+        "id":  "main/text/drama/214031001.txt",
+        "de":  "Also ..."
+    },
+    {
+        "id":  "patch/text/drama/214031002.txt",
+        "de":  "Warum wollt ihr alle Schlüssel-\nschwertmeister werden?"
+    },
+    {
+        "id":  "patch/text/drama/214031003.txt",
+        "de":  "Anfangs war es eher eine\nVerpflichtung."
+    },
+    {
+        "id":  "patch/text/drama/214031004.txt",
+        "de":  "Wie eine Familientradition."
+    },
+    {
+        "id":  "patch/text/drama/214031005.txt",
+        "de":  "Aber jetzt weiß ich in meinem Herzen,\ndass ich einer werden muss, um der\nDunkelheit ein für alle Mal ein Ende zu setzen."
+    },
+    {
+        "id":  "patch/text/drama/214031006.txt",
+        "de":  "Ganz schön ernst, was?"
+    },
+    {
+        "id":  "patch/text/drama/214031007.txt",
+        "de":  "Für mich ist es einfach. Ich\nwill das Richtige tun."
+    },
+    {
+        "id":  "patch/text/drama/214031008.txt",
+        "de":  "Ich finde auch, dass Macht und\nGerechtigkeit zusammengehören."
+    },
+    {
+        "id":  "patch/text/drama/214031009.txt",
+        "de":  "Mein Traum ist es, zu lernen und\nzu erkunden."
+    },
+    {
+        "id":  "patch/text/drama/214031010.txt",
+        "de":  "Wenn ich Schlüsselschwertmeister werde,\nkann ich alle Welten selbst sehen."
+    },
+    {
+        "id":  "patch/text/drama/214031011.txt",
+        "de":  "Ich will beschützen, was\nmir wichtig ist."
+    },
+    {
+        "id":  "patch/text/drama/214031012.txt",
+        "de":  "Was ihr alle gesagt habt."
+    },
+    {
+        "id":  "patch/text/drama/214031013.txt",
+        "de":  "Außerdem will ich die höhere\nOrdnung wahren."
+    },
+    {
+        "id":  "patch/text/drama/214031014.txt",
+        "de":  "So einfach ist das."
+    },
+    {
+        "id":  "patch/text/drama/214031015.txt",
+        "de":  "Ich will wieder sehen können."
+    },
+    {
+        "id":  "patch/text/drama/214031016.txt",
+        "de":  "Moment,"
+    },
+    {
+        "id":  "patch/text/drama/214031017.txt",
+        "de":  "warum musst du dafür\nSchlüsselschwertmeister werden?"
+    },
+    {
+        "id":  "patch/text/drama/214031018.txt",
+        "de":  "Schön, sag\u0027s mir eben nicht. Vor,\nwas ist mit dir?"
+    },
+    {
+        "id":  "patch/text/drama/214031019.txt",
+        "de":  "Oh,"
+    },
+    {
+        "id":  "patch/text/drama/214031020.txt",
+        "de":  "ich? Ich ..."
+    },
+    {
+        "id":  "patch/text/drama/214031021.txt",
+        "de":  "Ich verrat\u0027s nicht!"
+    },
+    {
+        "id":  "patch/text/drama/214031022.txt",
+        "de":  "Wünsche gehen nicht in Erfüllung,\nwenn man sie laut ausspricht."
+    },
+    {
+        "id":  "patch/text/drama/214031023.txt",
+        "de":  "Jetzt wird also keiner von euch\nSchlüsselschwertmeister.\nHa!"
+    },
+    {
+        "id":  "patch/text/drama/214031024.txt",
+        "de":  "Hey! Das ist unfair!"
+    },
+    {
+        "id":  "patch/text/drama/214031025.txt",
+        "de":  "Ich weiß nicht, warum."
+    },
+    {
+        "id":  "patch/text/drama/214031026.txt",
+        "de":  "Aber ... ich habe Freunde ..."
+    },
+    {
+        "id":  "patch/text/drama/214031101.txt",
+        "de":  ""
+    },
+    {
+        "id":  "patch/text/drama/214031201.txt",
+        "de":  "Was willst du wissen?"
+    },
+    {
+        "id":  "patch/text/drama/214031202.txt",
+        "de":  "Erkennst du mich?"
+    },
+    {
+        "id":  "patch/text/drama/214031203.txt",
+        "de":  "Damals ein Knabe, nun ein Mann."
+    },
+    {
+        "id":  "patch/text/drama/214031204.txt",
+        "de":  "Weniger Haar ziert dein Haupt,\ndoch man erkennt dich."
+    },
+    {
+        "id":  "patch/text/drama/214031205.txt",
+        "de":  "Ein Zeichen meiner Entschlossenheit."
+    },
+    {
+        "id":  "patch/text/drama/214031206.txt",
+        "de":  "Was willst du noch wissen?"
+    },
+    {
+        "id":  "patch/text/drama/214031207.txt",
+        "de":  "Im Laufe der Jahre habe ich\nviele Gefährten verloren."
+    },
+    {
+        "id":  "patch/text/drama/214031208.txt",
+        "de":  "Manche sind gestorben, andere wählten einen anderen Weg."
+    },
+    {
+        "id":  "patch/text/drama/214031209.txt",
+        "de":  "Doch einen besonderen Platz in meinem Herzen haben stets ..."
+    },
+    {
+        "id":  "patch/text/drama/214031210.txt",
+        "de":  "... jene Freunde, denen ich als Junge nur in meinen Träumen begegnete."
+    },
+    {
+        "id":  "patch/text/drama/214031211.txt",
+        "de":  "Ach, all meine Mühen, sie zu finden, waren vergebens."
+    },
+    {
+        "id":  "patch/text/drama/214031212.txt",
+        "de":  "Ich kenne nicht einmal ihre Namen. Doch ihre Gesichter sehe ich\nnoch immer."
+    },
+    {
+        "id":  "patch/text/drama/214031213.txt",
+        "de":  "Ich frage dich: Haben sie je existiert,"
+    },
+    {
+        "id":  "patch/text/drama/214031214.txt",
+        "de":  "oder waren sie nur ein Hirngespinst meiner Fantasie?"
+    },
+    {
+        "id":  "patch/text/drama/214031215.txt",
+        "de":  "Viel liegt jenseits unserer Welt,\nnoch mehr jenseits unserer Zeit,"
+    },
+    {
+        "id":  "patch/text/drama/214031216.txt",
+        "de":  "Manche weilen in dieser Welt,\nihre Stunde ist noch nicht so weit."
+    },
+    {
+        "id":  "patch/text/drama/214031217.txt",
+        "de":  "Wie kannst du dir sicher sein?"
+    },
+    {
+        "id":  "patch/text/drama/214031218.txt",
+        "de":  "Ohne auch nur ihre Namen zu kennen?"
+    },
+    {
+        "id":  "patch/text/drama/214031219.txt",
+        "de":  "Dein Herz spricht klarer als deine Worte."
+    },
+    {
+        "id":  "patch/text/drama/214031220.txt",
+        "de":  "Wo sind sie jetzt?"
+    },
+    {
+        "id":  "patch/text/drama/214031221.txt",
+        "de":  "Ja, wo nur?"
+    },
+    {
+        "id":  "patch/text/drama/214031222.txt",
+        "de":  "Inmitten eines Meeres aus Schlüsseln auf weitem, kargem Land"
+    },
+    {
+        "id":  "patch/text/drama/214031223.txt",
+        "de":  "steht ein Junge, der großes Licht und große Dunkelheit trägt."
+    },
+    {
+        "id":  "patch/text/drama/214031224.txt",
+        "de":  "Der Schlüsselschwertfriedhof!"
+    },
+    {
+        "id":  "patch/text/drama/214040101.txt",
+        "de":  "Die Gebote verwehren uns solches\nWissen aus gutem Grund."
+    },
+    {
+        "id":  "patch/text/drama/214040102.txt",
+        "de":  "Warum strebst du nach dem χ-Schwert?"
+    },
+    {
+        "id":  "patch/text/drama/214040103.txt",
+        "de":  "Willst du alle Welten in Dunkelheit hüllen und sie zu nichts verwandeln?!"
+    },
+    {
+        "id":  "patch/text/drama/214040104.txt",
+        "de":  "Aber laut der Legende hat die Dunkelheit\ndie Welt schon einmal bedeckt."
+    },
+    {
+        "id":  "patch/text/drama/214040105.txt",
+        "de":  "Wir wissen so wenig über den Schlüsselschwertkrieg – nur, dass er erst der Anfang war. Inmitten dieser Krise wurde ein kostbares Licht gefunden."
+    },
+    {
+        "id":  "patch/text/drama/214040106.txt",
+        "de":  "Eine merkwürdige Geschichte – und eine, die es wert ist, erforscht zu werden."
+    },
+    {
+        "id":  "patch/text/drama/214040107.txt",
+        "de":  "Man sagt, aus Zerstörung entsteht Schöpfung. Was würde dann ein weiterer Schlüsselschwertkrieg bringen?"
+    },
+    {
+        "id":  "patch/text/drama/214040108.txt",
+        "de":  "Wenn die Dunkelheit hereinbricht, werden wir des kostbaren Lichts würdig sein, von dem die Legende spricht?"
+    },
+    {
+        "id":  "patch/text/drama/214040109.txt",
+        "de":  "Ich muss diese Antworten haben."
+    },
+    {
+        "id":  "patch/text/drama/214040110.txt",
+        "de":  "Das χ-Schwert muss geschmiedet und mit ihm das Tor zum Schlüsselschwertkrieg geöffnet werden!"
+    },
+    {
+        "id":  "patch/text/drama/214040111.txt",
+        "de":  "Narr ... Du würdest aus bloßer Neugier\neine Apokalypse riskieren?"
+    },
+    {
+        "id":  "patch/text/drama/214040112.txt",
+        "de":  "Das werde ich niemals zulassen, Xehanort.\nNicht, solange ich lebe!"
+    },
+    {
+        "id":  "patch/text/drama/214040113.txt",
+        "de":  "Aber wieder einmal verstehst\ndu alles falsch, Eraqus."
+    },
+    {
+        "id":  "patch/text/drama/214040114.txt",
+        "de":  "Dunkelheit ist ein Anfang,\nverstehst du, kein Ende."
+    },
+    {
+        "id":  "patch/text/drama/214040115.txt",
+        "de":  "Bei der Geburt tritt jeder von uns aus der Dunkelheit in eine Welt des Lichts, nicht wahr?"
+    },
+    {
+        "id":  "patch/text/drama/214040116.txt",
+        "de":  "Poetische Ausreden!"
+    },
+    {
+        "id":  "patch/text/drama/214040117.txt",
+        "de":  "Wenn Worte dich nicht umstimmen,"
+    },
+    {
+        "id":  "patch/text/drama/214040118.txt",
+        "de":  "dann nur eines."
+    },
+    {
+        "id":  "patch/text/drama/214040119.txt",
+        "de":  "Grah!"
+    },
+    {
+        "id":  "patch/text/drama/214040120.txt",
+        "de":  "Diese Macht ..."
+    },
+    {
+        "id":  "patch/text/drama/214040121.txt",
+        "de":  "Hat dich die Dunkelheit verschlungen, Xehanort?"
+    },
+    {
+        "id":  "patch/text/drama/214040122.txt",
+        "de":  "Nicht deine Sorge."
+    },
+    {
+        "id":  "patch/text/drama/214040123.txt",
+        "de":  "Ich wusste es. Xehanort – er konnte\nnie davon ablassen."
+    }
+]

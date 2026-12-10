@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/104500002.txt",
+        "de":  "Gesamt-Login-Bonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104500003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104500004.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104500005.txt",
+        "de":  "Tag"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104500006.txt",
+        "de":  "Belohnung Tag %d: %s x %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104500007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104500008.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104500010.txt",
+        "de":  "Titel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104501006.txt",
+        "de":  "Belohnung Tag ${1:%d}: ${2:%s} x ${3:%d}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600001.txt",
+        "de":  "Mehr Medaillen-Drops"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600002.txt",
+        "de":  "Mehr EXP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600003.txt",
+        "de":  "Mehr Fähigkeits-EXP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600004.txt",
+        "de":  "Mehr Materialien"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600005.txt",
+        "de":  "Mehr Munny-Drops"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600006.txt",
+        "de":  "Mehr Raid-Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600007.txt",
+        "de":  "Weniger AP-Verbrauch"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600008.txt",
+        "de":  "(Begegnungsrate mit Omega-Raid-Bossen um %d erhöht)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600009.txt",
+        "de":  "(Raid-Level erhöht)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600010.txt",
+        "de":  "Mehr Lux"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600011.txt",
+        "de":  "Mehr Fusions-EXP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600012.txt",
+        "de":  "Bessere Fusionswerte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600013.txt",
+        "de":  "Bessere Fusionsfähigkeiten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600014.txt",
+        "de":  "Weniger Fusionskosten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600015.txt",
+        "de":  "Weniger AP für Kolosseum-Kämpfe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104600016.txt",
+        "de":  "(Höhere Chance auf Fähigkeit überschreiben)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700001.txt",
+        "de":  "Avatar-Link"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700002.txt",
+        "de":  "Mit einem Avatar-Link kannst du deinen KINGDOM HEARTS χ-Avatar\nin KINGDOM HEARTS Unchained χ nutzen.\n(Eine Link-Nummer muss erzeugt und in beiden Spielen eingegeben werden.)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700003.txt",
+        "de":  "Link-Nummer erzeugen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700004.txt",
+        "de":  "Link-Nummer eingeben"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700005.txt",
+        "de":  "Link-Nummer erzeugen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700006.txt",
+        "de":  "Eine Link-Nummer für KINGDOM HEARTS Unchained χ wurde erzeugt.\nBitte gib den Code in KINGDOM HEARTS χ ein.\n(Die Link-Nummer läuft nach 5 Minuten ab.)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700007.txt",
+        "de":  "Link-Nummer eingeben"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700008.txt",
+        "de":  "Bitte bestätige die in KINGDOM HEARTS χ erzeugte Link-Nummer.\n(Die Link-Nummer läuft nach 5 Minuten ab.)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700009.txt",
+        "de":  "Bestätigen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700010.txt",
+        "de":  "Die Link-Nummer wurde bestätigt.\nBitte melde dich in KINGDOM HEARTS χ an, um dies abzuschließen.\n(Die Bestätigung wird evtl. nicht sofort übernommen.)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700011.txt",
+        "de":  "Die Link-Nummer von KINGDOM HEARTS Unchained χ\nwurde in KINGDOM HEARTS χ bestätigt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700013.txt",
+        "de":  "Link deaktivieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700014.txt",
+        "de":  "Der Link mit KINGDOM HEARTS χ ist aktiv.\nMöchtest du die Einstellung ändern?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700015.txt",
+        "de":  "Der Link wurde deaktiviert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700016.txt",
+        "de":  "Dein KINGDOM HEARTS χ-Avatar ist jetzt verfügbar.\n(Wähle „Ändern“, um auf deinen Avatar zuzugreifen.)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700017.txt",
+        "de":  "Die Link-Nummer konnte nicht bestätigt werden.\n(Nach 3 Fehlversuchen wirst du für 10 Minuten gesperrt.)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700018.txt",
+        "de":  "Bitte versuche es in 10 Minuten erneut."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104700019.txt",
+        "de":  "Dein Avatar-Link mit KINGDOM HEARTS χ ist aktiv."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104800001.txt",
+        "de":  "Mit diesem Avatar fortfahren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104800002.txt",
+        "de":  "Fortfahren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104800003.txt",
+        "de":  "Code existiert nicht."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810001.txt",
+        "de":  "Geh über das Menü in den Shop!\nDort bekommst du mit Juwelen seltene Medaillen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810002.txt",
+        "de":  "Steigere das Level deiner Medaillen! Geh im Menü\nauf „Ausrüstung“ und tippe auf „Level Up“!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810003.txt",
+        "de":  "Steige im Level auf, um Avatar-Tafeln freizu-\nschalten. Tippe im Menü auf „Avatar-Tafeln“!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810004.txt",
+        "de":  "Du kannst jetzt dein Schlüsselschwert verbessern!\nTippe im Menü auf „Ausrüstung“!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810005.txt",
+        "de":  "Besiege den Raid-Boss für jede Menge Lux!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810101.txt",
+        "de":  "Tippe, um dich den Herzlosen zu nähern!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810102.txt",
+        "de":  "Tippe auf einen Herzlosen, um ihn anzugreifen, oder\nirgendwo auf den Bildschirm für ein zufälliges Ziel!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810103.txt",
+        "de":  "Greife mit Medaillen an! Wenn alle Medaillen\nbenutzt sind, ist der Gegner am Zug."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810104.txt",
+        "de":  "Wische über eine leuchtende Medaille für einen Spezialangriff!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810105.txt",
+        "de":  "Folge der ZIEL-Markierung und besiege\nden Gegner, um die Quest abzuschließen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810106.txt",
+        "de":  "Schließe eine Quest ab, um die\nnächste freizuschalten! Weiter so!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810107.txt",
+        "de":  "Greife Herzlose an, um Lux zu sammeln und aufzusteigen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810108.txt",
+        "de":  "Besiege Gegner vor ihrem Zug für\nviel Lux und Angriffs-Preise!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810109.txt",
+        "de":  "Jedes Attribut hat Stärken und Schwächen.\nGreife Gegner mit blinkendem Symbol für mehr Schaden an!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810111.txt",
+        "de":  "Geh im Menü auf „Ausrüstung“ und tippe auf\n„Medaillen tauschen“, um dich auszurüsten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810112.txt",
+        "de":  "Ziehe eine Medaille in einen Platz, um sie auszurüsten.\nManche Plätze geben Attribut-Boosts!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810113.txt",
+        "de":  "Wische, um alle Gegner anzugreifen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810116.txt",
+        "de":  "Gestalte deinen Avatar mit\nAvatar-Teilen ganz nach Wunsch!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810118.txt",
+        "de":  "Attribut-Boosts des Schlüsselschwerts erhöht! Verbessere\nes weiter, um mehr Plätze freizuschalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810120.txt",
+        "de":  "Greife seine Arme an, damit er kurz nicht zurück-\nschlagen kann. Ziele auf den Kopf, um ihn zu besiegen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810121.txt",
+        "de":  "Raid-Bosse werden mit jedem Sieg stärker.\nStärkere Raid-Bosse lassen bessere Items fallen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810122.txt",
+        "de":  "Neues Schlüsselschwert! Jedes Schlüsselschwert\nhat eigene Stärken – nutze sie alle!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810123.txt",
+        "de":  "Entwickle eine Medaille auf max. Level,\num sie weiter zu leveln!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810124.txt",
+        "de":  "Das Kolosseum ist geöffnet! Teste deine\nStärke und sieh, wie weit du kommst!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810125.txt",
+        "de":  "Willst du an die Spitze? Besiege alle Gegner\nin 1 Runde und überspringe Runden!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810126.txt",
+        "de":  "Es gibt fünf Unions. Arbeite mit den Mitgliedern\ndeiner Union zusammen für große Taten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810127.txt",
+        "de":  "Teile eine Medaille, die deine Freunde\nauf Quests mitnehmen können!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810128.txt",
+        "de":  "Wähle die Medaille zum Verbessern\nund tippe auf „Level Up“!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810129.txt",
+        "de":  "Du kannst den Spezialangriff von Medaillen ab 3★\nverstärken. Fusioniere sie mit derselben Medaille!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810130.txt",
+        "de":  "Schalte mit Avatar-Münzen Felder frei, um\nWerte zu steigern und Avatar-Teile zu erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810131.txt",
+        "de":  "Für abgeschlossene Quests erhältst\ndu Juwelen als Belohnung!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810132.txt",
+        "de":  "Chatte mit Gruppenmitgliedern und\ntauscht Spieltipps aus!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810133.txt",
+        "de":  "Alle 25 abgeschlossenen Quests erhältst du ein\nOrichalcum! Verbessere damit dein Schlüsselschwert!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810134.txt",
+        "de":  "Fusioniere gleiche 6★-Medaillen, um den\nSpezialangriffsbonus zu maximieren!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810135.txt",
+        "de":  "Wähle die Medaille eines Freundes,\num sie auf deine Quest mitzunehmen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810136.txt",
+        "de":  "Rüste deine neue Medaille aus!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810137.txt",
+        "de":  "Jetzt bist du bereit –\ndeine nächste Quest wartet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810138.txt",
+        "de":  "Tippe auf „Menü“, um zu verschiedenen Bildschirmen\nzu springen. Probier die Questauswahl aus!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810139.txt",
+        "de":  "Das waren die Grundlagen! Viel Glück!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810140.txt",
+        "de":  "Gib Juwelen aus und erhalte starke Medaillen\nfür bessere Ausrüstung!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810142.txt",
+        "de":  "Probier dein neues, stärkeres Schlüsselschwert aus!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810143.txt",
+        "de":  "Sammle Angriffs-Preise, um die Leiste zu füllen. Ist\nsie voll, kannst du einen starken Angriff entfesseln!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810145.txt",
+        "de":  "Stell dich dem Profi-Modus und du wirst\nmit einem Schlüsselschwert belohnt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810146.txt",
+        "de":  "Lies die Bedingungen jeder Quest und\nwähle deine Ausrüstung passend."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810147.txt",
+        "de":  "Speichere bis zu 3 Medaillen-Sets pro Schlüssel-\nschwert und wähle das beste für jede Quest!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810148.txt",
+        "de":  "Schalte den Spezialangriffsbonus einer Medaille\nfrei, um deinen Nova-Angriff zu verbessern!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810149.txt",
+        "de":  "Jetzt starten: mit anderen spielen\nMit Gruppe starten: mit Gruppenmitgliedern spielen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810151.txt",
+        "de":  "Manche Medaillen können mehr als\neine Eigenschaft haben!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810215.txt",
+        "de":  "Medaillen steigen durch Fusion im Level auf. Fusioniere\nMedaillen gleichen Attributs für noch mehr EXP!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810216.txt",
+        "de":  "Steige im Level auf, um Felder auf deinen\nAvatar-Tafeln freizuschalten! Probier\u0027s aus!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104810227.txt",
+        "de":  "Teile eine starke Medaille mit deinen\nFreunden, um ihnen zu helfen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820100.txt",
+        "de":  "Neu!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820101.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820102.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820103.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820104.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820105.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820106.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820107.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820108.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820109.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820110.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820111.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820112.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820113.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820114.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820115.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820116.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820117.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820118.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820119.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104820120.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104840001.txt",
+        "de":  "Quests"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104840002.txt",
+        "de":  "Ausprobieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104840003.txt",
+        "de":  "Ausprobieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104840004.txt",
+        "de":  "Ausprobieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104840005.txt",
+        "de":  "Kolosseum"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900001.txt",
+        "de":  "Übertragung abgeschlossen!\n\nDu kehrst zum\nTitelbildschirm zurück."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900002.txt",
+        "de":  "Für dieses Konto sind keine\nSpieldaten gesichert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900004.txt",
+        "de":  "Angemeldet"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900005.txt",
+        "de":  "Du bist jetzt bei Facebook angemeldet.\n\nDu kannst dich mit Freunden verbinden, Leute\neinladen, deinen Fortschritt posten und\ndeine Daten über Facebook sichern.\n\nMit einer Sicherung in deinem Facebook-\nKonto kannst du deine Daten auf ein\nanderes Gerät übertragen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900006.txt",
+        "de":  "Dieses Facebook-Konto wird bereits verwendet.\nBitte registriere ein anderes Facebook-Konto."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900007.txt",
+        "de":  "Von Facebook abmelden?\n\nDu kannst dich dann nicht mehr mit\nFreunden verbinden, Leute einladen,\nFortschritt posten, Daten sichern\noder auf deine Sicherung über\nFacebook zugreifen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900008.txt",
+        "de":  "Abmelden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900009.txt",
+        "de":  "Du hast dich von Facebook abgemeldet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900010.txt",
+        "de":  "Teilen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900011.txt",
+        "de":  "Auf Facebook teilen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900012.txt",
+        "de":  "Kommentar"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900013.txt",
+        "de":  "Max. %d Zeichen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900014.txt",
+        "de":  "Bild"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900015.txt",
+        "de":  "Anmeldung fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900016.txt",
+        "de":  "Auf Facebook geteilt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900017.txt",
+        "de":  "Gib einen Kommentar ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900018.txt",
+        "de":  "Zugriff fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900019.txt",
+        "de":  "Zugriff fehlgeschlagen.\nBitte versuche es später erneut."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104900020.txt",
+        "de":  "Die Facebook-App ist\nnicht installiert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910001.txt",
+        "de":  "Twitter"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910002.txt",
+        "de":  "Angemeldet"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910004.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910005.txt",
+        "de":  "Profilbild"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910006.txt",
+        "de":  "Abmelden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910008.txt",
+        "de":  "Du hast dich von Twitter abgemeldet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910009.txt",
+        "de":  "Tweeten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910010.txt",
+        "de":  "Auf Twitter posten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910011.txt",
+        "de":  "Kommentare"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910012.txt",
+        "de":  "*Max. %d Zeichen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910013.txt",
+        "de":  "Bild"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910014.txt",
+        "de":  "Twitter-Anmeldung fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910015.txt",
+        "de":  "Tweet gepostet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910016.txt",
+        "de":  "Bitte gib einen Kommentar ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910017.txt",
+        "de":  "Verbindung zu Twitter fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910018.txt",
+        "de":  "Verbindung zu Twitter fehlgeschlagen.\nBitte versuche es später erneut."
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910019.txt",
+        "de":  "AN"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910020.txt",
+        "de":  "AUS"
+    },
+    {
+        "id":  "misc_mp4/text/ui/104910021.txt",
+        "de":  "Autorisierung fehlgeschlagen.\nBitte melde dich erneut an."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105000001.txt",
+        "de":  "Ein Verbindungsfehler ist aufgetreten.\n\nBitte prüfe deine Netzwerkverbindung\nund versuche es erneut."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105000002.txt",
+        "de":  "Ein Serverfehler ist aufgetreten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105000003.txt",
+        "de":  "Suche einen Ort mit stabiler\nVerbindung und versuche es erneut."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105000004.txt",
+        "de":  "Wiederholen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105000005.txt",
+        "de":  "Suche einen Ort mit stabiler\nVerbindung und versuche es erneut.\nNeu verbinden?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105000006.txt",
+        "de":  "Fehlercode: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105000007.txt",
+        "de":  "Bitte starte die App an einem Ort\nmit stabiler Verbindung neu."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105000008.txt",
+        "de":  "Bitte prüfe deine Verbindung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105000009.txt",
+        "de":  "Speicherfehler. Bitte prüfe den\nfreien Speicher deines Geräts."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105000010.txt",
+        "de":  "Fehler in den Stammdaten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105000011.txt",
+        "de":  "Chatserver-Fehler."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100001.txt",
+        "de":  "Produktinformationen konnten nicht abgerufen werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100002.txt",
+        "de":  "Kauf fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100003.txt",
+        "de":  "Kauf abgebrochen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100004.txt",
+        "de":  "Wiederherstellung fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100005.txt",
+        "de":  "Keine Kaufinformationen vorhanden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100006.txt",
+        "de":  "Kaufinformationen sind fehlerhaft."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100007.txt",
+        "de":  "Transaktion unterbrochen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100008.txt",
+        "de":  "Du hast eine offene Transaktion.\nBitte schließe sie ab."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100009.txt",
+        "de":  "Transaktion abgeschlossen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100010.txt",
+        "de":  "Transaktion fehlgeschlagen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100011.txt",
+        "de":  "Du hast dieses Item bereits gekauft.\n\nUm es erneut zu kaufen, versuche es später\nan einem Ort mit stabiler Verbindung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100012.txt",
+        "de":  "Ungültiges Item."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105100013.txt",
+        "de":  "Transaktion abgeschlossen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/105200001.txt",
+        "de":  "AP voll aufgefüllt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105200002.txt",
+        "de":  "Ein spannendes Event hat begonnen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105200003.txt",
+        "de":  "Hilf anderen, einen Raid-Boss zu besiegen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105300001.txt",
+        "de":  "Kampf-Log"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105300002.txt",
+        "de":  "Abenteuer-Log"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105300003.txt",
+        "de":  "Avatar-Tafel-Log"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105300004.txt",
+        "de":  "Ranglisten-Log"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310001.txt",
+        "de":  "Gespielte Tage"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310002.txt",
+        "de":  "Tage in Folge gespielt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310003.txt",
+        "de":  "Munny gesamt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310004.txt",
+        "de":  "Avatar-Münzen gesamt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/105310005.txt",
+        "de":  "Munny ausgegeben"
+    }
+]

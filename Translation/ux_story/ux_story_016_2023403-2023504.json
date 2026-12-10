@@ -1,0 +1,922 @@
+[
+    {
+        "id":  "main/text/drama/202340301.txt",
+        "de":  "Hallo!"
+    },
+    {
+        "id":  "main/text/drama/202340302.txt",
+        "de":  "Ich mache aus diesen Blumen Kronen\nfür meine sieben kleinen Freunde."
+    },
+    {
+        "id":  "main/text/drama/202340303.txt",
+        "de":  "Oh, die hier ist für jemand Besonderen."
+    },
+    {
+        "id":  "main/text/drama/202340304.txt",
+        "de":  "Und keine Sorge. Du bekommst\nauch eine."
+    },
+    {
+        "id":  "main/text/drama/202340401.txt",
+        "de":  "Da hat aber jemand hart gearbeitet!"
+    },
+    {
+        "id":  "main/text/drama/202340402.txt",
+        "de":  "Ich sollte lieber aufpassen ..."
+    },
+    {
+        "id":  "main/text/drama/202340403.txt",
+        "de":  "... sonst bist bald DU der Held von allen."
+    },
+    {
+        "id":  "main/text/drama/202340404.txt",
+        "de":  "Herc!"
+    },
+    {
+        "id":  "main/text/drama/202340405.txt",
+        "de":  "Sag nicht so was! Willst du\nmir etwa Bauchschmerzen\nmachen?"
+    },
+    {
+        "id":  "main/text/drama/202340406.txt",
+        "de":  "Es stimmt doch, Phil."
+    },
+    {
+        "id":  "main/text/drama/202340407.txt",
+        "de":  "Vielleicht bekomme ich\nKonkurrenz."
+    },
+    {
+        "id":  "main/text/drama/202340408.txt",
+        "de":  "Dann hab ich drei Worte für dich:"
+    },
+    {
+        "id":  "main/text/drama/202340409.txt",
+        "de":  "Training fängt jetzt an!"
+    },
+    {
+        "id":  "main/text/drama/202340410.txt",
+        "de":  "${PLAYER}, ich würde gern plaudern, aber –"
+    },
+    {
+        "id":  "main/text/drama/202340411.txt",
+        "de":  "Die Uhr tickt!"
+    },
+    {
+        "id":  "main/text/drama/202340412.txt",
+        "de":  "Das ist mein Stichwort. Muss los!"
+    },
+    {
+        "id":  "main/text/drama/202340501.txt",
+        "de":  "Oje! Du hast mich gefunden."
+    },
+    {
+        "id":  "main/text/drama/202340502.txt",
+        "de":  "Nun, für heute habe ich genug Verstecken gespielt."
+    },
+    {
+        "id":  "main/text/drama/202340503.txt",
+        "de":  "Hm, was machen wir als Nächstes?"
+    },
+    {
+        "id":  "main/text/drama/202340504.txt",
+        "de":  "Oh, ich weiß!"
+    },
+    {
+        "id":  "main/text/drama/202340505.txt",
+        "de":  "Wir spielen der gemeinen alten Königin\neinen Streich und verstecken etwas von ihr.\nJa, ihr Zepter!"
+    },
+    {
+        "id":  "main/text/drama/202340506.txt",
+        "de":  "Keine Sorge."
+    },
+    {
+        "id":  "main/text/drama/202340507.txt",
+        "de":  "Alice hat eine andere\nVerabredung."
+    },
+    {
+        "id":  "main/text/drama/202340508.txt",
+        "de":  "Alles mit Tee und Hüten\nund Nichtgeburtstagen."
+    },
+    {
+        "id":  "main/text/drama/202340509.txt",
+        "de":  "Du darfst dir keine Sorgen machen."
+    },
+    {
+        "id":  "main/text/drama/202340510.txt",
+        "de":  "Ich behalte sie im Auge. Sogar in beiden Augen."
+    },
+    {
+        "id":  "main/text/drama/202340511.txt",
+        "de":  "Langeweile ist ein so tückischer Feind."
+    },
+    {
+        "id":  "main/text/drama/202340512.txt",
+        "de":  "Vielleicht kannst du sie besiegen,\nwie du die anderen besiegst."
+    },
+    {
+        "id":  "main/text/drama/202340601.txt",
+        "de":  "Hallo, Freund! Lange nicht\ngesehen."
+    },
+    {
+        "id":  "main/text/drama/202340602.txt",
+        "de":  "Schön, dich wiederzusehen."
+    },
+    {
+        "id":  "main/text/drama/202340603.txt",
+        "de":  "Du bist hergekommen, um uns zu suchen?"
+    },
+    {
+        "id":  "main/text/drama/202340604.txt",
+        "de":  "Hat bestimmt eine Weile gedauert."
+    },
+    {
+        "id":  "main/text/drama/202340605.txt",
+        "de":  "Wir haben Glück. Mit dem fliegenden\nTeppich kommen wir im Nu\nziemlich weit."
+    },
+    {
+        "id":  "main/text/drama/202340606.txt",
+        "de":  "Wir überlegen sogar, ein paar Nachbarländer zu besuchen."
+    },
+    {
+        "id":  "main/text/drama/202340607.txt",
+        "de":  "Du weißt schon, Sehenswürdigkeiten ansehen, Neues erleben, wie der Dschinni."
+    },
+    {
+        "id":  "main/text/drama/202340608.txt",
+        "de":  "Ja, ich kann es kaum erwarten, neue\nLeute zu treffen. Wir können\nso viel lernen."
+    },
+    {
+        "id":  "main/text/drama/202340609.txt",
+        "de":  "Könnt ihr zwei das mal lassen!?"
+    },
+    {
+        "id":  "main/text/drama/202340610.txt",
+        "de":  "Aber keine Sorge, für neue\nAbenteuer habe ich immer\nZeit!"
+    },
+    {
+        "id":  "main/text/drama/202340701.txt",
+        "de":  "Das Schlüsselschwert birgt die\nKraft des Lichts –\fdie Kraft, die Dunkelheit zu vertreiben."
+    },
+    {
+        "id":  "main/text/drama/202340702.txt",
+        "de":  "Nicht jeder kann ein Schlüsselschwert führen."
+    },
+    {
+        "id":  "main/text/drama/202340703.txt",
+        "de":  "Du wurdest wegen des Lichts in deinem\nHerzen erwählt, und jetzt ist dein Schlüssel-\nschwert erfüllt von genau diesem Licht."
+    },
+    {
+        "id":  "main/text/drama/202340704.txt",
+        "de":  "Dank dir sind deine Freunde wohlauf."
+    },
+    {
+        "id":  "main/text/drama/202340705.txt",
+        "de":  "Du machst das gut, Kleines."
+    },
+    {
+        "id":  "main/text/drama/202340706.txt",
+        "de":  "Oh, und ich habe eine Kleinigkeit für dich."
+    },
+    {
+        "id":  "main/text/drama/202340707.txt",
+        "de":  "Ta-ta-taaa!"
+    },
+    {
+        "id":  "main/text/drama/202340708.txt",
+        "de":  "Wir sind ein tolles Team, du und ich."
+    },
+    {
+        "id":  "main/text/drama/202340801.txt",
+        "de":  "Tut mir leid, dass ihr warten musstet."
+    },
+    {
+        "id":  "main/text/drama/202340802.txt",
+        "de":  "Sieht aus, als hättet ihr Spaß."
+    },
+    {
+        "id":  "main/text/drama/202340803.txt",
+        "de":  "Hey, Leute!"
+    },
+    {
+        "id":  "main/text/drama/202340804.txt",
+        "de":  "Trotz allem, was passiert ist,\nhatten wir diesen Sommer\nviel Spaß."
+    },
+    {
+        "id":  "main/text/drama/202340805.txt",
+        "de":  "Meine Sommerferien sind\nendlich vorbei, Kupo!"
+    },
+    {
+        "id":  "main/text/drama/202340806.txt",
+        "de":  "Das mag stimmen ..."
+    },
+    {
+        "id":  "main/text/drama/202340807.txt",
+        "de":  "... aber ich habe noch ein letztes\nbisschen Sommerspaß für uns alle."
+    },
+    {
+        "id":  "main/text/drama/202340808.txt",
+        "de":  "Bämm!"
+    },
+    {
+        "id":  "main/text/drama/202340809.txt",
+        "de":  "Ist das – ?"
+    },
+    {
+        "id":  "main/text/drama/202340810.txt",
+        "de":  "Das Meersalzeis vom\nChef!"
+    },
+    {
+        "id":  "main/text/drama/202340811.txt",
+        "de":  "Das habe ich vor ein paar\nTagen gekauft."
+    },
+    {
+        "id":  "main/text/drama/202340812.txt",
+        "de":  "Du bist also schuld, dass es\nausverkauft war!"
+    },
+    {
+        "id":  "main/text/drama/202340813.txt",
+        "de":  "Jep!"
+    },
+    {
+        "id":  "main/text/drama/202340814.txt",
+        "de":  "Ich dachte nicht, dass wir so\nlange warten müssten, bis\nwir es essen können, aber ..."
+    },
+    {
+        "id":  "main/text/drama/202340815.txt",
+        "de":  "Na, ihr wisst ja, was\npassiert ist."
+    },
+    {
+        "id":  "main/text/drama/202340816.txt",
+        "de":  "Allerdings, Kupo!"
+    },
+    {
+        "id":  "main/text/drama/202340817.txt",
+        "de":  "Das ist der perfekte Weg ..."
+    },
+    {
+        "id":  "main/text/drama/202340818.txt",
+        "de":  "... den Sommer ausklingen zu lassen!"
+    },
+    {
+        "id":  "main/text/drama/202340819.txt",
+        "de":  "Übrigens, wie läuft\u0027s mit den Hausaufgaben?"
+    },
+    {
+        "id":  "main/text/drama/202340820.txt",
+        "de":  "Hausaufgaben? Ich dachte, du hast gesagt,\ndas war nur Ablenkung."
+    },
+    {
+        "id":  "main/text/drama/202340821.txt",
+        "de":  "Das war es, aber ich habe auch gesagt, dass es Hausaufgaben sind."
+    },
+    {
+        "id":  "main/text/drama/202340822.txt",
+        "de":  "Ihr bekommt das Eis ... nachdem ihr eure Aufgabe erledigt habt."
+    },
+    {
+        "id":  "main/text/drama/202340823.txt",
+        "de":  "Neiiin!"
+    },
+    {
+        "id":  "main/text/drama/202340824.txt",
+        "de":  "Neiiin!"
+    },
+    {
+        "id":  "main/text/drama/202340825.txt",
+        "de":  "Wie ...?"
+    },
+    {
+        "id":  "main/text/drama/202340826.txt",
+        "de":  "Wie ... ist das passiert?"
+    },
+    {
+        "id":  "main/text/drama/202340827.txt",
+        "de":  "Weil ... wir unseren Sommer genießen wollten, Kupo.\fUnd das hieß: keine Arbeit."
+    },
+    {
+        "id":  "main/text/drama/202340828.txt",
+        "de":  "Das Eis fängt an zu schmelzen."
+    },
+    {
+        "id":  "main/text/drama/202340829.txt",
+        "de":  "Na gut! Kommt, bringen wir\nes hinter uns."
+    },
+    {
+        "id":  "main/text/drama/202340830.txt",
+        "de":  "Esst nicht mein Eis,\nwährend ich weg bin!"
+    },
+    {
+        "id":  "main/text/drama/202340831.txt",
+        "de":  "Vergiss das Eis und konzentrier\ndich auf die Mission, Kupo!"
+    },
+    {
+        "id":  "main/text/drama/202341001.txt",
+        "de":  "Wie ich sehe, bist du mit ihm verbunden."
+    },
+    {
+        "id":  "main/text/drama/202341002.txt",
+        "de":  "Wenn die Zeit gekommen ist, findest du mich hier."
+    },
+    {
+        "id":  "main/text/drama/202341101.txt",
+        "de":  "Warum ...!"
+    },
+    {
+        "id":  "main/text/drama/202341102.txt",
+        "de":  "Warum ändert sich das Ende ..."
+    },
+    {
+        "id":  "main/text/drama/202341103.txt",
+        "de":  "... niemals!?"
+    },
+    {
+        "id":  "main/text/drama/202341104.txt",
+        "de":  "Weil ich wusste, dass du aus der Zukunft kommen würdest, Malefiz."
+    },
+    {
+        "id":  "main/text/drama/202341105.txt",
+        "de":  "Wer ist da? Zeig\ndich!"
+    },
+    {
+        "id":  "main/text/drama/202341106.txt",
+        "de":  "Du kannst mich nennen ..."
+    },
+    {
+        "id":  "main/text/drama/202341107.txt",
+        "de":  "Dunkelheit."
+    },
+    {
+        "id":  "main/text/drama/202341108.txt",
+        "de":  "Dunkelheit?"
+    },
+    {
+        "id":  "main/text/drama/202341109.txt",
+        "de":  "Wie seltsam."
+    },
+    {
+        "id":  "main/text/drama/202341110.txt",
+        "de":  "Es ist klar, warum du hier bist, Malefiz."
+    },
+    {
+        "id":  "main/text/drama/202341111.txt",
+        "de":  "Du willst deine demütigende Niederlage aus der Geschichte tilgen ..."
+    },
+    {
+        "id":  "main/text/drama/202341112.txt",
+        "de":  "... und die sieben Herzen reinen Lichts sammeln."
+    },
+    {
+        "id":  "main/text/drama/202341113.txt",
+        "de":  "..."
+    },
+    {
+        "id":  "main/text/drama/202341114.txt",
+        "de":  "Aber die Vergangenheit zu ändern ist nicht so\neinfach, wie du denkst."
+    },
+    {
+        "id":  "main/text/drama/202341115.txt",
+        "de":  "Für Zeitreisen gibt es Regeln."
+    },
+    {
+        "id":  "main/text/drama/202341116.txt",
+        "de":  "Man kann nur in eine Zeit zurückkehren, in der eine Version von einem existiert."
+    },
+    {
+        "id":  "main/text/drama/202341117.txt",
+        "de":  "Doch dafür muss man zuerst Herz und\nKörper trennen."
+    },
+    {
+        "id":  "main/text/drama/202341118.txt",
+        "de":  "Als dieser Junge dein Herz mit seinem\nSchlüsselschwert durchbohrte ..."
+    },
+    {
+        "id":  "main/text/drama/202341119.txt",
+        "de":  "erinnertest du dich an das, was du von dem alten\nSchlüsselschwertträger gelernt hattest, nicht wahr?"
+    },
+    {
+        "id":  "main/text/drama/202341120.txt",
+        "de":  "Du dachtest, du könntest es endlich nutzen,\num durch die Zeit zu reisen."
+    },
+    {
+        "id":  "main/text/drama/202341121.txt",
+        "de":  "Vielleicht."
+    },
+    {
+        "id":  "main/text/drama/202341122.txt",
+        "de":  "Aber der Meister wusste, dass du diese Methode nutzen würdest, um in die Vergangenheit zu gelangen."
+    },
+    {
+        "id":  "main/text/drama/202341123.txt",
+        "de":  "Deshalb wurde das Verwunschene Reich\nin der realen Welt ..."
+    },
+    {
+        "id":  "main/text/drama/202341124.txt",
+        "de":  "... vor dem Schlüsselschwertkrieg nie erschaffen."
+    },
+    {
+        "id":  "main/text/drama/202341125.txt",
+        "de":  "Genug!"
+    },
+    {
+        "id":  "main/text/drama/202341126.txt",
+        "de":  "Willst du damit sagen, das ist eine Falle!?"
+    },
+    {
+        "id":  "main/text/drama/202341201.txt",
+        "de":  "In der Tat. Weißt du ..."
+    },
+    {
+        "id":  "main/text/drama/202341202.txt",
+        "de":  "Vor dem Schlüsselschwertkrieg besiegten Schlüsselschwertträger Monster und sammelten Licht ..."
+    },
+    {
+        "id":  "main/text/drama/202341203.txt",
+        "de":  "... aus den Welten der Zukunft, die man\nim Buch der Prophezeiungen sah."
+    },
+    {
+        "id":  "main/text/drama/202341301.txt",
+        "de":  "Doch nach dem Krieg ..."
+    },
+    {
+        "id":  "main/text/drama/202341302.txt",
+        "de":  "... verschwanden der Meister und die Meister der Prophezeiung ..."
+    },
+    {
+        "id":  "main/text/drama/202341303.txt",
+        "de":  "... und die tragischen Erinnerungen der übrigen Schlüsselschwertträger wurden überschrieben."
+    },
+    {
+        "id":  "main/text/drama/202341304.txt",
+        "de":  "Die Welten aus dem Buch der Prophezeiungen wurden unerreichbar."
+    },
+    {
+        "id":  "main/text/drama/202341305.txt",
+        "de":  "Doch in den Daten wurden die Welten neu erschaffen ..."
+    },
+    {
+        "id":  "main/text/drama/202341306.txt",
+        "de":  "... auch Welten, die der realen\nWelt unbekannt waren."
+    },
+    {
+        "id":  "main/text/drama/202341401.txt",
+        "de":  "Unmöglich!"
+    },
+    {
+        "id":  "main/text/drama/202341402.txt",
+        "de":  "Willst du damit sagen, dass dies nicht die\nreale Welt ist?"
+    },
+    {
+        "id":  "main/text/drama/202341403.txt",
+        "de":  "Nein."
+    },
+    {
+        "id":  "main/text/drama/202341404.txt",
+        "de":  "Dies ist eine Welt aus Daten."
+    },
+    {
+        "id":  "main/text/drama/202341405.txt",
+        "de":  "Was hier geschrieben steht, kann nicht geändert werden."
+    },
+    {
+        "id":  "main/text/drama/202341406.txt",
+        "de":  "Ich verstehe."
+    },
+    {
+        "id":  "main/text/drama/202341407.txt",
+        "de":  "Du hast mich also hier gefangen, fern der\nrealen Welt, weil du meine Macht\nfürchtest."
+    },
+    {
+        "id":  "main/text/drama/202341408.txt",
+        "de":  "Nicht ganz."
+    },
+    {
+        "id":  "main/text/drama/202341409.txt",
+        "de":  "Nicht deine Macht habe ich\ngefürchtet ..."
+    },
+    {
+        "id":  "main/text/drama/202341410.txt",
+        "de":  "... sondern dass du das Wissen\nder Vergangenheit in die\nZukunft trägst."
+    },
+    {
+        "id":  "main/text/drama/202341411.txt",
+        "de":  "Deshalb wurden hier nur sechs Welten mit\nHerzen reinen Lichts erschaffen."
+    },
+    {
+        "id":  "main/text/drama/202341412.txt",
+        "de":  "Ich wollte nicht, dass du erfährst, was in\nder siebten Welt geschieht."
+    },
+    {
+        "id":  "main/text/drama/202341413.txt",
+        "de":  "Wie interessant."
+    },
+    {
+        "id":  "main/text/drama/202341414.txt",
+        "de":  "Und was hast du nun mit mir\nvor? Mich in dieser „Daten“-\nWelt gefangen halten?"
+    },
+    {
+        "id":  "main/text/drama/202341415.txt",
+        "de":  "Nein, das kann ich nicht."
+    },
+    {
+        "id":  "main/text/drama/202341416.txt",
+        "de":  "Du musst in deine ursprüngliche\nZeit zurückkehren."
+    },
+    {
+        "id":  "main/text/drama/202341417.txt",
+        "de":  "Aber eine Reise in die Zukunft ist\nunmöglich!"
+    },
+    {
+        "id":  "main/text/drama/202341418.txt",
+        "de":  "Es gibt einen Weg."
+    },
+    {
+        "id":  "main/text/drama/202350101.txt",
+        "de":  "..."
+    },
+    {
+        "id":  "main/text/drama/202350102.txt",
+        "de":  "Was ist los?"
+    },
+    {
+        "id":  "main/text/drama/202350103.txt",
+        "de":  "Oh, hey."
+    },
+    {
+        "id":  "main/text/drama/202350104.txt",
+        "de":  "Worüber wolltest du reden? Ich habe\nBücher, die gelesen werden wollen."
+    },
+    {
+        "id":  "main/text/drama/202350105.txt",
+        "de":  "Ich mache es kurz."
+    },
+    {
+        "id":  "main/text/drama/202350106.txt",
+        "de":  "Wo ist Lauriam?"
+    },
+    {
+        "id":  "main/text/drama/202350107.txt",
+        "de":  "Er kommt nicht."
+    },
+    {
+        "id":  "main/text/drama/202350108.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/202350109.txt",
+        "de":  "Sollten wir das dann nicht\nein andermal machen?"
+    },
+    {
+        "id":  "main/text/drama/202350110.txt",
+        "de":  "Hm. Mir wäre lieber, wir wären\ndafür alle fünf hier."
+    },
+    {
+        "id":  "main/text/drama/202350111.txt",
+        "de":  "Lauriam sagt, er unterstützt dich, was\nauch immer passiert."
+    },
+    {
+        "id":  "main/text/drama/202350112.txt",
+        "de":  "Hä?"
+    },
+    {
+        "id":  "main/text/drama/202350113.txt",
+        "de":  "Ganz einfach."
+    },
+    {
+        "id":  "main/text/drama/202350114.txt",
+        "de":  "Er glaubt an dich,\nHerr Anführer."
+    },
+    {
+        "id":  "main/text/drama/202350115.txt",
+        "de":  "Aber hier ist JEDER ein\nAnführer."
+    },
+    {
+        "id":  "main/text/drama/202350116.txt",
+        "de":  "Da hast du wohl recht. Na, fangen\nwir erst mal an."
+    },
+    {
+        "id":  "main/text/drama/202350117.txt",
+        "de":  "O-okay."
+    },
+    {
+        "id":  "main/text/drama/202350118.txt",
+        "de":  "Als wir Unionsführer wurden ..."
+    },
+    {
+        "id":  "main/text/drama/202350119.txt",
+        "de":  "... haben wir alle ein Exemplar des\nRegelbuchs bekommen."
+    },
+    {
+        "id":  "main/text/drama/202350120.txt",
+        "de":  "Erinnert ihr euch an den Abschnitt über\nShift Pride?"
+    },
+    {
+        "id":  "main/text/drama/202350121.txt",
+        "de":  "Das. Genau ..."
+    },
+    {
+        "id":  "main/text/drama/202350122.txt",
+        "de":  "Du meinst den Teil, wo Schlüssel-\nschwertträger gegeneinander\nkämpfen? Klar."
+    },
+    {
+        "id":  "main/text/drama/202350123.txt",
+        "de":  "Warum fragst du?"
+    },
+    {
+        "id":  "main/text/drama/202350124.txt",
+        "de":  "Moment. Schlüsselschwertträger\nkämpfen gegeneinander!?"
+    },
+    {
+        "id":  "main/text/drama/202350125.txt",
+        "de":  "Hast du das Buch nicht\ngelesen, Ven?"
+    },
+    {
+        "id":  "main/text/drama/202350126.txt",
+        "de":  "Doch, aber ... mir war wohl nicht klar,\nwas das bedeutet."
+    },
+    {
+        "id":  "main/text/drama/202350127.txt",
+        "de":  "Ist das nicht nur ein freundschaftlicher Wettkampf?"
+    },
+    {
+        "id":  "main/text/drama/202350128.txt",
+        "de":  "Ich glaube, ein bisschen Unterhaltung\nkönnte jeder gebrauchen."
+    },
+    {
+        "id":  "main/text/drama/202350129.txt",
+        "de":  "Außerdem haben wir eh kaum\neine Wahl. Es steht im\nBuch."
+    },
+    {
+        "id":  "main/text/drama/202350130.txt",
+        "de":  "Ich weiß, aber ..."
+    },
+    {
+        "id":  "main/text/drama/202350131.txt",
+        "de":  "Ich bin dagegen."
+    },
+    {
+        "id":  "main/text/drama/202350132.txt",
+        "de":  "Wow, Ven. Seit wann hast du\ndenn Rückgrat?"
+    },
+    {
+        "id":  "main/text/drama/202350133.txt",
+        "de":  "Das ist ernst. Mir gefällt der Gedanke\nnicht, dass Träger ihre Waffen\ngegeneinander richten."
+    },
+    {
+        "id":  "main/text/drama/202350301.txt",
+        "de":  "Ich bin auch dagegen."
+    },
+    {
+        "id":  "main/text/drama/202350302.txt",
+        "de":  "Dabei kommt nichts Gutes heraus."
+    },
+    {
+        "id":  "main/text/drama/202350303.txt",
+        "de":  "Tja, zwei gegen einen. Es\nliegt an dir, Ephemer."
+    },
+    {
+        "id":  "main/text/drama/202350304.txt",
+        "de":  "An mir, was?"
+    },
+    {
+        "id":  "main/text/drama/202350305.txt",
+        "de":  "Ich finde, wir sollten tun, was drinsteht."
+    },
+    {
+        "id":  "main/text/drama/202350306.txt",
+        "de":  "Was!?"
+    },
+    {
+        "id":  "main/text/drama/202350307.txt",
+        "de":  "Ephemer!"
+    },
+    {
+        "id":  "main/text/drama/202350308.txt",
+        "de":  "Lauriam ist auch dafür."
+    },
+    {
+        "id":  "main/text/drama/202350309.txt",
+        "de":  "Dann ist es wohl entschieden."
+    },
+    {
+        "id":  "main/text/drama/202350310.txt",
+        "de":  "Nicht so schnell, Brain."
+    },
+    {
+        "id":  "main/text/drama/202350311.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/202350312.txt",
+        "de":  "Ich habe gesagt, wir sollten dem Buch folgen."
+    },
+    {
+        "id":  "main/text/drama/202350313.txt",
+        "de":  "Aber ich will nicht, dass Träger gegeneinander kämpfen."
+    },
+    {
+        "id":  "main/text/drama/202350314.txt",
+        "de":  "Wisst ihr noch, wie alle Welten nach dem\nSchlüsselschwertkrieg als Daten neu\nerschaffen wurden?"
+    },
+    {
+        "id":  "main/text/drama/202350315.txt",
+        "de":  "Das heißt, auch wir wurden als Daten\nneu erschaffen."
+    },
+    {
+        "id":  "main/text/drama/202350316.txt",
+        "de":  "Wir alle."
+    },
+    {
+        "id":  "main/text/drama/202350317.txt",
+        "de":  "... Oh, ich verstehe."
+    },
+    {
+        "id":  "main/text/drama/202350318.txt",
+        "de":  "Was verstehst du?"
+    },
+    {
+        "id":  "main/text/drama/202350319.txt",
+        "de":  "Die Leute müssen nicht\ngegeneinander kämpfen."
+    },
+    {
+        "id":  "main/text/drama/202350320.txt",
+        "de":  "Sie können stattdessen gegen\ndie Daten anderer Träger kämpfen."
+    },
+    {
+        "id":  "main/text/drama/202350321.txt",
+        "de":  "So können wir die Regeln befolgen, ohne einander wirklich wehzutun."
+    },
+    {
+        "id":  "main/text/drama/202350322.txt",
+        "de":  "Richtig?"
+    },
+    {
+        "id":  "main/text/drama/202350323.txt",
+        "de":  "Genau."
+    },
+    {
+        "id":  "main/text/drama/202350324.txt",
+        "de":  "Damit bin ich einverstanden!"
+    },
+    {
+        "id":  "main/text/drama/202350325.txt",
+        "de":  "Ja, ich auch."
+    },
+    {
+        "id":  "main/text/drama/202350326.txt",
+        "de":  "Ein cleverer Plan und so, aber ..."
+    },
+    {
+        "id":  "main/text/drama/202350327.txt",
+        "de":  "Ein bisschen ZU clever für\ndeine Verhältnisse."
+    },
+    {
+        "id":  "main/text/drama/202350328.txt",
+        "de":  "Hey!"
+    },
+    {
+        "id":  "main/text/drama/202350329.txt",
+        "de":  "Na ja, vielleicht hat mir\nLauriam ein bisschen geholfen."
+    },
+    {
+        "id":  "main/text/drama/202350330.txt",
+        "de":  "Lauriam?"
+    },
+    {
+        "id":  "main/text/drama/202350331.txt",
+        "de":  "Ja, vor ein paar Tagen –"
+    },
+    {
+        "id":  "main/text/drama/202350401.txt",
+        "de":  "Was ist los? Du siehst besorgt aus."
+    },
+    {
+        "id":  "main/text/drama/202350402.txt",
+        "de":  "Oh, hey, Lauriam."
+    },
+    {
+        "id":  "main/text/drama/202350403.txt",
+        "de":  "Ich habe über diese Shift-Pride-\nSache nachgedacht, die im\nBuch steht."
+    },
+    {
+        "id":  "main/text/drama/202350404.txt",
+        "de":  "Ach ja?"
+    },
+    {
+        "id":  "main/text/drama/202350405.txt",
+        "de":  "Vielleicht ist es nur ein freundschaftlicher Wettkampf,\naber mir gefällt der Gedanke nicht, dass Träger\ngegeneinander kämpfen."
+    },
+    {
+        "id":  "main/text/drama/202350406.txt",
+        "de":  "Aber es steht im Buch, also haben wir\nkeine Wahl."
+    },
+    {
+        "id":  "main/text/drama/202350407.txt",
+        "de":  "Warum wollen Meisterin Ava und die anderen, dass wir das tun?"
+    },
+    {
+        "id":  "main/text/drama/202350408.txt",
+        "de":  "Hm."
+    },
+    {
+        "id":  "main/text/drama/202350409.txt",
+        "de":  "Vielleicht ist das alles nur ein\ngroßer Scherz?"
+    },
+    {
+        "id":  "main/text/drama/202350410.txt",
+        "de":  "Komm schon, bleib ernst."
+    },
+    {
+        "id":  "main/text/drama/202350411.txt",
+        "de":  "Aber du hast gelächelt."
+    },
+    {
+        "id":  "main/text/drama/202350412.txt",
+        "de":  "Du musst wirklich lockerer\nwerden. Sei nicht immer\nso ernst."
+    },
+    {
+        "id":  "main/text/drama/202350413.txt",
+        "de":  "Du hast recht."
+    },
+    {
+        "id":  "main/text/drama/202350414.txt",
+        "de":  "Seit ich Unionsführer bin, bin ich\nirgendwie ziemlich angespannt."
+    },
+    {
+        "id":  "main/text/drama/202350415.txt",
+        "de":  "Danke, Lauriam."
+    },
+    {
+        "id":  "main/text/drama/202350416.txt",
+        "de":  "Keine Ursache."
+    },
+    {
+        "id":  "main/text/drama/202350417.txt",
+        "de":  "Wir sind nur zu fünft und\nmüssen zusammenhalten."
+    },
+    {
+        "id":  "main/text/drama/202350418.txt",
+        "de":  "Wo gehst du hin?"
+    },
+    {
+        "id":  "main/text/drama/202350419.txt",
+        "de":  "Nun, als der Schlüsselschwertkrieg endete ..."
+    },
+    {
+        "id":  "main/text/drama/202350420.txt",
+        "de":  "... wurden die Welten samt ihren Bewohnern\nals Daten neu erschaffen."
+    },
+    {
+        "id":  "main/text/drama/202350421.txt",
+        "de":  "Ich suche jemanden, der eigentlich\neine Pusteblume hätte werden\nsollen ..."
+    },
+    {
+        "id":  "main/text/drama/202350422.txt",
+        "de":  "... aber ich habe diese Person nirgends gesehen."
+    },
+    {
+        "id":  "main/text/drama/202350423.txt",
+        "de":  "Also dachte ich, ich durchsuche die Daten."
+    },
+    {
+        "id":  "main/text/drama/202350424.txt",
+        "de":  "Das ist beunruhigend."
+    },
+    {
+        "id":  "main/text/drama/202350425.txt",
+        "de":  "Kann ich helfen?"
+    },
+    {
+        "id":  "main/text/drama/202350426.txt",
+        "de":  "Danke, aber das ist eine persönliche Angelegenheit."
+    },
+    {
+        "id":  "main/text/drama/202350427.txt",
+        "de":  "Ich möchte das selbst\nklären."
+    },
+    {
+        "id":  "main/text/drama/202350428.txt",
+        "de":  "Er sucht jemanden?"
+    },
+    {
+        "id":  "main/text/drama/202350429.txt",
+        "de":  "Ich frage mich, wen."
+    },
+    {
+        "id":  "main/text/drama/202350430.txt",
+        "de":  "Klingt nach einer privaten Angelegenheit, also\nhalten wir uns raus."
+    },
+    {
+        "id":  "main/text/drama/202350431.txt",
+        "de":  "Es sei denn, er bittet uns darum."
+    },
+    {
+        "id":  "main/text/drama/202350432.txt",
+        "de":  "Du hast recht."
+    },
+    {
+        "id":  "main/text/drama/202350433.txt",
+        "de":  "Jedenfalls haben wir diese Lösung Lauriam zu verdanken.\nAuf die wäre ich selbst nie\ngekommen!"
+    },
+    {
+        "id":  "main/text/drama/202350434.txt",
+        "de":  "Schade, dass er nicht hier ist, um die Lorbeeren\ndafür zu ernten."
+    }
+]

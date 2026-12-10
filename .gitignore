@@ -1,0 +1,15 @@
+bin/
+obj/
+*.user
+.vs/
+
+# game files and artwork never go into this repository
+*.apk
+*.obb
+*.mp4
+*.png
+*.jpg
+*.ico
+*.so
+Native/
+Work/

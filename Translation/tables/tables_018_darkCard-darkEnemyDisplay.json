@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/darkCard|$[64].name",
+        "de":  "Winnie Puuh"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[65].flavor",
+        "de":  "Das 14. Mitglied der Organisation XIII."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[65].name",
+        "de":  "Xion"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[66].flavor",
+        "de":  "Das 11. Mitglied der Organisation XIII."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[66].name",
+        "de":  "Marluxia"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[67].flavor",
+        "de":  "Das 12. Mitglied der Organisation XIII."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[67].name",
+        "de":  "Larxene"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[68].flavor",
+        "de":  "Das 6. Mitglied der Organisation XIII."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[68].name",
+        "de":  "Zexion"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[69].flavor",
+        "de":  "Ein temperamentvoller Junge, den das Schlüsselschwert auserwählt hat, gegen die Herzlosen zu kämpfen."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[69].name",
+        "de":  "Halloween-Sora"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[6].flavor",
+        "de":  "Ein Schlüsselschwert, das Xehanort und die anderen Schüler führten."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[6].name",
+        "de":  "Schlüsselschwert (Rot)"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[70].flavor",
+        "de":  "Das 1. Mitglied der Organisation XIII."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[70].name",
+        "de":  "Xemnas"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[71].flavor",
+        "de":  "Das 7. Mitglied der Organisation XIII."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[71].name",
+        "de":  "Saïx"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[72].flavor",
+        "de":  "Der König von Schloss Disney."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[72].name",
+        "de":  "König Micky B"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[73].flavor",
+        "de":  "Ein temperamentvoller Junge, den das Schlüsselschwert auserwählt hat, gegen die Herzlosen zu kämpfen."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[73].name",
+        "de":  "KH III Sora"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[74].flavor",
+        "de":  "Ein Kindheitsfreund von Sora und Kairi."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[74].name",
+        "de":  "KH III Riku"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[75].flavor",
+        "de":  "Soras und Rikus Kindheitsfreundin. Ein fürsorgliches, gutherziges Mädchen."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[75].name",
+        "de":  "KH III Kairi"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[76].flavor",
+        "de":  "Die Verkörperung der Dunkelheit, die aus Ventus\u0027 Herz gezogen wurde."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[76].name",
+        "de":  "Vanitas"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[77].flavor",
+        "de":  "Ein Mitglied des Wiederaufbaukomitees der Stadt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[77].name",
+        "de":  "Yuffie"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[78].flavor",
+        "de":  "Ein gewaltiger Wal, der am Grund des Ozeans lebt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[78].name",
+        "de":  "Monstro"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[79].flavor",
+        "de":  "Herr der Unterwelt. Er will über alles herrschen."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[79].name",
+        "de":  "Hades"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[7].flavor",
+        "de":  "Ein Schlüsselschwert, das Xehanort und die anderen Schüler führten."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[7].name",
+        "de":  "Schlüsselschwert (Grün)"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[80].flavor",
+        "de":  "Ein Gegenstand, der HP wiederherstellt."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[80].name",
+        "de":  "Trank II"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[81].flavor",
+        "de":  "Ein allmächtiger Dschinni. Dschafar stiehlt die Lampe und nutzt seinen letzten Wunsch für diese Verwandlung."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[81].name",
+        "de":  "Dschinni-Dschafar"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[82].flavor",
+        "de":  "Das 13. Mitglied der Organisation XIII."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[82].name",
+        "de":  "Festlicher Roxas"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[83].flavor",
+        "de":  "Ein weiser Mann, der sein Leben der Erforschung der Herzlosen und den Geheimnissen der Welt widmete."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[83].name",
+        "de":  "Ansem"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[84].flavor",
+        "de":  "Artwork Nr. 5"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[84].name",
+        "de":  "Artwork Nr. 5"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[85].flavor",
+        "de":  "Artwork Nr. 6"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[85].name",
+        "de":  "Artwork Nr. 6"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[86].flavor",
+        "de":  "Artwork Nr. 7"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[86].name",
+        "de":  "Artwork Nr. 7"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[87].flavor",
+        "de":  "Ein großer Zauberer."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[87].name",
+        "de":  "Merlin"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[88].flavor",
+        "de":  "Mitglied eines geheimnisvollen Trios."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[88].name",
+        "de":  "Yuna"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[89].flavor",
+        "de":  "Mickys Rivale."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[89].name",
+        "de":  "Kater Karlo"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[8].flavor",
+        "de":  "Ein Schlüsselschwert, das Xehanort und die anderen Schüler führten."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[8].name",
+        "de":  "Schlüsselschwert (Blau)"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[90].flavor",
+        "de":  "Der mächtigste Schlüsselschwertmeister von allen."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[90].name",
+        "de":  "Meister Xehanort"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[91].flavor",
+        "de":  "Zwei Jungen, die mit Schlüsselschwertern gegen die Herzlosen kämpfen."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[91].name",
+        "de":  "Sora \u0026 Riku"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[92].flavor",
+        "de":  "Der König von Schloss Disney."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[92].name",
+        "de":  "KH III König Micky"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[93].flavor",
+        "de":  "Artwork Nr. 8"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[93].name",
+        "de":  "Artwork Nr. 8"
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[9].flavor",
+        "de":  "Ein gewöhnlicher Herzloser."
+    },
+    {
+        "id":  "extra_mp4/darkCard|$[9].name",
+        "de":  "Schatten (Rot)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[0].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[100].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[101].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[102].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[103].name",
+        "de":  "Xehanort: STR rauf"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[104].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[105].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[106].name",
+        "de":  "Xehanort: HP-Erholung"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[107].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[108].name",
+        "de":  "Xehanort: DEF rauf"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[109].name",
+        "de":  "Xehanort: HP-Erholung"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[10].name",
+        "de":  "Physischer Angriff (Lähmung)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[110].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[111].name",
+        "de":  "Magischer Angriff (Wasser)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[112].name",
+        "de":  "Xehanort: HP-Erholung"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[113].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[114].name",
+        "de":  "Xehanort: MAG rauf"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[115].name",
+        "de":  "Xehanort: HP-Erholung"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[116].name",
+        "de":  "Magischer Angriff (M.-RES runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[117].name",
+        "de":  "Physischer Angriff (DEF runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[118].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[119].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[11].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[120].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[121].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[122].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[123].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[124].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[125].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[126].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[127].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[12].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[13].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[14].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[15].name",
+        "de":  "Physischer Angriff (STR runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[16].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[17].name",
+        "de":  "Magischer Angriff (M.-RES runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[18].name",
+        "de":  "Physischer Angriff (DEF runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[19].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[1].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[20].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[21].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[22].name",
+        "de":  "Magischer Angriff (Schlaf)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[23].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[24].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[25].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[26].name",
+        "de":  "Magischer Angriff (Lähmung)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[27].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[28].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[29].name",
+        "de":  "Physischer Angriff (STR runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[2].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[30].name",
+        "de":  "Physischer Angriff (DEF runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[31].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[32].name",
+        "de":  "Physischer Angriff (Gift)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[33].name",
+        "de":  "Physischer Angriff (DEF runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[34].name",
+        "de":  "Physischer Angriff (Gift)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[35].name",
+        "de":  "Physischer Angriff (Gift)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[36].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[37].name",
+        "de":  "Magischer Angriff (Gift)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[38].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[39].name",
+        "de":  "HP-Erholung (Magie)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[3].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[40].name",
+        "de":  "HP-Erholung (Magie)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[41].name",
+        "de":  "HP-Erholung (Magie)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[42].name",
+        "de":  "HP-Erholung (Magie)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[43].name",
+        "de":  "HP-Erholung (Magie)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[44].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[45].name",
+        "de":  "Physischer Angriff (Gift)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[46].name",
+        "de":  "Physischer Angriff (Lähmung)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[47].name",
+        "de":  "Physischer Angriff (Schlaf)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[48].name",
+        "de":  "Physischer Angriff (Lähmung)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[49].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[4].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[50].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[51].name",
+        "de":  "Physischer Angriff (Gift)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[52].name",
+        "de":  "Physischer Angriff (Gift)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[53].name",
+        "de":  "Physischer Angriff (Gift)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[54].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[55].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[56].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[57].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[58].name",
+        "de":  "Physischer Angriff (Gift)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[59].name",
+        "de":  "Magischer Angriff (DEF runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[5].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[60].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[61].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[62].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[63].name",
+        "de":  "Physischer Angriff (DEF runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[64].name",
+        "de":  "Physischer Angriff (MAG runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[65].name",
+        "de":  "Magischer Angriff (M.-RES runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[66].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[67].name",
+        "de":  "Physischer Angriff (STR runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[68].name",
+        "de":  "Physischer Angriff (DEF runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[69].name",
+        "de":  "Physischer Angriff (DEF runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[6].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[70].name",
+        "de":  "Physischer Angriff (Lähmung)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[71].name",
+        "de":  "Physischer Angriff (STR runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[72].name",
+        "de":  "Physischer Angriff (Gift)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[73].name",
+        "de":  "Physischer Angriff (DEF runter)"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[74].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[75].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[76].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[77].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[78].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[79].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[7].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[80].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[81].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[82].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[83].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[84].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[85].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[86].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[87].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[88].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[89].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[8].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[90].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[91].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[92].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[93].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[94].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[95].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[96].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[97].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[98].name",
+        "de":  "Physischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[99].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyAbility|$[9].name",
+        "de":  "Magischer Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[0].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nSchwäche: Alle Zustände, Magie, Feuer, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[0].name",
+        "de":  "Schatten"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[10].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch + Lähmung\nResistenz: Wasser\nSchwäche: Magie, Wind, Licht"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[10].name",
+        "de":  "Besetzer"
+    },
+    {
+        "id":  "extra_mp4/darkEnemyDisplay|$[11].flavor",
+        "de":  "Typ: Herzloser\nAngriff: Physisch\nResistenz: Wasser\nSchwäche: Magie, Blitz"
+    }
+]

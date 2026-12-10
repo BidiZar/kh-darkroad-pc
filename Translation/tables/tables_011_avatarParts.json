@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/avatarParts|$[339].name",
+        "de":  "Küken: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[33].name",
+        "de":  "Halloween"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[340].name",
+        "de":  "Osterhut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[341].name",
+        "de":  "Osterhut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[342].name",
+        "de":  "Blumenkranz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[343].name",
+        "de":  "Feuer-Samurai: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[344].name",
+        "de":  "Feuer-Samurai: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[345].name",
+        "de":  "Wasser-Samurai: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[346].name",
+        "de":  "Wasser-Samurai: Helm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[347].name",
+        "de":  "Weiße Hortensie: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[348].name",
+        "de":  "Himmelblaue Hortensie: Kopfschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[349].name",
+        "de":  "Schwarze Hortensie: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[34].name",
+        "de":  "Weihnachtsmann"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[350].name",
+        "de":  "Rosa Hortensie: Kopfschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[351].name",
+        "de":  "KH II König Micky: Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[352].name",
+        "de":  "KH II König Micky: Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[353].name",
+        "de":  "KH CoM König Micky: Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[354].name",
+        "de":  "KH CoM König Micky: Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[355].name",
+        "de":  "Schnorchel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[356].name",
+        "de":  "Hibiskus-Haarschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[357].name",
+        "de":  "Neku Sakuraba: Kopfhörer"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[358].name",
+        "de":  "Shiki Misaki: Schiebermütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[359].name",
+        "de":  "Wundertüte"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[35].name",
+        "de":  "Frau Weihnachtsmann"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[360].name",
+        "de":  "Wundertüte"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[361].name",
+        "de":  "Halloween-Weihnachts-Sora: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[362].name",
+        "de":  "Halloween-Weihnachts-Sora: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[363].name",
+        "de":  "Weihnachts-Sora: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[364].name",
+        "de":  "Weihnachts-Sora: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[365].name",
+        "de":  "Schokoladentorte: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[366].name",
+        "de":  "Erdbeer-Sahnetorte: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[367].name",
+        "de":  "Erntehut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[368].name",
+        "de":  "Wohlstandsschleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[369].name",
+        "de":  "Glücks-Fedora"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[36].name",
+        "de":  "Festnacht"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[370].name",
+        "de":  "Festschleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[371].name",
+        "de":  "Weißes Kaninchen: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[372].name",
+        "de":  "Weißes Kaninchen: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[373].name",
+        "de":  "KH Chip: Schutzbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[374].name",
+        "de":  "KH Chip: Schutzbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[375].name",
+        "de":  "KH Chap: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[376].name",
+        "de":  "KH Chap: Brille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[377].name",
+        "de":  "Sommer-Sonnenbrille"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[378].name",
+        "de":  "Arabischer Amethyst: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[379].name",
+        "de":  "Arabischer Smaragd: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[37].name",
+        "de":  "Perlschnee"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[380].name",
+        "de":  "Arabische Rose: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[381].name",
+        "de":  "Schneemann: Kopf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[382].name",
+        "de":  "Schneefrau: Kopf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[383].name",
+        "de":  "Funkelnder Schneemann: Kopf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[384].name",
+        "de":  "Funkelnde Schneefrau: Kopf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[385].name",
+        "de":  "Halloween-Sora: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[386].name",
+        "de":  "Halloween-Sora: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[387].name",
+        "de":  "Klassische Schuluniform: Gürtelriemen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[388].name",
+        "de":  "Moderne Schuluniform: Gürtelriemen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[389].name",
+        "de":  "Hakama: Schulterschärpe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[38].name",
+        "de":  "Rentier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[390].name",
+        "de":  "Klopfer: Fell"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[391].name",
+        "de":  "Fräulein Häschen: Fell"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[392].name",
+        "de":  "Sommerschleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[393].name",
+        "de":  "Strandkette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[394].name",
+        "de":  "Weihnachts-Sora: Träger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[395].name",
+        "de":  "Weihnachts-Sora: Träger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[396].name",
+        "de":  "Klassische Schuluniform: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[397].name",
+        "de":  "Moderne Schuluniform: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[398].name",
+        "de":  "Arabischer Amethyst: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[399].name",
+        "de":  "Arabischer Smaragd: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[39].name",
+        "de":  "Rentier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[3].name",
+        "de":  "Khaki-Latzhose"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[400].name",
+        "de":  "Arabische Rose: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[401].name",
+        "de":  "Weißes Kaninchen: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[402].name",
+        "de":  "Weißes Kaninchen: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[403].name",
+        "de":  "Verrückter Hutmacher: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[404].name",
+        "de":  "Kürbis-Halstuch"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[405].name",
+        "de":  "Kürbisbrosche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[406].name",
+        "de":  "Frau Weihnachtsmann: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[407].name",
+        "de":  "Perlschnee: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[408].name",
+        "de":  "Rentier: Glocke"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[409].name",
+        "de":  "Rentier: Glocke"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[40].name",
+        "de":  "Weißes Rentier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[410].name",
+        "de":  "Weißes Rentier: Glocke"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[411].name",
+        "de":  "Weißes Rentier: Glocke"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[412].name",
+        "de":  "Festlichkeiten: Brosche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[413].name",
+        "de":  "Festlichkeiten: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[414].name",
+        "de":  "Weihnachtsnacht: Brosche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[415].name",
+        "de":  "Weihnachtsnacht: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[416].name",
+        "de":  "Schneemann: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[417].name",
+        "de":  "Schneefrau: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[418].name",
+        "de":  "Funkelnder Schneemann: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[419].name",
+        "de":  "Funkelnde Schneefrau: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[41].name",
+        "de":  "Weißes Rentier"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[420].name",
+        "de":  "Shishimai: Glocke"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[421].name",
+        "de":  "Küken: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[422].name",
+        "de":  "Küken: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[423].name",
+        "de":  "Oster-Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[424].name",
+        "de":  "Oster-Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[425].name",
+        "de":  "Frühlingshase: Fell"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[426].name",
+        "de":  "Frühlingshase: Fell"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[427].name",
+        "de":  "Himmelblaues Halsband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[428].name",
+        "de":  "Rosa Halsband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[429].name",
+        "de":  "Mr. Mew: Stern"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[42].name",
+        "de":  "Festlichkeiten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[430].name",
+        "de":  "Mr. Mew: Stern"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[431].name",
+        "de":  "Halloween-Weihnachts-Sora: Boa"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[432].name",
+        "de":  "Halloween-Weihnachts-Sora: Boa"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[433].name",
+        "de":  "Weihnachts-Sora: Boa"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[434].name",
+        "de":  "Weihnachts-Sora: Boa"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[435].name",
+        "de":  "Weihnachtsbär: Kranz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[436].name",
+        "de":  "Weihnachtsbär: Kranz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[437].name",
+        "de":  "Weihnachtsmann-Bär: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[438].name",
+        "de":  "Weihnachtsmann-Bär: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[439].name",
+        "de":  "Schneebär: Glocke"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[43].name",
+        "de":  "Festlichkeiten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[440].name",
+        "de":  "Schneebär: Glocke"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[441].name",
+        "de":  "Fröhlicher Bär: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[442].name",
+        "de":  "Fröhlicher Bär: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[443].name",
+        "de":  "Festpelz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[444].name",
+        "de":  "Klassische Schuluniform: Schultasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[445].name",
+        "de":  "Moderne Schuluniform: Schultasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[446].name",
+        "de":  "Viktorianischer Frühling: Beutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[447].name",
+        "de":  "Viktorianischer Herbst: Beutel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[448].name",
+        "de":  "Arabischer Amethyst: Tasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[449].name",
+        "de":  "Arabischer Smaragd: Tasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[44].name",
+        "de":  "Weihnachtsnacht"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[450].name",
+        "de":  "Arabische Rose: Tasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[451].name",
+        "de":  "Weißes Kaninchen: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[452].name",
+        "de":  "Weißes Kaninchen: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[453].name",
+        "de":  "Grinsekatze: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[454].name",
+        "de":  "Grinsekatze: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[455].name",
+        "de":  "Rentier: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[456].name",
+        "de":  "Rentier: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[457].name",
+        "de":  "Weißes Rentier: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[458].name",
+        "de":  "Weißes Rentier: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[459].name",
+        "de":  "Frühlingshase: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[45].name",
+        "de":  "Weihnachtsnacht"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[460].name",
+        "de":  "Frühlingshase: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[461].name",
+        "de":  "Klopfer: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[462].name",
+        "de":  "Fräulein Häschen: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[463].name",
+        "de":  "KH II König Micky: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[464].name",
+        "de":  "KH II König Micky: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[465].name",
+        "de":  "KH CoM König Micky: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[466].name",
+        "de":  "KH CoM König Micky: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[467].name",
+        "de":  "KH Chip: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[468].name",
+        "de":  "KH Chip: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[469].name",
+        "de":  "KH Chap: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[46].name",
+        "de":  "Schneemann"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[470].name",
+        "de":  "KH Chap: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[471].name",
+        "de":  "Mr. Mew: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[472].name",
+        "de":  "Mr. Mew: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[473].name",
+        "de":  "Weihnachtsbär: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[474].name",
+        "de":  "Weihnachtsbär: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[475].name",
+        "de":  "Weihnachtsmann-Bär: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[476].name",
+        "de":  "Weihnachtsmann-Bär: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[477].name",
+        "de":  "Schneebär: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[478].name",
+        "de":  "Schneebär: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[479].name",
+        "de":  "Fröhlicher Bär: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[47].name",
+        "de":  "Schneefrau"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[480].name",
+        "de":  "Fröhlicher Bär: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[481].name",
+        "de":  "Arabischer Späher: Krummsäbel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[482].name",
+        "de":  "Arabischer Prinz: Umhang \u0026 Krummsäbel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[483].name",
+        "de":  "Alice: Band"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[484].name",
+        "de":  "Halloween: Umhang"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[485].name",
+        "de":  "Hakama: Schärpe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[486].name",
+        "de":  "Furisode: Schärpe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[487].name",
+        "de":  "Shishimai: Umhang"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[488].name",
+        "de":  "Happi-Mantel: Schärpe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[489].name",
+        "de":  "Happi-Mantel: Schärpe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[48].name",
+        "de":  "Funkelnder Schneemann"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[490].name",
+        "de":  "Hortensienblatt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[491].name",
+        "de":  "Hortensienschleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[492].name",
+        "de":  "KH Chip: Schraubenschlüssel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[493].name",
+        "de":  "KH Chip: Schraubenschlüssel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[494].name",
+        "de":  "KH Chap: Rucksack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[495].name",
+        "de":  "KH Chap: Rucksack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[496].name",
+        "de":  "Ferienresort: Strohhut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[497].name",
+        "de":  "Strand-Strohhut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[498].name",
+        "de":  "Roter Flieger: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[499].name",
+        "de":  "Roter Flieger: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[49].name",
+        "de":  "Funkelnde Schneefrau"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[4].name",
+        "de":  "Klassische Schuluniform"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[500].name",
+        "de":  "Roter Pilot: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[501].name",
+        "de":  "Roter Pilot: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[502].name",
+        "de":  "Gelber Flieger: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[503].name",
+        "de":  "Gelber Flieger: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[504].name",
+        "de":  "Gelber Pilot: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[505].name",
+        "de":  "Gelber Pilot: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[506].name",
+        "de":  "Blauer Flieger: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[507].name",
+        "de":  "Blauer Flieger: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[508].name",
+        "de":  "Blauer Pilot: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[509].name",
+        "de":  "Blauer Pilot: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[50].name",
+        "de":  "Hakama"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[510].name",
+        "de":  "Schwarzer Flieger: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[511].name",
+        "de":  "Schwarzer Flieger: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[512].name",
+        "de":  "Schwarzer Pilot: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[513].name",
+        "de":  "Schwarzer Pilot: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[514].name",
+        "de":  "Oranger Flieger: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[515].name",
+        "de":  "Oranger Flieger: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[516].name",
+        "de":  "Oranger Pilot: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[517].name",
+        "de":  "Oranger Pilot: Jetpack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[518].name",
+        "de":  "Halloween-Sora: Flügel"
+    }
+]

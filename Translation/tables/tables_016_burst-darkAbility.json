@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/burst|$[8].name",
+        "de":  "Himmelsschwert +3"
+    },
+    {
+        "id":  "extra_mp4/burst|$[9].description",
+        "de":  "Fügt einen extrem starken Treffer zu."
+    },
+    {
+        "id":  "extra_mp4/burst|$[9].name",
+        "de":  "Flammenschwert +2"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[0].description",
+        "de":  "Standard"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[0].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[0].name2lines",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[10].description",
+        "de":  "Ein magischer Angriff mit Wasser-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[10].name",
+        "de":  "Eis"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[10].name2lines",
+        "de":  "Eis"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[11].description",
+        "de":  "Ein magischer Angriff mit Wasser-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[11].name",
+        "de":  "Eis"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[11].name2lines",
+        "de":  "Eis"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[12].description",
+        "de":  "Ein magischer Angriff mit Blitz-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[12].name",
+        "de":  "Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[12].name2lines",
+        "de":  "Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[13].description",
+        "de":  "Ein magischer Angriff mit Blitz-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[13].name",
+        "de":  "Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[13].name2lines",
+        "de":  "Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[14].description",
+        "de":  "Stellt 50 HP wieder her. Gestapelte Karten erhöhen den Wert nicht."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[14].name",
+        "de":  "Trank"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[14].name2lines",
+        "de":  "Trank"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[15].description",
+        "de":  "Stellt 80 HP wieder her. Gestapelte Karten erhöhen den Wert nicht."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[15].name",
+        "de":  "Trank II"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[15].name2lines",
+        "de":  "Trank II"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[16].description",
+        "de":  "Stellt HP wieder her. Die Menge hängt von der Magie ab."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[16].name",
+        "de":  "Vita"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[16].name2lines",
+        "de":  "Vita"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[17].description",
+        "de":  "Abwehr +1 für 10 Sek. Gestapelte Karten erhöhen den Wert nicht. Mehrfach anwendbar."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[17].name",
+        "de":  "Protes"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[17].name2lines",
+        "de":  "Protes"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[18].description",
+        "de":  "Magieresistenz +1 für 10 Sek. Gestapelte Karten erhöhen den Wert nicht. Mehrfach anwendbar."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[18].name",
+        "de":  "Shell"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[18].name2lines",
+        "de":  "Shell"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[19].description",
+        "de":  "Ein physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[19].name",
+        "de":  "Dunkelbruch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[19].name2lines",
+        "de":  "Dunkelbruch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[1].description",
+        "de":  "Ein schwächerer physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[1].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[1].name2lines",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[20].description",
+        "de":  "Ein physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[20].name",
+        "de":  "Dunkelbruch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[20].name2lines",
+        "de":  "Dunkelbruch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[21].description",
+        "de":  "Ein physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[21].name",
+        "de":  "Dunkelbruch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[21].name2lines",
+        "de":  "Dunkelbruch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[22].description",
+        "de":  "Tauscht Abwehr gegen einen starken nicht-elementaren Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[22].name",
+        "de":  "Dunkelbruch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[22].name2lines",
+        "de":  "Dunkelbruch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[23].description",
+        "de":  "Ein starker physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[23].name",
+        "de":  "Ars Arcanum"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[23].name2lines",
+        "de":  "Ars Arcanum"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[24].description",
+        "de":  "Ein starker physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[24].name",
+        "de":  "Ars Arcanum"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[24].name2lines",
+        "de":  "Ars Arcanum"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[25].description",
+        "de":  "Ein starker physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[25].name",
+        "de":  "Ars Arcanum"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[25].name2lines",
+        "de":  "Ars Arcanum"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[26].description",
+        "de":  "Ein starker physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[26].name",
+        "de":  "Funkenbruch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[26].name2lines",
+        "de":  "Funkenbruch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[27].description",
+        "de":  "Ein starker physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[27].name",
+        "de":  "Klinge der Sieben"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[27].name2lines",
+        "de":  "Klinge der Sieben"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[28].description",
+        "de":  "Ein nicht-elementarer magischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[28].name",
+        "de":  "Flare"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[28].name2lines",
+        "de":  "Flare"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[29].description",
+        "de":  "Heilt Vergiftung."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[29].name",
+        "de":  "Antidot"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[29].name2lines",
+        "de":  "Antidot"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[2].description",
+        "de":  "Ein schwächerer physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[2].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[2].name2lines",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[30].description",
+        "de":  "Stärke +2 für 10 Sek. Gestapelte Karten erhöhen den Wert nicht. Mehrfach anwendbar."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[30].name",
+        "de":  "Angriffsschub"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[30].name2lines",
+        "de":  "Angriffsschub"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[31].description",
+        "de":  "Magie +2 für 10 Sek. Gestapelte Karten erhöhen den Wert nicht. Mehrfach anwendbar."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[31].name",
+        "de":  "Magieschub"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[31].name2lines",
+        "de":  "Magieschub"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[32].description",
+        "de":  "Ein physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[32].name",
+        "de":  "Gleitsprint"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[32].name2lines",
+        "de":  "Gleitsprint"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[33].description",
+        "de":  "Ein starker physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[33].name",
+        "de":  "Schlagsturm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[33].name2lines",
+        "de":  "Schlagsturm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[34].description",
+        "de":  "Ein nicht-elementarer magischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[34].name",
+        "de":  "Glänzender Stern"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[34].name2lines",
+        "de":  "Glänzender Stern"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[35].description",
+        "de":  "Ein starker magischer Angriff mit Licht-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[35].name",
+        "de":  "Strahlender Stern"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[35].name2lines",
+        "de":  "Strahlender Stern"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[36].description",
+        "de":  "Füllt die Bonusleiste. Gestapelte Karten erhöhen den Wert nicht."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[36].name",
+        "de":  "Leistenschub"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[36].name2lines",
+        "de":  "Leistenschub"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[37].description",
+        "de":  "Ein starker physischer Angriff mit Feuer-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[37].name",
+        "de":  "Feuersturm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[37].name2lines",
+        "de":  "Feuersturm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[38].description",
+        "de":  "Ein starker magischer Angriff mit Wind-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[38].name",
+        "de":  "Rasender Sturm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[38].name2lines",
+        "de":  "Rasender Sturm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[39].description",
+        "de":  "Ein starker magischer Angriff mit Wind-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[39].name",
+        "de":  "Tornado"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[39].name2lines",
+        "de":  "Tornado"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[3].description",
+        "de":  "Ein schwächerer physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[3].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[3].name2lines",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[40].description",
+        "de":  "Ein starker physischer Angriff mit Blitz-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[40].name",
+        "de":  "Eispfeile Blitz"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[40].name2lines",
+        "de":  "Eispfeile\nBlitz"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[41].description",
+        "de":  "Ein starker magischer Angriff mit Wasser-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[41].name",
+        "de":  "Magiepuls"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[41].name2lines",
+        "de":  "Magiepuls"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[42].description",
+        "de":  "Ein starker physischer Angriff mit Wind-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[42].name",
+        "de":  "Luftwirbel"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[42].name2lines",
+        "de":  "Luftwirbel"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[43].description",
+        "de":  "Ein magischer Angriff mit Wind-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[43].name",
+        "de":  "Aero"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[43].name2lines",
+        "de":  "Aero"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[44].description",
+        "de":  "Ein schwächerer nicht-elementarer magischer Angriff, der mit geringer Chance vergiftet."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[44].name",
+        "de":  "Gift"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[44].name2lines",
+        "de":  "Gift"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[45].description",
+        "de":  "Ein starker nicht-elementarer physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[45].name",
+        "de":  "Kreuzschlag"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[45].name2lines",
+        "de":  "Kreuzschlag"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[46].description",
+        "de":  "Ein starker magischer Angriff mit Feuer-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[46].name",
+        "de":  "Meteorregen"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[46].name2lines",
+        "de":  "Meteorregen"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[47].description",
+        "de":  "Ein starker physischer Angriff mit Wasser-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[47].name",
+        "de":  "Schwarzes Loch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[47].name2lines",
+        "de":  "Schwarzes Loch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[48].description",
+        "de":  "Ein starker physischer Angriff mit Wasser-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[48].name",
+        "de":  "Schwarzes Loch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[48].name2lines",
+        "de":  "Schwarzes Loch"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[49].description",
+        "de":  "Ein starker magischer Angriff mit Licht-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[49].name",
+        "de":  "Kreis der Unschuld"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[49].name2lines",
+        "de":  "Kreis der\nUnschuld"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[4].description",
+        "de":  "Ein schwächerer physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[4].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[4].name2lines",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[50].description",
+        "de":  "Magieresistenz des Ziels -5 für 10 Sek. Gestapelte Karten erhöhen den Wert nicht. Mehrfach anwendbar."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[50].name",
+        "de":  "Magie-DEF-Senker"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[50].name2lines",
+        "de":  "Magie-DEF-\nSenker"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[51].description",
+        "de":  "Ein starker magischer Angriff mit Blitz-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[51].name",
+        "de":  "Blitzga"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[51].name2lines",
+        "de":  "Blitzga"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[52].description",
+        "de":  "Ein starker magischer Angriff mit Blitz-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[52].name",
+        "de":  "Blitzga"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[52].name2lines",
+        "de":  "Blitzga"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[53].description",
+        "de":  "Ein starker physischer Angriff mit Wind-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[53].name",
+        "de":  "Dornenblüte"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[53].name2lines",
+        "de":  "Dornenblüte"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[54].description",
+        "de":  "Ein starker physischer Angriff mit Blitz-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[54].name",
+        "de":  "Wilde Messer"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[54].name2lines",
+        "de":  "Wilde Messer"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[55].description",
+        "de":  "Ein starker magischer Angriff mit Feuer-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[55].name",
+        "de":  "Meteor-Trugbild"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[55].name2lines",
+        "de":  "Meteor-Trugbild"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[56].description",
+        "de":  "Verbraucht 10 Prozent der Bonusleiste für einen starken nicht-elementaren physischen Angriff. Kraft +5."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[56].name",
+        "de":  "Kürbishiebe"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[56].name2lines",
+        "de":  "Kürbishiebe"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[57].description",
+        "de":  "Verbraucht 10 % HP für einen starken nicht-elementaren physischen Angriff. Kraft +5."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[57].name",
+        "de":  "Rosea Arcanum"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[57].name2lines",
+        "de":  "Rosea Arcanum"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[58].description",
+        "de":  "Ein starker magischer Angriff mit Wasser-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[58].name",
+        "de":  "Pulsierende Flamme"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[58].name2lines",
+        "de":  "Pulsierende Flamme"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[59].description",
+        "de":  "Ein starker physischer Angriff mit Feuer-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[59].name",
+        "de":  "Flammendes Ende"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[59].name2lines",
+        "de":  "Flammendes Ende"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[5].description",
+        "de":  "Ein schwächerer physischer Angriff."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[5].name",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[5].name2lines",
+        "de":  "Angriff"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[60].description",
+        "de":  "Ein starker physischer Angriff mit Licht-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[60].name",
+        "de":  "Strahlender Ruhm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[60].name2lines",
+        "de":  "Strahlender Ruhm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[61].description",
+        "de":  "Ein starker physischer Angriff mit Licht-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[61].name",
+        "de":  "Strahlender Ruhm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[61].name2lines",
+        "de":  "Strahlender Ruhm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[62].description",
+        "de":  "Ein starker nicht-elementarer physischer Angriff, der lähmen kann."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[62].name",
+        "de":  "Wirbelnde Schatten"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[62].name2lines",
+        "de":  "Wirbelnde Schatten"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[63].description",
+        "de":  "Ein physischer Angriff mit Wasser-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[63].name",
+        "de":  "Eiszapfenspeer"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[63].name2lines",
+        "de":  "Eiszapfenspeer"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[64].description",
+        "de":  "Verbraucht 50 % HP für einen starken magischen Angriff mit Feuer-Element. Kraft +15."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[64].name",
+        "de":  "Ultimative Glut"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[64].name2lines",
+        "de":  "Ultimative Glut"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[65].description",
+        "de":  "Absorbiert 50 HP. Gestapelte Karten erhöhen den Wert nicht."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[65].name",
+        "de":  "Absorption"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[65].name2lines",
+        "de":  "Absorption"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[66].description",
+        "de":  "Ein physischer Angriff mit Feuer-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[66].name",
+        "de":  "Dunkler Feuersturm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[66].name2lines",
+        "de":  "Dunkler Feuersturm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[67].description",
+        "de":  "Ein starker physischer Angriff mit Feuer-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[67].name",
+        "de":  "Dunkler Feuersturm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[67].name2lines",
+        "de":  "Dunkler Feuersturm"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[68].description",
+        "de":  "Ein starker magischer Angriff mit Feuer-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[68].name",
+        "de":  "Feuga"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[68].name2lines",
+        "de":  "Feuga"
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[69].description",
+        "de":  "Ein starker physischer Angriff mit Wind-Element."
+    },
+    {
+        "id":  "extra_mp4/darkAbility|$[69].name",
+        "de":  "Sturmtanz"
+    }
+]

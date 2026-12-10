@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/103400076.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400077.txt",
+        "de":  "Spezial-Tafel freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400078.txt",
+        "de":  "Keine Spezial-Tafeln verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400079.txt",
+        "de":  "VIP-Tafel freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400080.txt",
+        "de":  "*Bald kommt eine neue VIP-Tafel!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400081.txt",
+        "de":  "Cross-Münzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400082.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400083.txt",
+        "de":  "Chat-Phrase\nerhalten:\n%s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400084.txt",
+        "de":  "Cross-Tafel freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400085.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400086.txt",
+        "de":  "Chat-Phrasen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400087.txt",
+        "de":  "Juwelen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400088.txt",
+        "de":  "Du hast\nJuwel x %d erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400089.txt",
+        "de":  "Juwel x %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400090.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400091.txt",
+        "de":  "Geister-Teile"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400092.txt",
+        "de":  "%s freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400093.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400094.txt",
+        "de":  "Booster"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400095.txt",
+        "de":  "%s freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400096.txt",
+        "de":  "Missions-Münzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400101.txt",
+        "de":  "Avatar-Münze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400102.txt",
+        "de":  "Kolosseum-Münze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400103.txt",
+        "de":  "Event-Münze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400127.txt",
+        "de":  "Raid-Münze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400138.txt",
+        "de":  "eine Angriffs-Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400139.txt",
+        "de":  "eine EXP-Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400140.txt",
+        "de":  "eine Munny-Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400141.txt",
+        "de":  "eine Boost-Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400142.txt",
+        "de":  "eine Kosten-Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400143.txt",
+        "de":  "eine Entwickl.-Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400144.txt",
+        "de":  "eine Skill-Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400157.txt",
+        "de":  "eine leere Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400158.txt",
+        "de":  "eine Spezialangriffs-Boost-Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400173.txt",
+        "de":  "Spezial-Münze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400174.txt",
+        "de":  "VIP-Münze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400181.txt",
+        "de":  "Cross-Münze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400182.txt",
+        "de":  "Missions-Münze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400183.txt",
+        "de":  "Missions-Tafel freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400184.txt",
+        "de":  "Restzeit: \u003cimportant\u003e%s\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400190.txt",
+        "de":  "VIP-Münze (befr.)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400191.txt",
+        "de":  "Befristete VIP-Münzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400192.txt",
+        "de":  "Befristete VIP-Tafel freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103401015.txt",
+        "de":  "Du hast ${1:%s} erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103420001.txt",
+        "de":  "Keine Kolosseum-Tafeln."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103420002.txt",
+        "de":  "Keine Event-Tafeln."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103420003.txt",
+        "de":  "Keine Raid-Tafeln."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103420004.txt",
+        "de":  "Keine Spezial-Tafeln."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103420005.txt",
+        "de":  "Keine Cross-Tafeln."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500001.txt",
+        "de":  "Geschenke"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500002.txt",
+        "de":  "Geschenke"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500003.txt",
+        "de":  "Alle annehmen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500004.txt",
+        "de":  "Annehmen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500005.txt",
+        "de":  "%02d/%02d/%4d %02d:%02d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500006.txt",
+        "de":  "Du hast das Limit an Avatar-Münzen erreicht.\nVerbrauche Avatar-Münzen, um Platz zu schaffen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500008.txt",
+        "de":  "Einige Items können nicht angenommen werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500009.txt",
+        "de":  "Keine Geschenke vorhanden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500010.txt",
+        "de":  "Erhalten:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500011.txt",
+        "de":  "Läuft ab:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500012.txt",
+        "de":  "Alle Geschenke wurden angenommen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500013.txt",
+        "de":  "Hier kannst du Geschenke annehmen.\n\nGeschenke über dem Limit von 200 werden gelöscht,\ndie ältesten zuerst, ebenso abgelaufene."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500014.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500015.txt",
+        "de":  "%s erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500016.txt",
+        "de":  "%s x %d erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500017.txt",
+        "de":  "Items konnten nicht empfangen werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500018.txt",
+        "de":  "einen Titel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500019.txt",
+        "de":  "Titel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500020.txt",
+        "de":  "Läuft ab in %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500021.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500022.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500023.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103500024.txt",
+        "de":  "Booster"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103501005.txt",
+        "de":  "${2:%02d}/${3:%02d}/${1:%4d} ${4:%02d}:${5:%02d}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103600001.txt",
+        "de":  "Medaillen gesamt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103600002.txt",
+        "de":  "Abgeschlossen:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103600003.txt",
+        "de":  "Nr."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103600004.txt",
+        "de":  "Challenges"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103600005.txt",
+        "de":  "Offen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103600006.txt",
+        "de":  "Fertig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103600007.txt",
+        "de":  "Abholen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103600011.txt",
+        "de":  "Herausforderung geschafft!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103601010.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103610001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103700001.txt",
+        "de":  "Zu %s wechseln?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103700002.txt",
+        "de":  "Du kannst zu einer anderen Union wechseln."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103700003.txt",
+        "de":  "Das kostet \u003cimportant\u003e%d\u003c/important\u003e Juwelen und du darfst in\nkeiner Gruppe sein. Dein wöchentl. und monatl. Lux\nwird auf \u003cimportant\u003e0\u003c/important\u003e gesetzt. Am Tag vor der Ranglisten-\nveröffentlichung ist kein Wechsel möglich."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103700004.txt",
+        "de":  "Fortfahren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103700005.txt",
+        "de":  "Zu dieser Union wechseln?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103700006.txt",
+        "de":  "Du wechselst zu %s.\nFortfahren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103700007.txt",
+        "de":  "Wechsel abgeschlossen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103700008.txt",
+        "de":  "Am Tag vor der Ranglisten-\nveröffentlichung ist kein Wechsel möglich."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103700009.txt",
+        "de":  "Ein Wechsel ist derzeit nicht möglich."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103700010.txt",
+        "de":  "Du musst deine Gruppe verlassen,\num die Union zu wechseln."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103700011.txt",
+        "de":  "\u003cimportant\u003e%d\u003c/important\u003e Juwelen ausgeben, um\nzu %s zu wechseln?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103710001.txt",
+        "de":  "Ursus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103710002.txt",
+        "de":  "Anguis"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103710003.txt",
+        "de":  "Unicornis"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103710004.txt",
+        "de":  "Vulpes"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103710005.txt",
+        "de":  "Leopardus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800001.txt",
+        "de":  "Suche"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800002.txt",
+        "de":  "Mitglieder"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800003.txt",
+        "de":  "Verwalten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800004.txt",
+        "de":  "Einladungscode"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800005.txt",
+        "de":  "Bearbeiten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800006.txt",
+        "de":  "Gruppe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800011.txt",
+        "de":  "Beliebig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800012.txt",
+        "de":  "Gruppenrang"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800013.txt",
+        "de":  "Diamant"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800014.txt",
+        "de":  "Platin"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800015.txt",
+        "de":  "Gold"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800016.txt",
+        "de":  "Silber"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800017.txt",
+        "de":  "Bronze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800019.txt",
+        "de":  "Aufnahme"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800020.txt",
+        "de":  "Auto"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800021.txt",
+        "de":  "Manuell"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800023.txt",
+        "de":  "Mitglieder"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800024.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800025.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800026.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800028.txt",
+        "de":  "Suchen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800029.txt",
+        "de":  "Anfrage senden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800030.txt",
+        "de":  "Annehmen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800031.txt",
+        "de":  "Ablehnen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800032.txt",
+        "de":  "ID-Suche"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800033.txt",
+        "de":  "Suche"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800034.txt",
+        "de":  "Verlassen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800035.txt",
+        "de":  "Gesendete\nEinladungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800036.txt",
+        "de":  "Anfragen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800037.txt",
+        "de":  "Einladung zurückziehen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800038.txt",
+        "de":  "Leiter wechseln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800039.txt",
+        "de":  "s Gruppe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800040.txt",
+        "de":  "Anführer"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800041.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800042.txt",
+        "de":  "Level"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800043.txt",
+        "de":  "Lux-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800044.txt",
+        "de":  "Nachricht"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800045.txt",
+        "de":  "ID eingeben"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800046.txt",
+        "de":  "Entfernen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800047.txt",
+        "de":  "Befördern"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800048.txt",
+        "de":  "Herabstufen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800049.txt",
+        "de":  "Ablehnen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800050.txt",
+        "de":  "Erhalten:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800051.txt",
+        "de":  "Gesendet:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800052.txt",
+        "de":  "Einladungsdatum:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800053.txt",
+        "de":  "Profil"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800054.txt",
+        "de":  "Erhaltene\nAnfragen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800055.txt",
+        "de":  "Erhaltene\nEinladungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800056.txt",
+        "de":  "Gruppenname"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800057.txt",
+        "de":  "Anfängerfreundlich!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800058.txt",
+        "de":  "Erstelle eine Gruppe."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800059.txt",
+        "de":  "Tritt einer Gruppe bei."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800060.txt",
+        "de":  "Anfragen und weitere Infos ansehen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800061.txt",
+        "de":  "Jemand möchte deiner Gruppe beitreten!\n\nDetails findest du im Gruppen-\nbildschirm unter „Verwalten“."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800062.txt",
+        "de":  "Jemand hat dich in seine Gruppe eingeladen!\n\nDetails findest du im Gruppen-\nbildschirm unter „Verwalten“."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800063.txt",
+        "de":  "Lux-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800064.txt",
+        "de":  "Gruppe beitreten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800065.txt",
+        "de":  "Letzter Login: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800066.txt",
+        "de":  "Erhalten: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800067.txt",
+        "de":  "Angefragt: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800068.txt",
+        "de":  "Eingeladen: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800069.txt",
+        "de":  "Gruppen-Rang"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800070.txt",
+        "de":  "Suchen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800071.txt",
+        "de":  "Jemand möchte deiner Gruppe beitreten!\n\nDetails unter „Verwalten“."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103800072.txt",
+        "de":  "Jemand hat dich in seine Gruppe eingeladen!\n\nDetails unter „Verwalten“."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103801063.txt",
+        "de":  "${2:%02d}/${3:%02d}/${1:%4d} ${4:%02d}:${5:%02d}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810002.txt",
+        "de":  "Beitrittsanfrage an diese Gruppe senden?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810003.txt",
+        "de":  "Anfrage gesendet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810006.txt",
+        "de":  "Diese Gruppe nimmt keine Einladungen an."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810007.txt",
+        "de":  "Du bist einer Gruppe beigetreten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810008.txt",
+        "de":  "Du kannst bis zu %d Anfragen senden. Unbeantwortete Anfragen\nwerden nach %d Stunden automatisch storniert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810009.txt",
+        "de":  "Anfrage zurückziehen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810010.txt",
+        "de":  "Anfrage zurückgezogen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810011.txt",
+        "de":  "Einladung annehmen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810013.txt",
+        "de":  "Diese Einladung wurde bereits zurückgezogen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810016.txt",
+        "de":  "Diese Einladung löschen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810017.txt",
+        "de":  "Einladung gelöscht."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810018.txt",
+        "de":  "Du hast \u003cimportant\u003e%d\u003c/important\u003e Juwelen für deinen\nersten Gruppenbeitritt erhalten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810019.txt",
+        "de":  "Gib Gruppenname und Nachricht ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810020.txt",
+        "de":  "Gib eine Nachricht ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810021.txt",
+        "de":  "Gruppe erstellen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810022.txt",
+        "de":  "Gruppe finden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810023.txt",
+        "de":  "Verwalten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810024.txt",
+        "de":  "Anfrage zurückz."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810025.txt",
+        "de":  "Hallo!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810026.txt",
+        "de":  "Erhalte %d Juwelen für deinen ersten Gruppenbeitritt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103810027.txt",
+        "de":  "Wenn du eine Gruppeneinladung erhältst,\nkannst du die Gruppeninfos ansehen und\ndie Einladung annehmen oder löschen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103820001.txt",
+        "de":  "Der Gruppenanführer kann gewechselt werden.\nGruppenanführer werden?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103820002.txt",
+        "de":  "Der Gruppenanführer wurde gewechselt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103820004.txt",
+        "de":  "Administratoren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830002.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830004.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830005.txt",
+        "de":  "Rang A"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830006.txt",
+        "de":  "Rang B"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830007.txt",
+        "de":  "Rang C"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830008.txt",
+        "de":  "Rang D"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830009.txt",
+        "de":  "Rang E"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830010.txt",
+        "de":  "Suche einen Spieler über seine ID."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103830011.txt",
+        "de":  "Bitte gib eine ID ein."
+    }
+]

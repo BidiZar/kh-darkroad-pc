@@ -1,0 +1,910 @@
+[
+    {
+        "id":  "main/text/drama/202420901.txt",
+        "de":  "Ich bin beeindruckt, Aced. Mit dem hier hast du gute Arbeit geleistet."
+    },
+    {
+        "id":  "main/text/drama/202420902.txt",
+        "de":  "Du musst das überstehen."
+    },
+    {
+        "id":  "main/text/drama/202420903.txt",
+        "de":  "Ich kann noch kämpfen."
+    },
+    {
+        "id":  "main/text/drama/202420904.txt",
+        "de":  "Wie unerwartet! Du hast mich widerlegt.\nDu bist tatsächlich würdig!"
+    },
+    {
+        "id":  "main/text/drama/202420905.txt",
+        "de":  "Aber das heißt auch, dass du\neine Bedrohung bist."
+    },
+    {
+        "id":  "main/text/drama/202420906.txt",
+        "de":  "Und deshalb musst du\nverschwinden!"
+    },
+    {
+        "id":  "main/text/drama/202420907.txt",
+        "de":  "Ira!"
+    },
+    {
+        "id":  "main/text/drama/202420908.txt",
+        "de":  "Das endet jetzt."
+    },
+    {
+        "id":  "main/text/drama/202420909.txt",
+        "de":  "Ich kann noch kämpfen."
+    },
+    {
+        "id":  "main/text/drama/202421001.txt",
+        "de":  "Hey, du bist es."
+    },
+    {
+        "id":  "main/text/drama/202421002.txt",
+        "de":  "Du siehst nicht gut aus. Alles\nin Ordnung?"
+    },
+    {
+        "id":  "main/text/drama/202421003.txt",
+        "de":  "Na gut. Los geht\u0027s."
+    },
+    {
+        "id":  "main/text/drama/202421004.txt",
+        "de":  "!"
+    },
+    {
+        "id":  "main/text/drama/202421005.txt",
+        "de":  "Auf dem Schlachtfeld muss man kämpfen."
+    },
+    {
+        "id":  "main/text/drama/202421006.txt",
+        "de":  "Tut mir leid, dass ich dich\nda mit reinziehe."
+    },
+    {
+        "id":  "main/text/drama/202421007.txt",
+        "de":  "Ich mache es kurz."
+    },
+    {
+        "id":  "main/text/drama/202421101.txt",
+        "de":  "Du bist viel zäher, als\nich dachte!"
+    },
+    {
+        "id":  "main/text/drama/202421102.txt",
+        "de":  "Zu deinem Glück habe ich keine Lust\nauf einen echten Kampf."
+    },
+    {
+        "id":  "main/text/drama/202421103.txt",
+        "de":  "Vielleicht sieht man sich."
+    },
+    {
+        "id":  "main/text/drama/202421104.txt",
+        "de":  "Nein, geh nicht ..."
+    },
+    {
+        "id":  "main/text/drama/202421105.txt",
+        "de":  "Ich bin beeindruckt, Ira. Mit\ndem hier hast du gute Arbeit geleistet."
+    },
+    {
+        "id":  "main/text/drama/202421106.txt",
+        "de":  "Ich bin beeindruckt, Ava. Mit\ndem hier hast du gute Arbeit geleistet."
+    },
+    {
+        "id":  "main/text/drama/202421107.txt",
+        "de":  "Ich bin beeindruckt, Gula. Mit dem hier hast du gute Arbeit geleistet."
+    },
+    {
+        "id":  "main/text/drama/202421108.txt",
+        "de":  "Du musst das\nüberstehen."
+    },
+    {
+        "id":  "main/text/drama/202421109.txt",
+        "de":  "Nein, geh nicht ..."
+    },
+    {
+        "id":  "main/text/drama/202421201.txt",
+        "de":  "Du bist es also."
+    },
+    {
+        "id":  "main/text/drama/202421202.txt",
+        "de":  "Ich werde gnädig sein."
+    },
+    {
+        "id":  "main/text/drama/202421401.txt",
+        "de":  "Du bist es."
+    },
+    {
+        "id":  "main/text/drama/202421402.txt",
+        "de":  "Ich habe dich gesucht."
+    },
+    {
+        "id":  "main/text/drama/202421403.txt",
+        "de":  "Meisterin Ava, warum bist du hier? Ich dachte, du führst die Träger fort von –"
+    },
+    {
+        "id":  "main/text/drama/202421404.txt",
+        "de":  "!"
+    },
+    {
+        "id":  "main/text/drama/202421405.txt",
+        "de":  "Mach deine Klinge bereit."
+    },
+    {
+        "id":  "main/text/drama/202421406.txt",
+        "de":  "Meisterin Ava?"
+    },
+    {
+        "id":  "main/text/drama/202421407.txt",
+        "de":  "Ich frage nicht zweimal."
+    },
+    {
+        "id":  "main/text/drama/202421501.txt",
+        "de":  "Warum?"
+    },
+    {
+        "id":  "main/text/drama/202421502.txt",
+        "de":  "Manche Dinge musst du\nnicht wissen."
+    },
+    {
+        "id":  "main/text/drama/202421503.txt",
+        "de":  "Hör mir zu: Du musst dich den\nPusteblumen anschließen und weit,\nweit weg von hier gehen."
+    },
+    {
+        "id":  "main/text/drama/202421504.txt",
+        "de":  "Meisterin Ava ..."
+    },
+    {
+        "id":  "main/text/drama/202421505.txt",
+        "de":  "Du bist gewachsen."
+    },
+    {
+        "id":  "main/text/drama/202421506.txt",
+        "de":  "Schade, du hast so viel\nPotenzial."
+    },
+    {
+        "id":  "main/text/drama/202421507.txt",
+        "de":  "Auf diesen Moment habe ich gewartet, Ira."
+    },
+    {
+        "id":  "main/text/drama/202421508.txt",
+        "de":  "Du!"
+    },
+    {
+        "id":  "main/text/drama/202421509.txt",
+        "de":  "Ich werde diese Welt als neuer\nAnführer und Meister wieder aufbauen!"
+    },
+    {
+        "id":  "main/text/drama/202421510.txt",
+        "de":  "Das ist alles dein Werk! Du hast das Gleichgewicht zerstört!"
+    },
+    {
+        "id":  "main/text/drama/202421601.txt",
+        "de":  "Du warst großartig. Du kannst dich\njetzt ausruhen, okay?"
+    },
+    {
+        "id":  "main/text/drama/202421602.txt",
+        "de":  "...?"
+    },
+    {
+        "id":  "main/text/drama/202421603.txt",
+        "de":  "Skuld?"
+    },
+    {
+        "id":  "main/text/drama/202421604.txt",
+        "de":  "Hi, ${PLAYER}."
+    },
+    {
+        "id":  "main/text/drama/202421605.txt",
+        "de":  "Du hast ... dein Versprechen gebrochen."
+    },
+    {
+        "id":  "main/text/drama/202421606.txt",
+        "de":  "Tut mir leid."
+    },
+    {
+        "id":  "main/text/drama/202421607.txt",
+        "de":  "Du bist spät dran."
+    },
+    {
+        "id":  "main/text/drama/202421608.txt",
+        "de":  "Ich weiß, aber jetzt bin ich hier."
+    },
+    {
+        "id":  "main/text/drama/202421609.txt",
+        "de":  "Gehen wir."
+    },
+    {
+        "id":  "main/text/drama/202430101.txt",
+        "de":  "Verstehe."
+    },
+    {
+        "id":  "main/text/drama/202430102.txt",
+        "de":  "Du glaubst also, es könnte eine Verbindung\nzwischen dem Bösewicht Ralph und\nden Störungen geben."
+    },
+    {
+        "id":  "main/text/drama/202430103.txt",
+        "de":  "${PLAYER}, kannst du die Störungen weiter untersuchen?"
+    },
+    {
+        "id":  "main/text/drama/202430104.txt",
+        "de":  "Ich gehe zurück und berichte den anderen\nvon den Darklingen."
+    },
+    {
+        "id":  "main/text/drama/202430105.txt",
+        "de":  "Ich übertrage dir das, weil ich dir\nvertraue."
+    },
+    {
+        "id":  "main/text/drama/202430106.txt",
+        "de":  "Und ich weiß, dass du allein zurechtkommst."
+    },
+    {
+        "id":  "main/text/drama/202430107.txt",
+        "de":  "Außerdem sind unsere Herzen immer\nverbunden, auch wenn wir getrennt sind."
+    },
+    {
+        "id":  "main/text/drama/202430108.txt",
+        "de":  "Vergiss das nicht."
+    },
+    {
+        "id":  "main/text/drama/202440101.txt",
+        "de":  "Vor etwa 5 Jahren ──"
+    },
+    {
+        "id":  "main/text/drama/202440103.txt",
+        "de":  "Ich war ein kleiner Junge, als –"
+    },
+    {
+        "id":  "main/text/drama/202440104.txt",
+        "de":  "Hä!?"
+    },
+    {
+        "id":  "main/text/drama/202440105.txt",
+        "de":  "Was? Sogar ich war mal ein\nKind."
+    },
+    {
+        "id":  "main/text/drama/202440106.txt",
+        "de":  "Klar. Natürlich."
+    },
+    {
+        "id":  "main/text/drama/202440107.txt",
+        "de":  "..."
+    },
+    {
+        "id":  "main/text/drama/202440108.txt",
+        "de":  "Jedenfalls war ich ein kleiner Junge, als\nder Schlüsselschwertkrieg begann."
+    },
+    {
+        "id":  "main/text/drama/202440109.txt",
+        "de":  "Was!?"
+    },
+    {
+        "id":  "main/text/drama/202440110.txt",
+        "de":  "Damals gab es auch einen Schlüsselschwertkrieg?"
+    },
+    {
+        "id":  "main/text/drama/202440111.txt",
+        "de":  "Jep, genau."
+    },
+    {
+        "id":  "main/text/drama/202440112.txt",
+        "de":  "Hattest du einen eigenen Meister?"
+    },
+    {
+        "id":  "main/text/drama/202440113.txt",
+        "de":  "Nö."
+    },
+    {
+        "id":  "main/text/drama/202440114.txt",
+        "de":  "Wer hat gegen wen gekämpft?"
+    },
+    {
+        "id":  "main/text/drama/202440115.txt",
+        "de":  "Was glaubst du? Licht gegen Dunkelheit."
+    },
+    {
+        "id":  "main/text/drama/202440116.txt",
+        "de":  "Licht?"
+    },
+    {
+        "id":  "main/text/drama/202440117.txt",
+        "de":  "Es gab außer dir noch andere Träger?"
+    },
+    {
+        "id":  "main/text/drama/202440118.txt",
+        "de":  "Hm ... Gab es, aber die zählen eigentlich nicht."
+    },
+    {
+        "id":  "main/text/drama/202440119.txt",
+        "de":  "Und die Dunkelheit?"
+    },
+    {
+        "id":  "main/text/drama/202440120.txt",
+        "de":  "Gab es Monster wie die\nheutigen?"
+    },
+    {
+        "id":  "main/text/drama/202440121.txt",
+        "de":  "Okay, keine Fragen mehr, bis ich meine\nGeschichte zu Ende erzählt habe."
+    },
+    {
+        "id":  "main/text/drama/202440122.txt",
+        "de":  "Klar, sorry."
+    },
+    {
+        "id":  "main/text/drama/202440123.txt",
+        "de":  "Um deine Frage zu beantworten: Wenn ich sie\nirgendwie nennen müsste, wäre „Monster“\nziemlich zutreffend."
+    },
+    {
+        "id":  "main/text/drama/202440124.txt",
+        "de":  "Aber sie sahen aus wie wir."
+    },
+    {
+        "id":  "main/text/drama/202440125.txt",
+        "de":  "Oh, es waren also Menschen?"
+    },
+    {
+        "id":  "main/text/drama/202440126.txt",
+        "de":  "Das habe ich nicht gesagt."
+    },
+    {
+        "id":  "main/text/drama/202440127.txt",
+        "de":  "Jedenfalls reicht der Schlüsselschwertkrieg\nzurück bis zu der Zeit, als die Dunkelheit\ndiese Gestalt annahm ..."
+    },
+    {
+        "id":  "main/text/drama/202440128.txt",
+        "de":  "... und er tobt noch\nimmer."
+    },
+    {
+        "id":  "main/text/drama/202440129.txt",
+        "de":  "Was? Er ist immer noch im Gange?"
+    },
+    {
+        "id":  "main/text/drama/202440130.txt",
+        "de":  "Ja, der Kampf mit der Dunkelheit hat nie\naufgehört."
+    },
+    {
+        "id":  "main/text/drama/202440131.txt",
+        "de":  "Der Schlüsselschwertkrieg beginnt nicht erst."
+    },
+    {
+        "id":  "main/text/drama/202440132.txt",
+        "de":  "Im Gegenteil, vielleicht kommt er endlich\nzu einem Ende."
+    },
+    {
+        "id":  "main/text/drama/202440133.txt",
+        "de":  "Ich ..."
+    },
+    {
+        "id":  "main/text/drama/202440134.txt",
+        "de":  "Die Dunkelheit verändert ständig ihre Gestalt.\nSie kann sich sogar unter Menschen verstecken."
+    },
+    {
+        "id":  "main/text/drama/202440135.txt",
+        "de":  "Deshalb konnte der Krieg nie\nenden."
+    },
+    {
+        "id":  "main/text/drama/202440136.txt",
+        "de":  "Die kommende Schlacht wird\ndie Welt beenden."
+    },
+    {
+        "id":  "main/text/drama/202440137.txt",
+        "de":  "Alles wird zerstört\nwerden."
+    },
+    {
+        "id":  "main/text/drama/202440138.txt",
+        "de":  "Die nach draußen geschickten Träger werden Licht\naus den nun verstreuten Welten sammeln ..."
+    },
+    {
+        "id":  "main/text/drama/202440139.txt",
+        "de":  "... und mit diesem Licht wird die Welt\nwieder aufgebaut."
+    },
+    {
+        "id":  "main/text/drama/202440140.txt",
+        "de":  "Die Welt geht unter und wird wieder aufgebaut ...?"
+    },
+    {
+        "id":  "main/text/drama/202440141.txt",
+        "de":  "Genau."
+    },
+    {
+        "id":  "main/text/drama/202440142.txt",
+        "de":  "Was in den Herzen von Kindern weiterlebt, kann\nman nicht auslöschen – Welten und ihre\nGeschichten und vor allem Licht."
+    },
+    {
+        "id":  "main/text/drama/202440143.txt",
+        "de":  "Natürlich kann man auch die\nDunkelheit nicht auslöschen."
+    },
+    {
+        "id":  "main/text/drama/202440144.txt",
+        "de":  "Aber man kann einen Waffenstillstand ausrufen."
+    },
+    {
+        "id":  "main/text/drama/202440145.txt",
+        "de":  "Eine schöne, lange Pause könnte ich jetzt gut gebrauchen!"
+    },
+    {
+        "id":  "main/text/drama/202440146.txt",
+        "de":  "Vielleicht lehne ich mich eine Weile zurück."
+    },
+    {
+        "id":  "main/text/drama/202440147.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/202440148.txt",
+        "de":  "Du willst dich zurücklehnen ..."
+    },
+    {
+        "id":  "main/text/drama/202440149.txt",
+        "de":  "... und das Schicksal der Welt anderen\nüberlassen?"
+    },
+    {
+        "id":  "main/text/drama/202440150.txt",
+        "de":  "Warum nicht? Deshalb lasse ich Ava ja\ndie Besten der Besten zusammentrommeln."
+    },
+    {
+        "id":  "main/text/drama/202440151.txt",
+        "de":  "Sie beginnen bei χ, werden entfesselt\nund erfüllen ihre Pflicht durch Union\nCross."
+    },
+    {
+        "id":  "main/text/drama/202440152.txt",
+        "de":  "Diese Träger werden die\nGrundsteine der neuen Welt."
+    },
+    {
+        "id":  "main/text/drama/202440153.txt",
+        "de":  "Grundsteine ...?"
+    },
+    {
+        "id":  "main/text/drama/202440154.txt",
+        "de":  "Aber sie können nach Hause kommen,\nwenn sie fertig sind, oder?"
+    },
+    {
+        "id":  "main/text/drama/202440155.txt",
+        "de":  "Na ja ..."
+    },
+    {
+        "id":  "main/text/drama/202440156.txt",
+        "de":  "Vielleicht nicht alle."
+    },
+    {
+        "id":  "main/text/drama/202440201.txt",
+        "de":  "Wie läuft\u0027s?"
+    },
+    {
+        "id":  "main/text/drama/202440202.txt",
+        "de":  "Perfektes Timing!"
+    },
+    {
+        "id":  "main/text/drama/202440203.txt",
+        "de":  "Ephemer ist gerade zurückgekommen."
+    },
+    {
+        "id":  "main/text/drama/202440204.txt",
+        "de":  "Und ich wollte Ven gerade bitten, euch\nzwei zu holen."
+    },
+    {
+        "id":  "main/text/drama/202440205.txt",
+        "de":  "Skuld hat mich über die Lage informiert."
+    },
+    {
+        "id":  "main/text/drama/202440206.txt",
+        "de":  "Habt ihr herausgefunden, was die Störungen verursacht?"
+    },
+    {
+        "id":  "main/text/drama/202440207.txt",
+        "de":  "So halbwegs."
+    },
+    {
+        "id":  "main/text/drama/202440208.txt",
+        "de":  "Wisst ihr, vor dem Schlüsselschwertkrieg ..."
+    },
+    {
+        "id":  "main/text/drama/202440209.txt",
+        "de":  "... wurde die Stadt des Tagesanbruchs zusammen\nmit allen anderen Welten als Daten neu erschaffen."
+    },
+    {
+        "id":  "main/text/drama/202440210.txt",
+        "de":  "Deshalb sind die Welten, obwohl sie zerstört wurden, immer noch mit der Stadt des Tagesanbruchs verbunden ..."
+    },
+    {
+        "id":  "main/text/drama/202440211.txt",
+        "de":  "... und wir können sie immer noch besuchen –"
+    },
+    {
+        "id":  "main/text/drama/202440212.txt",
+        "de":  "oder zumindest ihre Datenkopien."
+    },
+    {
+        "id":  "main/text/drama/202440213.txt",
+        "de":  "Gerade weil sie aus Daten bestehen, ist\neine Verbindung aus der realen Welt\nmöglich."
+    },
+    {
+        "id":  "main/text/drama/202440214.txt",
+        "de":  "Aber jetzt ..."
+    },
+    {
+        "id":  "main/text/drama/202440215.txt",
+        "de":  "... hat eine neue Welt\naggressiv eine Verbindung\nzu dieser aufgebaut."
+    },
+    {
+        "id":  "main/text/drama/202440216.txt",
+        "de":  "Mein Freund und ich sind den Darklingen\ndorthin gefolgt und haben ermittelt."
+    },
+    {
+        "id":  "main/text/drama/202440217.txt",
+        "de":  "Es sieht so aus, als kämen die\nKreaturen, die in unserer Welt auftauchen,\nvon dort."
+    },
+    {
+        "id":  "main/text/drama/202440218.txt",
+        "de":  "Glaubst du, die Darklinge haben sie hergeführt?"
+    },
+    {
+        "id":  "main/text/drama/202440219.txt",
+        "de":  "Höchstwahrscheinlich, aber ich\nkann mir nicht vorstellen, warum."
+    },
+    {
+        "id":  "main/text/drama/202440220.txt",
+        "de":  "Weißt du, wir haben hier im Turm eine\nStörung gesehen, die wie Meisterin Ava aussah."
+    },
+    {
+        "id":  "main/text/drama/202440221.txt",
+        "de":  "Diese Störungen ..."
+    },
+    {
+        "id":  "main/text/drama/202440222.txt",
+        "de":  "Sie tauchen auch in der Stadt\nauf."
+    },
+    {
+        "id":  "main/text/drama/202440223.txt",
+        "de":  "Ich habe eine von Strelitzia gesehen."
+    },
+    {
+        "id":  "main/text/drama/202440224.txt",
+        "de":  "Deiner Schwester?"
+    },
+    {
+        "id":  "main/text/drama/202440225.txt",
+        "de":  "Ja. Ich bin hergekommen, weil ich dachte,\ndu kannst dir vielleicht einen Reim\ndarauf machen."
+    },
+    {
+        "id":  "main/text/drama/202440226.txt",
+        "de":  "Hmm ..."
+    },
+    {
+        "id":  "main/text/drama/202440227.txt",
+        "de":  "Laut Ephemer wissen die Bewohner der\nneu verbundenen Welt, dass sie in\neiner Datenwelt leben."
+    },
+    {
+        "id":  "main/text/drama/202440228.txt",
+        "de":  "Das hat mich zum Nachdenken gebracht ..."
+    },
+    {
+        "id":  "main/text/drama/202440229.txt",
+        "de":  "Wir wissen, dass die Monster aus der neuen\nWelt in unsere eindringen können ..."
+    },
+    {
+        "id":  "main/text/drama/202440230.txt",
+        "de":  "... Ven und Skuld haben eine Störung von\nMeisterin Ava gesehen und Lauriam eine seiner Schwester."
+    },
+    {
+        "id":  "main/text/drama/202440231.txt",
+        "de":  "Wir waren uns so sicher, in der realen\nStadt des Tagesanbruchs zu sein ..."
+    },
+    {
+        "id":  "main/text/drama/202440232.txt",
+        "de":  "... aber alles deutet darauf hin, dass auch\ndas hier eine Datenwelt ist."
+    },
+    {
+        "id":  "main/text/drama/202440233.txt",
+        "de":  "Die echte Stadt des Tagesanbruchs existiert\ndoch noch, oder?"
+    },
+    {
+        "id":  "main/text/drama/202440234.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/202440235.txt",
+        "de":  "Bitte sag, dass die Stadt des Tagesanbruchs\nnicht verschwunden ist!"
+    },
+    {
+        "id":  "main/text/drama/202440236.txt",
+        "de":  "Das können wir im Moment nicht wissen."
+    },
+    {
+        "id":  "main/text/drama/202440237.txt",
+        "de":  "Ich bin mir ziemlich sicher, dass wir zumindest\nbis zum Ausbruch des Ganzen in der realen\nWelt waren."
+    },
+    {
+        "id":  "main/text/drama/202440238.txt",
+        "de":  "Wir können also nicht zurück?"
+    },
+    {
+        "id":  "main/text/drama/202440239.txt",
+        "de":  "Wir sitzen hier fest?"
+    },
+    {
+        "id":  "main/text/drama/202440240.txt",
+        "de":  "Wir dachten, wir wären zurückgekehrt, aber\nwie sich herausstellt, sind wir es nicht ..."
+    },
+    {
+        "id":  "main/text/drama/202440241.txt",
+        "de":  "... was heißt, dass wir nicht auf dem\nüblichen Weg zurückkönnen."
+    },
+    {
+        "id":  "main/text/drama/202440242.txt",
+        "de":  "Aber wenn ihr mir etwas mehr Zeit gebt,\nfällt mir vielleicht etwas ein."
+    },
+    {
+        "id":  "main/text/drama/202440243.txt",
+        "de":  "Warum passiert das?"
+    },
+    {
+        "id":  "main/text/drama/202440244.txt",
+        "de":  "Wenn ich raten müsste, steckt jemand\nhinter alldem."
+    },
+    {
+        "id":  "main/text/drama/202440245.txt",
+        "de":  "Nur das ergibt einen\nSinn."
+    },
+    {
+        "id":  "main/text/drama/202440246.txt",
+        "de":  "Ich weiß nicht, warum ..."
+    },
+    {
+        "id":  "main/text/drama/202440247.txt",
+        "de":  "... aber diese Datenwelt wurde wahrscheinlich\nvon Anfang an so gemacht, dass sie von der\nrealen Welt abgeschnitten ist."
+    },
+    {
+        "id":  "main/text/drama/202440248.txt",
+        "de":  "Vielleicht gibt es nicht mal einen Grund dafür, außer als Mittel zu einem anderen\nZweck."
+    },
+    {
+        "id":  "main/text/drama/202440249.txt",
+        "de":  "Wir sind dem Krieg entkommen, nur um\nin einem Käfig gefangen zu sein?"
+    },
+    {
+        "id":  "main/text/drama/202440250.txt",
+        "de":  "Ironie vom Feinsten."
+    },
+    {
+        "id":  "main/text/drama/202440251.txt",
+        "de":  "Meisterin Ava kann es nicht gewesen sein. Sie hat uns versammelt, um das Licht\nam Leben zu halten."
+    },
+    {
+        "id":  "main/text/drama/202440252.txt",
+        "de":  "Sie würde uns nicht so hereinlegen."
+    },
+    {
+        "id":  "main/text/drama/202440253.txt",
+        "de":  "Im Moment können wir uns\nbei nichts sicher sein."
+    },
+    {
+        "id":  "main/text/drama/202440254.txt",
+        "de":  "Wir wissen nicht, ob Meisterin\nAva davon wusste ..."
+    },
+    {
+        "id":  "main/text/drama/202440255.txt",
+        "de":  "... oder wer für das Programm\nverantwortlich ist."
+    },
+    {
+        "id":  "main/text/drama/202440256.txt",
+        "de":  "Wie auch immer, wie ich schon sagte ..."
+    },
+    {
+        "id":  "main/text/drama/202440257.txt",
+        "de":  "... werde ich zu einem Virus und\nüberschreibe es."
+    },
+    {
+        "id":  "main/text/drama/202440258.txt",
+        "de":  "Wo gehst du hin?"
+    },
+    {
+        "id":  "main/text/drama/202440259.txt",
+        "de":  "Nach unten."
+    },
+    {
+        "id":  "main/text/drama/202440260.txt",
+        "de":  "Hast du einen Plan?"
+    },
+    {
+        "id":  "main/text/drama/202440261.txt",
+        "de":  "Noch nicht."
+    },
+    {
+        "id":  "main/text/drama/202440301.txt",
+        "de":  "Ich frage mich, ob darüber irgendwo\netwas geschrieben steht ..."
+    },
+    {
+        "id":  "main/text/drama/202440401.txt",
+        "de":  "Vor etwa 4 Jahren ──"
+    },
+    {
+        "id":  "main/text/drama/202440403.txt",
+        "de":  "Ich? Ein Unionsführer?"
+    },
+    {
+        "id":  "main/text/drama/202440404.txt",
+        "de":  "Das soll wohl ein Witz sein."
+    },
+    {
+        "id":  "main/text/drama/202440405.txt",
+        "de":  "Ich meine es ernst."
+    },
+    {
+        "id":  "main/text/drama/202440406.txt",
+        "de":  "Ich bin nicht zum Anführer\ngeschaffen."
+    },
+    {
+        "id":  "main/text/drama/202440407.txt",
+        "de":  "Was genau hat zu dieser\nEntscheidung geführt?"
+    },
+    {
+        "id":  "main/text/drama/202440408.txt",
+        "de":  "Der Befehl des Meisters."
+    },
+    {
+        "id":  "main/text/drama/202440409.txt",
+        "de":  "Deines Meisters?"
+    },
+    {
+        "id":  "main/text/drama/202440410.txt",
+        "de":  "Des Meisters der Meister?"
+    },
+    {
+        "id":  "main/text/drama/202440411.txt",
+        "de":  "Ja. Und ich bin sicher, du machst das gut."
+    },
+    {
+        "id":  "main/text/drama/202440412.txt",
+        "de":  "Du sagst das, als wäre es einfach.\nKlingt nach jeder Menge Arbeit."
+    },
+    {
+        "id":  "main/text/drama/202440413.txt",
+        "de":  "Und wer sind überhaupt die anderen vier?"
+    },
+    {
+        "id":  "main/text/drama/202440414.txt",
+        "de":  "Das kann ich dir noch nicht sagen."
+    },
+    {
+        "id":  "main/text/drama/202440415.txt",
+        "de":  "Verstehe."
+    },
+    {
+        "id":  "main/text/drama/202440416.txt",
+        "de":  "Wir fünf sollen uns nach\ndem Krieg treffen ..."
+    },
+    {
+        "id":  "main/text/drama/202440417.txt",
+        "de":  "... also dürfen wir uns vorher\nnicht treffen und etwas\nUnerwartetes tun,\noder?"
+    },
+    {
+        "id":  "main/text/drama/202440418.txt",
+        "de":  "Klingt ein bisschen so, als sollten wir Figuren\nin einem fremden Spiel sein."
+    },
+    {
+        "id":  "main/text/drama/202440419.txt",
+        "de":  "Clever wie immer, Brain."
+    },
+    {
+        "id":  "main/text/drama/202440420.txt",
+        "de":  "Danke, aber ich weiß nicht, ob\nich interessiert bin."
+    },
+    {
+        "id":  "main/text/drama/202440421.txt",
+        "de":  "Was, wenn ich dir sagte, das Schicksal\ndieser Welt sei schon entschieden?"
+    },
+    {
+        "id":  "main/text/drama/202440422.txt",
+        "de":  "Das wäre schrecklich."
+    },
+    {
+        "id":  "main/text/drama/202440423.txt",
+        "de":  "Warum?"
+    },
+    {
+        "id":  "main/text/drama/202440424.txt",
+        "de":  "Wenn schon alles für einen entschieden ist, wo bleibt da der Spaß?"
+    },
+    {
+        "id":  "main/text/drama/202440425.txt",
+        "de":  "Was, wenn es nicht für dich\nentschieden wäre ..."
+    },
+    {
+        "id":  "main/text/drama/202440426.txt",
+        "de":  "... du aber wüsstest, was als Nächstes passiert?"
+    },
+    {
+        "id":  "main/text/drama/202440427.txt",
+        "de":  "Geht es um das Buch der Prophezeiungen?"
+    },
+    {
+        "id":  "main/text/drama/202440428.txt",
+        "de":  "Ja."
+    },
+    {
+        "id":  "main/text/drama/202440429.txt",
+        "de":  "Wenn du wüsstest, was die\nZukunft bringt, wüsstest du\ndann nicht, wie man sie ändert?"
+    },
+    {
+        "id":  "main/text/drama/202440430.txt",
+        "de":  "Das stimmt ..."
+    },
+    {
+        "id":  "main/text/drama/202440431.txt",
+        "de":  "Moment."
+    },
+    {
+        "id":  "main/text/drama/202440432.txt",
+        "de":  "Aber wenn man etwas ändert ..."
+    },
+    {
+        "id":  "main/text/drama/202440433.txt",
+        "de":  "... wäre nicht GENAU DAS dann im\nBuch geschrieben?"
+    },
+    {
+        "id":  "main/text/drama/202440434.txt",
+        "de":  "Hm ... Wie würde das funktionieren?"
+    },
+    {
+        "id":  "main/text/drama/202440435.txt",
+        "de":  "Wird das Buch jedes Mal überschrieben, wenn sich etwas ändert?"
+    },
+    {
+        "id":  "main/text/drama/202440436.txt",
+        "de":  "Wir wissen nicht, was passiert."
+    },
+    {
+        "id":  "main/text/drama/202440437.txt",
+        "de":  "Vielleicht ..."
+    },
+    {
+        "id":  "main/text/drama/202440438.txt",
+        "de":  "... führt es zu einer völlig neuen und unbestimmten Zukunft."
+    },
+    {
+        "id":  "main/text/drama/202440439.txt",
+        "de":  "Geht es darum?"
+    },
+    {
+        "id":  "main/text/drama/202440440.txt",
+        "de":  "Nein, es ist nur etwas, worüber ich nachgedacht habe."
+    },
+    {
+        "id":  "main/text/drama/202440441.txt",
+        "de":  "Darüber, was passieren würde,\nwenn wir unser Schicksal ändern."
+    },
+    {
+        "id":  "main/text/drama/202440442.txt",
+        "de":  "Das ist für dich."
+    },
+    {
+        "id":  "main/text/drama/202440443.txt",
+        "de":  "Ich habe den Auftrag, einem von euch\ndieses Buch zu geben."
+    },
+    {
+        "id":  "main/text/drama/202440444.txt",
+        "de":  "Was? Mir?"
+    },
+    {
+        "id":  "main/text/drama/202440445.txt",
+        "de":  "Der Meister hat mir auch diese Liste mit\nden Namen der fünf Unionsführer gegeben."
+    },
+    {
+        "id":  "main/text/drama/202440446.txt",
+        "de":  "Wessen Name eingekreist ist, bekommt\ndas Buch."
+    },
+    {
+        "id":  "main/text/drama/202440447.txt",
+        "de":  "Niemand sonst darf es unter irgendwelchen Umständen lesen."
+    },
+    {
+        "id":  "main/text/drama/202440448.txt",
+        "de":  "Ich habe sie zwischen die Seiten gelegt, auf\ndenen euer Schicksal geschrieben steht."
+    },
+    {
+        "id":  "main/text/drama/202440449.txt",
+        "de":  "Brain, ich vertraue darauf, dass du meine\nBotschaft verstehst, wenn die Zeit kommt."
+    },
+    {
+        "id":  "main/text/drama/202440450.txt",
+        "de":  "Keine Sorge, deine Botschaft\nist schon laut und deutlich angekommen."
+    }
+]

@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/101500006.txt",
+        "de":  "Avatar-Münzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101500007.txt",
+        "de":  "Fertig!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101500008.txt",
+        "de":  "Enthält"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101500009.txt",
+        "de":  "Medaillen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101500010.txt",
+        "de":  "Anzahl"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101500011.txt",
+        "de":  "Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101500012.txt",
+        "de":  "Enthält einen Medaillen-Stapel."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101500013.txt",
+        "de":  "Plätze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101502002.txt",
+        "de":  "${1:%d :#Medaille:#Medaillen} verkaufen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101510001.txt",
+        "de":  "Plätze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101900001.txt",
+        "de":  "Verbessern"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101900004.txt",
+        "de":  "%s mit Materialien\nverbessern?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101900006.txt",
+        "de":  "Schlüsselschwert-Level max."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101900007.txt",
+        "de":  "Spezialangriffsleisten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101900008.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/101900010.txt",
+        "de":  "Nicht genug Materialien."
+    },
+    {
+        "id":  "misc_mp4/text/ui/101900011.txt",
+        "de":  "Verbessern"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101903009.txt",
+        "de":  "Schlüsselschwert mit Materialien verbessern?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101910001.txt",
+        "de":  "Du hast %s erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/101910002.txt",
+        "de":  "Setze Medaillen in dein\nneues Schlüsselschwert!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102000001.txt",
+        "de":  "Anzahl"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102000002.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102000003.txt",
+        "de":  "Ausgewählte Materialien verkaufen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102000004.txt",
+        "de":  "Materialien verkauft für:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102000005.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102000006.txt",
+        "de":  "Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102000007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100003.txt",
+        "de":  "Titel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100004.txt",
+        "de":  "Name/Nachricht"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100005.txt",
+        "de":  "Spielstil"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100006.txt",
+        "de":  "Outfits"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100007.txt",
+        "de":  "ID:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100008.txt",
+        "de":  "Letzter Login"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100009.txt",
+        "de":  "%02d/%02d/%04d %02d:%02d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100010.txt",
+        "de":  "Vor ${1:%d :#Tag:#Tagen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100011.txt",
+        "de":  "Vor ${1:%d :#Stunde:#Stunden}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100012.txt",
+        "de":  "Vor ${1:%d :#Minute:#Minuten}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100013.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100014.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100015.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100016.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100017.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100018.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100019.txt",
+        "de":  "Monatlich"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100020.txt",
+        "de":  "Wöchentlich"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100021.txt",
+        "de":  "Spieler"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100022.txt",
+        "de":  "Hallo!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100023.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100024.txt",
+        "de":  "Gruppe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100025.txt",
+        "de":  "Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100026.txt",
+        "de":  "Suche"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100027.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100028.txt",
+        "de":  "Wöchentl. Solo-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100029.txt",
+        "de":  "Kolosseum-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100030.txt",
+        "de":  "Stufe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100031.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100032.txt",
+        "de":  "RUNDE %d / %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100033.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100034.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100035.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102100036.txt",
+        "de":  "LV %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102101010.txt",
+        "de":  "Vor ${1:%d :#Tag:#Tagen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102101011.txt",
+        "de":  "Vor ${1:%d :#Stunde:#Stunden}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102101012.txt",
+        "de":  "Vor ${1:%d :#Minute:#Minuten}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200001.txt",
+        "de":  "Titelvorschau"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200002.txt",
+        "de":  "Bearbeiten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200003.txt",
+        "de":  "Bearbeiten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200004.txt",
+        "de":  "Namensschild"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200005.txt",
+        "de":  "Titel A"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200006.txt",
+        "de":  "Titel B"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200007.txt",
+        "de":  "Wähle Titel A."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200008.txt",
+        "de":  "Wähle Titel B."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200009.txt",
+        "de":  "Kein Titel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200010.txt",
+        "de":  "Namensschild"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200011.txt",
+        "de":  "Keins"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102200012.txt",
+        "de":  "Kein Titel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102300001.txt",
+        "de":  "Name"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102300002.txt",
+        "de":  "Nachricht"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102300003.txt",
+        "de":  "Bitte gib einen Namen ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102300004.txt",
+        "de":  "Bitte gib Namen und Nachricht ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102300006.txt",
+        "de":  "Enthält unangemessene Wörter."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102300007.txt",
+        "de":  "Sonderzeichen werden im Spiel nicht korrekt angezeigt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102400001.txt",
+        "de":  "Spielzeit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102400002.txt",
+        "de":  "Wähle bis zu 3."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102400003.txt",
+        "de":  "Spielstil"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102400004.txt",
+        "de":  "Gelegenheit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102400005.txt",
+        "de":  "Stamm"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102400006.txt",
+        "de":  "Hardcore"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102400007.txt",
+        "de":  "Spielzeit (Pazifik-Zeit)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500001.txt",
+        "de":  "Sets"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500002.txt",
+        "de":  "Kleidung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500003.txt",
+        "de":  "Accessoires"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500004.txt",
+        "de":  "Frisuren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500005.txt",
+        "de":  "Haarfarben"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500006.txt",
+        "de":  "Gesichter"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500007.txt",
+        "de":  "Hautfarben"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500008.txt",
+        "de":  "Aktiv"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500009.txt",
+        "de":  "Schwert zeigen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500015.txt",
+        "de":  "Mit diesem Avatar beginnen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500016.txt",
+        "de":  "Du kannst keine weiteren Accessoires anlegen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500017.txt",
+        "de":  "Kosten: %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500018.txt",
+        "de":  "Acc.-Kosten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500019.txt",
+        "de":  "Meine Outfits"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500020.txt",
+        "de":  "Keine Avatar-Teile vorhanden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500021.txt",
+        "de":  "Wie siehst du dich selbst?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500022.txt",
+        "de":  "Geschlecht und Aussehen deines Avatars können später geändert werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500023.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500024.txt",
+        "de":  "Das geht nicht, weil im selben Platz\nein Accessoire ist, das nicht\nabgelegt werden kann."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500025.txt",
+        "de":  "Speichern"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500026.txt",
+        "de":  "Outfit gespeichert!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500031.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500032.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500033.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500034.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500035.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500036.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500037.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500038.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500039.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500040.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500041.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500042.txt",
+        "de":  "Boni"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500043.txt",
+        "de":  "KOSTEN"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500044.txt",
+        "de":  "Keine aktiven Boni."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500102.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500104.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500105.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500106.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102500107.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102510001.txt",
+        "de":  "Kopf A"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102510002.txt",
+        "de":  "Kopf B"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102510003.txt",
+        "de":  "Gesicht A"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102510004.txt",
+        "de":  "Gesicht B"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102510005.txt",
+        "de":  "Brust A"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102510006.txt",
+        "de":  "Brust B"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102510007.txt",
+        "de":  "Hüfte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102510008.txt",
+        "de":  "Rücken"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102510009.txt",
+        "de":  "Hände"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102510010.txt",
+        "de":  "Füße"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102520001.txt",
+        "de":  "Avatar-Set"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102520002.txt",
+        "de":  "Avatar-Kleidung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102520003.txt",
+        "de":  "Avatar-Accessoire"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102520004.txt",
+        "de":  "Avatar-Frisur"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102520005.txt",
+        "de":  "Avatar-Haarfarbe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102520006.txt",
+        "de":  "Avatar-Mimik"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102520007.txt",
+        "de":  "Avatar-Hautfarbe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102530001.txt",
+        "de":  "Skill-Bonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102530002.txt",
+        "de":  "Volltreffer-Bonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102530003.txt",
+        "de":  "Rar-Gegner-Bonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102530004.txt",
+        "de":  "Item-Drop-Bonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102530005.txt",
+        "de":  "Raid-Boss-Bonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102530006.txt",
+        "de":  "Raid-Boss-Ω-Bonus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600001.txt",
+        "de":  "OK"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600002.txt",
+        "de":  "Juwelen kaufen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600003.txt",
+        "de":  "AP auffüllen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600004.txt",
+        "de":  "Speicher erweitern"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600005.txt",
+        "de":  "Juwel-Ziehung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600006.txt",
+        "de":  "Erhalte eine starke Medaille\nfür \u003cimportant\u003e%d\u003c/important\u003e Juwelen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600007.txt",
+        "de":  "Erhalte %d starke Medaillen\nfür \u003cimportant\u003e%d\u003c/important\u003e Juwelen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600009.txt",
+        "de":  "Freundespunkt-Ziehung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600010.txt",
+        "de":  "Erhalte für \u003cimportant\u003e%d\u003c/important\u003e Freundespunkte\n\u003cimportant\u003e1\u003c/important\u003e Medaille!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600011.txt",
+        "de":  "Erhalte für \u003cimportant\u003e%d\u003c/important\u003e Freundespunkte\n\u003cimportant\u003e%d\u003c/important\u003e Medaillen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600014.txt",
+        "de":  "Nicht genug Freundespunkte."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600016.txt",
+        "de":  "Du hast nicht genug Juwelen.\nMöchtest du welche kaufen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600017.txt",
+        "de":  "Deine AP sind bereits voll."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600018.txt",
+        "de":  "Nicht genug AP. \u003cimportant\u003e%d\u003c/important\u003e Juwelen\nausgeben, um AP voll aufzufüllen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600019.txt",
+        "de":  "AP und Spezialangriffsleisten\nsind voll aufgefüllt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600020.txt",
+        "de":  "\u003cimportant\u003e%d\u003c/important\u003e Juwelen ausgeben, um den\nMedaillen-Speicher um \u003cimportant\u003e%d\u003c/important\u003e Plätze zu erweitern?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600021.txt",
+        "de":  "Medaillen-Speicher um \u003cimportant\u003e%d\u003c/important\u003e Plätze erweitert."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600022.txt",
+        "de":  "Dein Medaillen-Speicher kann\nnicht weiter erweitert werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600023.txt",
+        "de":  "Kaufen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600024.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600025.txt",
+        "de":  "Zahlungsdienste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600026.txt",
+        "de":  "Gesetz über bestimmte\nHandelsgeschäfte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600027.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600028.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600029.txt",
+        "de":  "+%d gratis!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600030.txt",
+        "de":  "\u003cimportant\u003e%d\u003c/important\u003e Juwelen gekauft."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600033.txt",
+        "de":  "Das sind deine aktuellen Juwelen.\n\n\u003cimportant\u003eGratis-Juwelen werden vor\ngekauften Juwelen verwendet.\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600034.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600035.txt",
+        "de":  "\u003cimportant\u003e%d-mal\u003c/important\u003e ziehen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600037.txt",
+        "de":  "Gekauft"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600038.txt",
+        "de":  "Gratis"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600039.txt",
+        "de":  "Medaillen %d/%d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600040.txt",
+        "de":  "Medaillen-Speicher: %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600041.txt",
+        "de":  "Bonus erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600042.txt",
+        "de":  "Aktuelle Kapazität: \u003cimportant\u003e%d\u003c/important\u003e Plätze"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600043.txt",
+        "de":  "(Max.: %d Plätze)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600044.txt",
+        "de":  "Juwelenkäufe diesen Monat: $%d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600045.txt",
+        "de":  "Monatliches Kauflimit: $%d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600046.txt",
+        "de":  "Tippe für Details."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600047.txt",
+        "de":  "Füllt die Spezialangriffsleisten aller Schlüsselschwerter."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600048.txt",
+        "de":  "Du hast dein Juwelen-Limit erreicht\nund kannst keine weiteren kaufen.\n\n\u003cimportant\u003eVerbrauche erst Juwelen.\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600049.txt",
+        "de":  "%d Juwelen ausgeben,\num ${1:%d-#mal:#mal} zu ziehen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600050.txt",
+        "de":  "\u003cimportant\u003e%d\u003c/important\u003e Punkte ausgeben,\num \u003cimportant\u003e%d\u003c/important\u003e-mal zu ziehen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600051.txt",
+        "de":  "1 AP in %02d:%02d aufgefüllt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600052.txt",
+        "de":  "Zahlungsdienste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600053.txt",
+        "de":  "Gesetz über bestimmte Handelsgeschäfte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600054.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/102600055.txt",
+        "de":  "Heute noch übrig: \u003cimportant\u003e%d\u003c/important\u003e"
+    }
+]

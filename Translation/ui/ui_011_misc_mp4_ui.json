@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/106160669.txt",
+        "de":  "Du kannst keine Chaträume mehr erstellen,\nda du keinen weiteren beitreten kannst."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160670.txt",
+        "de":  "Du kannst keine weiteren Chaträume erstellen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160671.txt",
+        "de":  "Keine Chaträume vorhanden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160672.txt",
+        "de":  "Community"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160673.txt",
+        "de":  "Chatraum existiert nicht."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160674.txt",
+        "de":  "Chatserver-Fehler."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160801.txt",
+        "de":  "Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160803.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160804.txt",
+        "de":  "Modus"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160810.txt",
+        "de":  "Ziel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160811.txt",
+        "de":  "Aktuell"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160813.txt",
+        "de":  "Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160814.txt",
+        "de":  "Anleitung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160815.txt",
+        "de":  "Anleitung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160820.txt",
+        "de":  "Highscore"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160822.txt",
+        "de":  "Aufgeben"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160830.txt",
+        "de":  "Rangliste:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160831.txt",
+        "de":  "Gruppe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160832.txt",
+        "de":  "Spiel wechseln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160833.txt",
+        "de":  "Tritt einer Gruppe bei für die Gruppen-Rangliste."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160834.txt",
+        "de":  "Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160850.txt",
+        "de":  "Erfülle die Ziele und erhalte ein Schlüsselschwert für KH III!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160851.txt",
+        "de":  "SQUARE ENIX e-STORE"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160852.txt",
+        "de":  "SONY PlayStation Store"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160853.txt",
+        "de":  "Produktcode ausstellen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160854.txt",
+        "de":  "Gesamtziel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160856.txt",
+        "de":  "Punkte: %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160857.txt",
+        "de":  "Gesamt: %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160858.txt",
+        "de":  "Fluchten: %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160859.txt",
+        "de":  "Fluchten: %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160860.txt",
+        "de":  "Du hast das Ziel erreicht!\n\nDer Produktcode folgt in einem späteren Update."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160861.txt",
+        "de":  "DEMNÄCHST"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160862.txt",
+        "de":  "Bitte gib den Produktcode in KH III ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160863.txt",
+        "de":  "KINGDOM HEARTS III erscheint am 29. Jan. 2019!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160864.txt",
+        "de":  "Du hast alle Ziele der zeitlich\nbegrenzten Herausforderung erfüllt!\n\nBesuche die Seite der Herausforderung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160865.txt",
+        "de":  "Du hast alle Ziele der zeitlich\nbegrenzten Herausforderung erfüllt!\n\u003cimportant\u003eStelle jetzt deinen Produktcode aus!\u003c/important\u003e\n\nBesuche die Seite der Herausforderung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160866.txt",
+        "de":  "Du hast \u003cimportant\u003e%d\u003c/important\u003e Juwelen für das Ziel der\nzeitlich begrenzten Herausforderung erhalten!\n\nSpiele KINGDOM HEARTS Union Cross und\nhole die Belohnung unter „Geschenke“ ab."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160867.txt",
+        "de":  "Ziel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160868.txt",
+        "de":  "Aktuell"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160869.txt",
+        "de":  "Microsoft Store (Xbox One)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160870.txt",
+        "de":  "Wähle deine Region."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160871.txt",
+        "de":  "Nordamerika"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160872.txt",
+        "de":  "Europa"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160873.txt",
+        "de":  "Die Region kann nach Ausstellung einer ID nicht geändert werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160909.txt",
+        "de":  "Entdecke die verschiedenen Funktionen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106160919.txt",
+        "de":  "Tippe im Menü auf „Sonstiges“, um χ3 zu besuchen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106170001.txt",
+        "de":  "SQUARE ENIX e-STORE (PS4™)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106170002.txt",
+        "de":  "SQUARE ENIX e-STORE (Xbox One)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180100.txt",
+        "de":  "Optimieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180101.txt",
+        "de":  "Alle entfernen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180102.txt",
+        "de":  "Alle folgenden Medaillen entfernen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180103.txt",
+        "de":  "Geister-Platz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180104.txt",
+        "de":  "Rang"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180105.txt",
+        "de":  "PVP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180106.txt",
+        "de":  "Platz 1"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180107.txt",
+        "de":  "Platz 2"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180108.txt",
+        "de":  "Platz 3"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180109.txt",
+        "de":  "Platz 4"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180110.txt",
+        "de":  "Platz 5"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180111.txt",
+        "de":  "Platz 6"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180112.txt",
+        "de":  "Nebenplatz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180113.txt",
+        "de":  "Medaillen entfernt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180114.txt",
+        "de":  "Multiplikator"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180201.txt",
+        "de":  "Alle freischalten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180202.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eMünze:#\u003c/important\u003eMünzen} einsetzen, um alle Felder freizuschalten?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180203.txt",
+        "de":  "Besitz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180204.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180205.txt",
+        "de":  "Du hast die Tafel vervollständigt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180206.txt",
+        "de":  "Bis komplett"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180207.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180208.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180209.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180210.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180211.txt",
+        "de":  "Bronze-Ticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180212.txt",
+        "de":  "Silber-Ticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180213.txt",
+        "de":  "Gold-Ticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180214.txt",
+        "de":  "Platin-Ticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180215.txt",
+        "de":  "Ziehticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180216.txt",
+        "de":  "Premium-Ticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180217.txt",
+        "de":  "Du hast Ticket x %d erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180218.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180219.txt",
+        "de":  "%s x %d erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180301.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180302.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180303.txt",
+        "de":  "${1:%s} garantiert in \u003cimportant\u003e${2:%d :#Versuch:#Versuchen}\u003c/important\u003e!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180304.txt",
+        "de":  "${1:%s} garantiert in \u003cimportant\u003e${2:%d :#Versuch:#Versuchen}\u003c/important\u003e!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180305.txt",
+        "de":  ","
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180306.txt",
+        "de":  " oder"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180307.txt",
+        "de":  "\u003cimportant\u003e${1:%s}\u003c/important\u003e garantiert in \u003cimportant\u003e${2:%d :#Versuch:#Versuchen}\u003c/important\u003e!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180308.txt",
+        "de":  "\u003cimportant\u003e${1:%s}\u003c/important\u003e garantiert in \u003cimportant\u003e${2:%d :#Versuch:#Versuchen}\u003c/important\u003e!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180311.txt",
+        "de":  "Alle Ziehungen bis Sonntag verfügbar!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180321.txt",
+        "de":  "Platin-Ticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180322.txt",
+        "de":  "Ziehticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180323.txt",
+        "de":  "Premium-Ticket"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180324.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003ePlatin-Ticket:#\u003c/important\u003ePlatin-Tickets}\nfür \u003cimportant\u003e1 Medaille\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180325.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003ePlatin-Ticket:#\u003c/important\u003ePlatin-Tickets}\nfür \u003cimportant\u003e${2:%d :#\u003c/important\u003eMedaille:#\u003c/important\u003eMedaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180326.txt",
+        "de":  "${1:%d :#Platin-Ticket:#Platin-Tickets}\nfür 1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180327.txt",
+        "de":  "${1:%d :#Platin-Ticket:#Platin-Tickets}\nfür ${2:%d :#Medaille:#Medaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180328.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003ePlatin-Ticket:#\u003c/important\u003ePlatin-Tickets}\nfür \u003cimportant\u003e${2:%d :#\u003c/important\u003eMedaille:#\u003c/important\u003eMedaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180329.txt",
+        "de":  "Platin-Tickets im Besitz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180330.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eZiehticket:#\u003c/important\u003eZiehtickets}\nfür \u003cimportant\u003e1 Medaille\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180331.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eZiehticket:#\u003c/important\u003eZiehtickets}\nfür \u003cimportant\u003e${2:%d :#\u003c/important\u003eMedaille:#\u003c/important\u003eMedaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180332.txt",
+        "de":  "${1:%d :#Ziehticket:#Ziehtickets}\nfür 1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180333.txt",
+        "de":  "${1:%d :#Ziehticket:#Ziehtickets}\nfür ${2:%d :#Medaille:#Medaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180334.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003eZiehticket:#\u003c/important\u003eZiehtickets}\nfür \u003cimportant\u003e${2:%d :#\u003c/important\u003eMedaille:#\u003c/important\u003eMedaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180335.txt",
+        "de":  "Ziehtickets im Besitz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180336.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003ePremium-Ticket:#\u003c/important\u003ePremium-Tickets}\nfür \u003cimportant\u003e1 Medaille\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180337.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003ePremium-Ticket:#\u003c/important\u003ePremium-Tickets}\nfür \u003cimportant\u003e${2:%d :#\u003c/important\u003eMedaille:#\u003c/important\u003eMedaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180338.txt",
+        "de":  "${1:%d :#Premium-Ticket:#Premium-Tickets}\nfür 1 Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180339.txt",
+        "de":  "${1:%d :#Premium-Ticket:#Premium-Tickets}\nfür ${2:%d :#Medaille:#Medaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180340.txt",
+        "de":  "\u003cimportant\u003e${1:%d :#\u003c/important\u003ePremium-Ticket:#\u003c/important\u003ePremium-Tickets}\nfür \u003cimportant\u003e${2:%d :#\u003c/important\u003eMedaille:#\u003c/important\u003eMedaillen}"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180341.txt",
+        "de":  "Premium-Tickets im Besitz"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180342.txt",
+        "de":  "Bis Ablauf: %s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180401.txt",
+        "de":  "STAGE"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180501.txt",
+        "de":  "\u003cimportant\u003eDanke, dass du\nKINGDOM HEARTS Union χ spielst!\u003c/important\u003e\nSag uns, wie dir das Spiel gefällt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180502.txt",
+        "de":  "Gerne"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180503.txt",
+        "de":  "Nein, danke"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180601.txt",
+        "de":  "Glückwunsch zum Erfüllen der Ziele! Du kannst jetzt\neinen Produktcode ausstellen, mit dem du das\nSchlüsselschwert „Sternenlicht“ in KH III nutzen kannst."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180602.txt",
+        "de":  "Du kannst einen Produktcode für das Schlüsselschwert\n„Sternenlicht“ in KH III ausstellen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180603.txt",
+        "de":  "Wähle eine Plattform für deinen Code."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180604.txt",
+        "de":  "Du hast Xbox One gewählt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180605.txt",
+        "de":  "Du hast PlayStation®4 gewählt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180606.txt",
+        "de":  "Du hast PlayStation®4 (Europa) gewählt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180607.txt",
+        "de":  "- Pro Konto gibt es einen Produktcode. Bitte wähle einen Code\nfür PlayStation®4 oder Xbox One.\n- Der Produktcode ist bis 30. April 2019, 23:59 Uhr (PT) erhältlich.\n- Der Produktcode kann nicht neu ausgestellt werden.\n- Der Produktcode gilt nur für Spiele aus deiner Region."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180608.txt",
+        "de":  "Der Code kann nicht neu ausgestellt werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180609.txt",
+        "de":  "Xbox One"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180610.txt",
+        "de":  "PlayStation®4"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180611.txt",
+        "de":  "PlayStation®4 (Europa)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180612.txt",
+        "de":  "Code ausstellen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180613.txt",
+        "de":  "Spieler-ID:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180614.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180615.txt",
+        "de":  "Du hast Xbox One gewählt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180616.txt",
+        "de":  "Du hast PlayStation®4 gewählt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180617.txt",
+        "de":  "Du hast PlayStation®4 (Europa) gewählt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180618.txt",
+        "de":  "Der Produktcode kann nicht neu ausgestellt\nwerden. Fortfahren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180619.txt",
+        "de":  "Xbox-One-Produktcode wird ausgestellt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180620.txt",
+        "de":  "PlayStation®4-Produktcode wird ausgestellt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180621.txt",
+        "de":  "PlayStation®4-(Europa)-Produktcode wird ausgestellt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180622.txt",
+        "de":  "Spieler-ID:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180623.txt",
+        "de":  "Gib deine Spieler-ID ein und tippe auf OK, um versehentliches Ausstellen zu vermeiden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180624.txt",
+        "de":  "OK"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180625.txt",
+        "de":  "Alle Produktcodes für diese Plattform wurden ausgegeben. Weitere Codes werden derzeit vorbereitet.\n\nSobald neue verfügbar sind, informieren wir dich in den Neuigkeiten. Danke für deine Geduld und dein Verständnis."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180626.txt",
+        "de":  "OK"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180627.txt",
+        "de":  "Xbox-One-Produktcode ausgestellt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180628.txt",
+        "de":  "PlayStation®4-Produktcode ausgestellt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180629.txt",
+        "de":  "PlayStation®4-(Europa)-Produktcode ausgestellt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180630.txt",
+        "de":  "Spieler-ID:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180631.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180632.txt",
+        "de":  "Produktcode"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180633.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180634.txt",
+        "de":  "Melde dich bei deinem Microsoft-\nKonto an und gib den Produktcode\nim entsprechenden Feld ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180635.txt",
+        "de":  "Melde dich im PlayStation™Network an\nund gib den Produktcode im\nentsprechenden Feld ein."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180636.txt",
+        "de":  "- Der Produktcode kann bis 30. April 2019, 23:59 Uhr (PT) im Spiel eingesehen werden.\nDanach ist das nicht mehr möglich.\n- Der Produktcode läuft am 30. April 2020, 23:59 Uhr (PT) ab.\n- Der Produktcode darf nicht verkauft oder übertragen werden.\n- Der Produktcode kann nur einmal verwendet werden.\n- Mehrere Produktcodes können nicht genutzt werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180637.txt",
+        "de":  "Dieser Produktcode kann nicht gegen Bargeld eingelöst, verkauft, getauscht, für Warenkäufe genutzt oder verschenkt werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180638.txt",
+        "de":  "Produktcode"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180701.txt",
+        "de":  "Anfragen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180702.txt",
+        "de":  "Supportseite öffnen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106180703.txt",
+        "de":  "Anfragen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106190605.txt",
+        "de":  "Du hast PlayStation®4 gewählt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106190606.txt",
+        "de":  "Du hast PlayStation®4 (Europa) gewählt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106190607.txt",
+        "de":  "- Pro Konto gibt es einen Produktcode. Bitte wähle einen Code\nfür PlayStation®4 oder Xbox One.\n- Der Produktcode ist bis 30. April 2019, 23:59 Uhr (PT) erhältlich.\n- Der Produktcode kann nicht neu ausgestellt werden.\n- Der Produktcode gilt nur für Spiele aus deiner Region."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106190610.txt",
+        "de":  "PlayStation®4"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106190611.txt",
+        "de":  "PlayStation®4 (Europa)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106190620.txt",
+        "de":  "PlayStation®4-Produktcode wird ausgestellt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106190621.txt",
+        "de":  "PlayStation®4-(Europa)-Produktcode wird ausgestellt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106190628.txt",
+        "de":  "PlayStation®4-Produktcode ausgestellt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106190629.txt",
+        "de":  "PlayStation®4-(Europa)-Produktcode ausgestellt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106190640.txt",
+        "de":  "Sag uns, wie dir\nKINGDOM HEARTS Union χ gefällt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200100.txt",
+        "de":  "(Ca. %.2f KB)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200101.txt",
+        "de":  "(Ca. %.2f MB)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200102.txt",
+        "de":  "(Ca. %.2f GB)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200103.txt",
+        "de":  "Tippe auf „Download“, um das Spiel herunterzuladen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200104.txt",
+        "de":  "Tippe auf „Download“, um das Spiel in hoher Auflösung herunterzuladen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200105.txt",
+        "de":  "Tippe auf „Download“, um das Spiel in niedriger Auflösung herunterzuladen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200106.txt",
+        "de":  "Die Auflösung kann im Titelbildschirm über „Ressourcen wiederherstellen“ geändert werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200107.txt",
+        "de":  "Tippe auf „Download“, um die Union-Cross-Ressourcen erneut herunterzuladen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200108.txt",
+        "de":  "Das Spiel startet nach dem Download automatisch."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200109.txt",
+        "de":  "*Wir empfehlen den Download per WLAN\nmit stabiler Verbindung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200200.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200201.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200202.txt",
+        "de":  "Du kannst deinen Medaillen-Speicher um \u003cimportant\u003e${1:%d} Medaillen\u003c/important\u003e überschreiten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200203.txt",
+        "de":  "Solange der Speicher überschritten ist, kannst du jedoch keine Quests spielen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200300.txt",
+        "de":  "Raid-Boss-Alarm!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200301.txt",
+        "de":  "Raid-Boss-Alarm!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200302.txt",
+        "de":  "Aktive Hilfeanfrage!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200310.txt",
+        "de":  "Keine Hilfe angefragt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200311.txt",
+        "de":  "Hilfe angefragt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200312.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200313.txt",
+        "de":  "Aktiv"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200330.txt",
+        "de":  "Keine aktiven Raid-Bosse."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200400.txt",
+        "de":  "Trainieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200401.txt",
+        "de":  "Jetzt trainieren"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200402.txt",
+        "de":  "Training gesamt"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200403.txt",
+        "de":  "Training diesen Monat"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200404.txt",
+        "de":  "Training bereit in %02d:%02d:%02d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200405.txt",
+        "de":  "\u003cimportant\u003e%d\u003c/important\u003e Juwelen ausgeben, um das Training zu starten?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200406.txt",
+        "de":  "Dein Geist ist jetzt bereit fürs Training."
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200407.txt",
+        "de":  "Kaufe Wochen-Juwelen\nzum Freischalten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200408.txt",
+        "de":  "Noch \u003cimportant\u003e%d\u003c/important\u003e 10er-Ziehungen\nzum Freischalten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/106200409.txt",
+        "de":  "Kaufe Juwelenbox E\nzum Freischalten"
+    }
+]

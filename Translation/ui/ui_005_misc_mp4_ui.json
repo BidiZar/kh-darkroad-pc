@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "misc_mp4/text/ui/103010010.txt",
+        "de":  "%llu Punkte erzielt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010011.txt",
+        "de":  "Belohnung: Quest"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010012.txt",
+        "de":  "Belohnung: Mission"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103010013.txt",
+        "de":  "%d Pkt.-Belohnung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103020001.txt",
+        "de":  "Warte auf andere Mitglieder ..."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103020002.txt",
+        "de":  "Restzeit: %d s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103020003.txt",
+        "de":  "Start"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103020004.txt",
+        "de":  "Beenden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103020005.txt",
+        "de":  "Warte ..."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103020006.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103020009.txt",
+        "de":  "Nicht genug Spieler,\num die Quest zu starten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103020010.txt",
+        "de":  "Zeitüberschreitung der Verbindung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103020011.txt",
+        "de":  "Gruppe sperren\nund starten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103030001.txt",
+        "de":  "Wähle eine Chat-Phrase."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103030002.txt",
+        "de":  "Wähle mindestens eine Phrase."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103040001.txt",
+        "de":  "Spieler"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103040002.txt",
+        "de":  "Fertig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103040003.txt",
+        "de":  "Suche"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103040004.txt",
+        "de":  "Beitreten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100001.txt",
+        "de":  "SPEZIALANGRIFF"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100005.txt",
+        "de":  "\u003cimportant\u003e%d\u003c/important\u003e Juwelen ausgeben, um fortzufahren?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100007.txt",
+        "de":  "Alles hier Verdiente geht verloren und\ndie Spezialangriffsleiste wird zurückgesetzt.\n\nTrotzdem aufgeben?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100010.txt",
+        "de":  "Aufgeben"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100011.txt",
+        "de":  "Runde %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100012.txt",
+        "de":  "Nächste Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100016.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100020.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100035.txt",
+        "de":  "HP-Preis"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100036.txt",
+        "de":  "Angriffs-Preis"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100038.txt",
+        "de":  "Du hast %d Avatar-Münzen erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100039.txt",
+        "de":  "Wenn du fortfährst, wird die\nSpezialangriffsleiste voll aufgefüllt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100040.txt",
+        "de":  "Lux"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100041.txt",
+        "de":  "Noch %llu bis zum nächsten Level"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100047.txt",
+        "de":  "Keine Items gesammelt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100049.txt",
+        "de":  "AP voll aufgefüllt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100050.txt",
+        "de":  "Während des Tutorials kannst du\nohne Juwelen fortfahren.\n\nDie Spezialangriffsleiste deines\nSchlüsselschwerts wird aufgefüllt."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100054.txt",
+        "de":  "x %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100056.txt",
+        "de":  "Titel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100061.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103100064.txt",
+        "de":  "LV %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103101055.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103110001.txt",
+        "de":  "Spieler"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103110016.txt",
+        "de":  "Ein Verbindungsfehler ist aufgetreten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103110017.txt",
+        "de":  "Neu verbinden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103110018.txt",
+        "de":  "Aufgeben"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103110019.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103110020.txt",
+        "de":  "ZIEL"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103110021.txt",
+        "de":  "GEGNER"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103110022.txt",
+        "de":  "Diese Quest ist nicht mehr verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103110023.txt",
+        "de":  "Stelle eine stabile Verbindung sicher\nund versuche es erneut."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103110024.txt",
+        "de":  "Diese Quest ist nicht verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120001.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120002.txt",
+        "de":  "Quest beigetreten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120003.txt",
+        "de":  "Quest verlassen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120004.txt",
+        "de":  "Kampf: %s!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120005.txt",
+        "de":  "Kampf: %s!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120006.txt",
+        "de":  "%s geholfen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120007.txt",
+        "de":  "%s erscheint!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120008.txt",
+        "de":  "%s begegnet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120009.txt",
+        "de":  "Noch %d!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120010.txt",
+        "de":  "Zielgegner nähert sich!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120011.txt",
+        "de":  "Restzeit: %d s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120012.txt",
+        "de":  "Gegner übrig: %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103120013.txt",
+        "de":  "Diese Quest endet\nin %d Min."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103130001.txt",
+        "de":  "Nochmal"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103130002.txt",
+        "de":  "Weiter"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103130003.txt",
+        "de":  "Restzeit: %d s"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103130004.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103130005.txt",
+        "de":  "Nicht genug AP."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103130006.txt",
+        "de":  "Du hast deine Speicherkapazität überschritten."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103130007.txt",
+        "de":  "Nochmal"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200001.txt",
+        "de":  "RAID-BOSS"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200002.txt",
+        "de":  "Restzeit:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200003.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200004.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200005.txt",
+        "de":  "Kein Raid-Boss verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200007.txt",
+        "de":  "AP-Kosten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200008.txt",
+        "de":  "Host"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200010.txt",
+        "de":  "Ein Gruppenmitglied hat den Raid-Boss besiegt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200011.txt",
+        "de":  "Der Raid-Boss ist entkommen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200013.txt",
+        "de":  "Raid-Boss besiegt!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200016.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200017.txt",
+        "de":  "Schaden"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200019.txt",
+        "de":  "Eine Hilfeanfrage wurde an andere Spieler gesendet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200020.txt",
+        "de":  "MVP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200021.txt",
+        "de":  "Kritischer Schaden:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200025.txt",
+        "de":  "Wiederbelebt in:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200026.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200027.txt",
+        "de":  "Besiegte Punkte:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200028.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200029.txt",
+        "de":  "Du erhältst eine dieser Belohnungen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200031.txt",
+        "de":  "Der Schaden zählt nicht zur MVP-Wertung."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200032.txt",
+        "de":  "Kein Raid-Boss verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200033.txt",
+        "de":  "Raid-Boss-Hilfeanfragen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200034.txt",
+        "de":  "Teilnehmer"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103200036.txt",
+        "de":  "Folgende Belohnungen sind möglich!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300001.txt",
+        "de":  "Kolosseum"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300007.txt",
+        "de":  "Stufe"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300008.txt",
+        "de":  "Runde"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300009.txt",
+        "de":  "(Kampf)"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300013.txt",
+        "de":  "Stufe freigeschaltet"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300014.txt",
+        "de":  "Stufe abgeschlossen!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300015.txt",
+        "de":  "Stufe %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300016.txt",
+        "de":  "Belohnungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300018.txt",
+        "de":  "Runde %d freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300019.txt",
+        "de":  "CHANCE!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300020.txt",
+        "de":  "Abkürzung freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300021.txt",
+        "de":  "Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300022.txt",
+        "de":  "Stufen-\nbelohnungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300023.txt",
+        "de":  "Kolosseum-\nTafeln"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300024.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103300029.txt",
+        "de":  "Stufen-Lohn"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310001.txt",
+        "de":  "Highscore"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310002.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310003.txt",
+        "de":  "In dein Schlüsselschwert setzen,\num Punkte zu steigern!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310004.txt",
+        "de":  "Medaillen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310005.txt",
+        "de":  "PUNKTE"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310006.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310007.txt",
+        "de":  "Rangliste:"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310008.txt",
+        "de":  "Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310009.txt",
+        "de":  "Ranglisten-Lohn"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310010.txt",
+        "de":  "Ergebnis der Punkte-Rangliste"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310011.txt",
+        "de":  "Ranglisten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310012.txt",
+        "de":  "Belohnungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310013.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310014.txt",
+        "de":  "Highscore-Belohnungen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103310015.txt",
+        "de":  "%llu Punkte"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400001.txt",
+        "de":  "Avatar-Münzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400002.txt",
+        "de":  "Kolosseum-Münzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400003.txt",
+        "de":  "Event-Münzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400004.txt",
+        "de":  "%s-Set"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400005.txt",
+        "de":  "Freischalten"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400006.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400007.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400008.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400009.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400010.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400011.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400012.txt",
+        "de":  "Schwerter"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400013.txt",
+        "de":  "%s freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400014.txt",
+        "de":  "%s freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400015.txt",
+        "de":  "Du hast %s erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400016.txt",
+        "de":  "%s freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400017.txt",
+        "de":  "Max. HP um %d erhöht!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400018.txt",
+        "de":  "Max. AP um %d erhöht!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400019.txt",
+        "de":  "Kostenkapazität des Schlüsselschwerts um %d erhöht!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400020.txt",
+        "de":  "Du hast nicht genug\nAvatar-Münzen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400021.txt",
+        "de":  "Das ist bereits freigeschaltet."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400022.txt",
+        "de":  "Das kann nicht freigeschaltet werden."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400023.txt",
+        "de":  "\u003cimportant\u003e%d\u003c/important\u003e Juwelen ausgeben, um\ndiese Avatar-Tafel zu kaufen?"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400024.txt",
+        "de":  "Lux-Tafel gekauft."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400025.txt",
+        "de":  "Avatar-Tafel freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400026.txt",
+        "de":  "Raid-Münzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400027.txt",
+        "de":  "Raid-Münzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400028.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400029.txt",
+        "de":  ""
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400030.txt",
+        "de":  "Neuer Titel erhalten!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400031.txt",
+        "de":  "Du hast nicht genug\nKolosseum-Münzen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400032.txt",
+        "de":  "Du hast nicht genug\nEvent-Münzen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400033.txt",
+        "de":  "Du hast nicht genug\nRaid-Münzen."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400034.txt",
+        "de":  "Sets"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400035.txt",
+        "de":  "Kleidung"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400036.txt",
+        "de":  "Frisur"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400037.txt",
+        "de":  "Accessoire"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400038.txt",
+        "de":  "Angriffs-Med."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400039.txt",
+        "de":  "EXP-Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400040.txt",
+        "de":  "Munny-Med."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400041.txt",
+        "de":  "Boost-Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400042.txt",
+        "de":  "Kosten-Med."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400043.txt",
+        "de":  "Entwickl.-Med."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400044.txt",
+        "de":  "Skill-Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400045.txt",
+        "de":  "Schwerter"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400046.txt",
+        "de":  "Materialien"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400047.txt",
+        "de":  "Max. HP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400048.txt",
+        "de":  "Titel"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400049.txt",
+        "de":  "Max. AP"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400050.txt",
+        "de":  "Kostenlimit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400051.txt",
+        "de":  "Nr. %d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400052.txt",
+        "de":  "Fertig"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400053.txt",
+        "de":  "In Arbeit"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400054.txt",
+        "de":  "Tafeln nach offenen Feldern filtern."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400056.txt",
+        "de":  "Felder"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400057.txt",
+        "de":  "Leere Medaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400058.txt",
+        "de":  "Spezialangriffs-Boost-\nMedaille"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400060.txt",
+        "de":  "Avatar-Tafel freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400061.txt",
+        "de":  "Avatar-Tafel gekauft!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400062.txt",
+        "de":  "Kolosseum-Tafel freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400063.txt",
+        "de":  "Event-Tafel freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400064.txt",
+        "de":  "Raid-Tafel freigeschaltet!"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400065.txt",
+        "de":  "Keine Avatar-Tafeln verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400066.txt",
+        "de":  "Keine Kolosseum-Tafeln verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400067.txt",
+        "de":  "Keine Event-Tafeln verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400068.txt",
+        "de":  "Keine Raid-Tafeln verfügbar."
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400069.txt",
+        "de":  "Max. HP um %d erhöhen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400070.txt",
+        "de":  "Max. AP um %d erhöhen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400071.txt",
+        "de":  "Schwert-Kosten +%d"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400072.txt",
+        "de":  "Angebot endet in \u003cimportant\u003e%s\u003c/important\u003e"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400073.txt",
+        "de":  "Spezial-Münzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400074.txt",
+        "de":  "VIP-Münzen"
+    },
+    {
+        "id":  "misc_mp4/text/ui/103400075.txt",
+        "de":  "Restzeit: \u003cimportant\u003e%s\u003c/important\u003e"
+    }
+]

@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "extra_mp4/avatarParts|$[0].name",
+        "de":  "Sportlich Blau"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1000].name",
+        "de":  "Biest: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1001].name",
+        "de":  "Biest: Horn"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1002].name",
+        "de":  "Biest: Horn"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1003].name",
+        "de":  "Biest-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1004].name",
+        "de":  "Belle"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1005].name",
+        "de":  "Belle: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1006].name",
+        "de":  "Belle: Armreifen \u0026 Rose"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1007].name",
+        "de":  "Belle-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1008].name",
+        "de":  "Smaragd-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1009].name",
+        "de":  "Smaragd-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[100].name",
+        "de":  "Blauer Gumi-Jet-Flieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1010].name",
+        "de":  "Blaue Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1011].name",
+        "de":  "Blaue Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1012].name",
+        "de":  "Lila Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1013].name",
+        "de":  "Lila Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1014].name",
+        "de":  "Rosa Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1015].name",
+        "de":  "Rosa Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1016].name",
+        "de":  "Orange Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1017].name",
+        "de":  "Orange Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1018].name",
+        "de":  "Grüne Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1019].name",
+        "de":  "Grüne Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[101].name",
+        "de":  "Blauer Gumi-Jet-Flieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1020].name",
+        "de":  "Sternenlicht-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1021].name",
+        "de":  "Sternenlicht-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1022].name",
+        "de":  "Olympia-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1023].name",
+        "de":  "Olympia-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1024].name",
+        "de":  "Göttliche-Rose-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1025].name",
+        "de":  "Göttliche-Rose-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1026].name",
+        "de":  "Glücksfee-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1027].name",
+        "de":  "Glücksfee-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1028].name",
+        "de":  "Drei-Wünsche-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1029].name",
+        "de":  "Drei-Wünsche-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[102].name",
+        "de":  "Blauer Gumi-Jet-Pilot"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1030].name",
+        "de":  "Schatzkammer-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1031].name",
+        "de":  "Schatzkammer-Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1032].name",
+        "de":  "Timotheus Maus"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1033].name",
+        "de":  "Timotheus Maus: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1034].name",
+        "de":  "Timotheus Maus: Schnurrhaare"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1035].name",
+        "de":  "Timotheus Maus: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1036].name",
+        "de":  "Timotheus Maus: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1037].name",
+        "de":  "Timotheus Maus: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1038].name",
+        "de":  "Timotheus Maus"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1039].name",
+        "de":  "Timotheus Maus: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[103].name",
+        "de":  "Blauer Gumi-Jet-Pilot"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1040].name",
+        "de":  "Timotheus Maus: Schnurrhaare"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1041].name",
+        "de":  "Timotheus Maus: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1042].name",
+        "de":  "Timotheus Maus: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1043].name",
+        "de":  "Timotheus Maus: Schwanz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1044].name",
+        "de":  "Gelbe Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1045].name",
+        "de":  "Gelbe Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1046].name",
+        "de":  "Mogry: Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1047].name",
+        "de":  "Mogry: Strickbärenmütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1048].name",
+        "de":  "Karnevalsmaske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1049].name",
+        "de":  "Karnevalsmaske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[104].name",
+        "de":  "Schwarzer Gumi-Jet-Flieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1050].name",
+        "de":  "Dumbo-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1051].name",
+        "de":  "Dumbo-Ballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1052].name",
+        "de":  "Elefantenballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1053].name",
+        "de":  "Elefantenballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1054].name",
+        "de":  "Lutscher"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1055].name",
+        "de":  "Lutscher"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1056].name",
+        "de":  "Winter-Micky"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1057].name",
+        "de":  "Winter-Micky: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1058].name",
+        "de":  "Winter-Micky: Weihnachts-Micky-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1059].name",
+        "de":  "Winter-Micky-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[105].name",
+        "de":  "Schwarzer Gumi-Jet-Flieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1060].name",
+        "de":  "Winter-Minnie"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1061].name",
+        "de":  "Winter-Minnie: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1062].name",
+        "de":  "Winter-Minnie: Weihnachts-Micky-Puppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1063].name",
+        "de":  "Winter-Minnie: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1064].name",
+        "de":  "Winter-Minnie-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1065].name",
+        "de":  "Geschmückter-Baum-Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1066].name",
+        "de":  "Geschmückter-Baum-Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1067].name",
+        "de":  "Kerzenhut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1068].name",
+        "de":  "Kerzenhut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1069].name",
+        "de":  "Truthahnkeule"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[106].name",
+        "de":  "Schwarzer Gumi-Jet-Pilot"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1070].name",
+        "de":  "Truthahnkeule"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1071].name",
+        "de":  "Schneefall"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1072].name",
+        "de":  "Schneefall"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1073].name",
+        "de":  "Festnacht-Weihnachtsmann"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1074].name",
+        "de":  "Festnacht-Weihnachtsmann: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1075].name",
+        "de":  "Festnacht-Weihnachtsmann: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1076].name",
+        "de":  "Festnacht-Weihnachtsmann: Sack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1077].name",
+        "de":  "Festnacht-Weihnachtsmann: Pelz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1078].name",
+        "de":  "Festnacht-Weihnachtsmann"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1079].name",
+        "de":  "Festnacht-Weihnachtsmann: Mütze"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[107].name",
+        "de":  "Schwarzer Gumi-Jet-Pilot"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1080].name",
+        "de":  "Festnacht-Weihnachtsmann: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1081].name",
+        "de":  "Festnacht-Weihnachtsmann: Sack"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1082].name",
+        "de":  "Festnacht-Weihnachtsmann: Pelz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1083].name",
+        "de":  "Lebkuchenjunge"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1084].name",
+        "de":  "Lebkuchenjunge: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1085].name",
+        "de":  "Lebkuchenjunge: Fäustlinge"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1086].name",
+        "de":  "Lebkuchenjunge: Kopf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1087].name",
+        "de":  "Lebkuchenmädchen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1088].name",
+        "de":  "Lebkuchenmädchen: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1089].name",
+        "de":  "Lebkuchenmädchen: Fäustlinge"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[108].name",
+        "de":  "Oranger Gumi-Jet-Flieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1090].name",
+        "de":  "Lebkuchenmädchen: Kopf"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1091].name",
+        "de":  "Topfschnitt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1092].name",
+        "de":  "Topfschnitt"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1093].name",
+        "de":  "KH 3D Sora: Partyhut ♂"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1094].name",
+        "de":  "KH 3D Sora: Partyhut ♀"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1095].name",
+        "de":  "KH 3D Sora: Scherzbrille ♂"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1096].name",
+        "de":  "KH 3D Sora: Scherzbrille ♀"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1097].name",
+        "de":  "Ansem"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1098].name",
+        "de":  "Ansem: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1099].name",
+        "de":  "Ansem: Mantel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[109].name",
+        "de":  "Oranger Gumi-Jet-Flieger"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[10].name",
+        "de":  "Action-Rosa"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1100].name",
+        "de":  "Ansem: Monsterballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1101].name",
+        "de":  "Ansem: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1102].name",
+        "de":  "Ansem-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1103].name",
+        "de":  "Ansem"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1104].name",
+        "de":  "Ansem: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1105].name",
+        "de":  "Ansem: Mantel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1106].name",
+        "de":  "Ansem: Monsterballon"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1107].name",
+        "de":  "Ansem: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1108].name",
+        "de":  "Ansem-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1109].name",
+        "de":  "Disco"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[110].name",
+        "de":  "Oranger Gumi-Jet-Pilot"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1110].name",
+        "de":  "Disco: Glitzer"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1111].name",
+        "de":  "Disco: Kamm"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1112].name",
+        "de":  "Disco-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1113].name",
+        "de":  "Disco"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1114].name",
+        "de":  "Disco: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1115].name",
+        "de":  "Disco: Glitzer"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1116].name",
+        "de":  "Disco-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1117].name",
+        "de":  "Illusionist"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1118].name",
+        "de":  "Illusionist: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1119].name",
+        "de":  "Illusionist: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[111].name",
+        "de":  "Oranger Gumi-Jet-Pilot"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1120].name",
+        "de":  "Illusionist: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1121].name",
+        "de":  "Illusionist: Manschetten"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1122].name",
+        "de":  "Illusionist: Stab"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1123].name",
+        "de":  "Illusionisten-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1124].name",
+        "de":  "Illusionist"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1125].name",
+        "de":  "Illusionist: Maske"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1126].name",
+        "de":  "Illusionist: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1127].name",
+        "de":  "Illusionist: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1128].name",
+        "de":  "Illusionist: Fächer"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1129].name",
+        "de":  "Illusionisten-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[112].name",
+        "de":  "Neku Sakuraba"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1130].name",
+        "de":  "Cruella de Vil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1131].name",
+        "de":  "Cruella de Vil: Mantelfutter"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1132].name",
+        "de":  "Cruella de Vil: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1133].name",
+        "de":  "Cruella de Vil: Welpenpuppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1134].name",
+        "de":  "Cruella de Vil: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1135].name",
+        "de":  "Cruella-de-Vil-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1136].name",
+        "de":  "Cruella de Vil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1137].name",
+        "de":  "Cruella de Vil: Mantelfutter"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1138].name",
+        "de":  "Cruella de Vil: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1139].name",
+        "de":  "Cruella de Vil: Welpenpuppe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[113].name",
+        "de":  "Shiki Misaki"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1140].name",
+        "de":  "Cruella de Vil: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1141].name",
+        "de":  "Cruella-de-Vil-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1142].name",
+        "de":  "Mango-Schüler"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1143].name",
+        "de":  "Mango-Schüler: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1144].name",
+        "de":  "Mango-Schüler: Fliege"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1145].name",
+        "de":  "Mango-Schüler: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1146].name",
+        "de":  "Mango-Süße"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1147].name",
+        "de":  "Mango-Süße: Haarreif"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1148].name",
+        "de":  "Mango-Süße: Schleife"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1149].name",
+        "de":  "Mango-Süße: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[114].name",
+        "de":  "Mr. Mew"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1150].name",
+        "de":  "Häschen-Boxer"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1151].name",
+        "de":  "Häschen-Boxer: Meistergürtel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1152].name",
+        "de":  "Häschen-Boxer: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1153].name",
+        "de":  "Häschen-Boxer: Kopfschutz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1154].name",
+        "de":  "Häschen-Boxer: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1155].name",
+        "de":  "Häschen-Boxer"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1156].name",
+        "de":  "Häschen-Boxer: Meistergürtel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1157].name",
+        "de":  "Häschen-Boxer: Schal"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1158].name",
+        "de":  "Häschen-Boxer: Kopfschutz"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1159].name",
+        "de":  "Häschen-Boxer: Handschuhe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[115].name",
+        "de":  "Mr. Mew"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1160].name",
+        "de":  "Dalmatiner-Tasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1161].name",
+        "de":  "Dalmatiner-Tasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1162].name",
+        "de":  "Dalmatiner-Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1163].name",
+        "de":  "Dalmatiner-Ohren"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1164].name",
+        "de":  "Stachelig"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1165].name",
+        "de":  "Zottel-Bob"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1168].name",
+        "de":  "Terence"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1169].name",
+        "de":  "Terence: Hut"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[116].name",
+        "de":  "Süßes oder Saures"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1170].name",
+        "de":  "Terence: Ohrringe"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1171].name",
+        "de":  "Terence: Tasche"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1172].name",
+        "de":  "Terence: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1173].name",
+        "de":  "Terence: Schweißbänder"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1174].name",
+        "de":  "Terence-Stil"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1175].name",
+        "de":  "Tinker Bell"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1176].name",
+        "de":  "Tinker Bell: Haarschmuck"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1177].name",
+        "de":  "Tinker Bell: Ohrklemmen"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1178].name",
+        "de":  "Tinker Bell: Halskette"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1179].name",
+        "de":  "Tinker Bell: Flügel"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[117].name",
+        "de":  "Süßes oder Saures"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1180].name",
+        "de":  "Tinker Bell: Armband"
+    },
+    {
+        "id":  "extra_mp4/avatarParts|$[1181].name",
+        "de":  "Tinker-Bell-Stil"
+    }
+]

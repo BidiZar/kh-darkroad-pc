@@ -1,0 +1,838 @@
+[
+    {
+        "id":  "main/text/drama/202201301.txt",
+        "de":  "Oje, wie komme ich nur vorbei?"
+    },
+    {
+        "id":  "main/text/drama/202201302.txt",
+        "de":  "Na so was, du bist es!"
+    },
+    {
+        "id":  "main/text/drama/202201303.txt",
+        "de":  "Danke, aber ich kann unmöglich\nnach Hause gehen."
+    },
+    {
+        "id":  "main/text/drama/202201304.txt",
+        "de":  "Ich gebe meinen Traum nicht auf."
+    },
+    {
+        "id":  "main/text/drama/202201305.txt",
+        "de":  "Wir schaffen das, denn\nwir sind zusammen."
+    },
+    {
+        "id":  "main/text/drama/202201401.txt",
+        "de":  "Danke."
+    },
+    {
+        "id":  "main/text/drama/202201402.txt",
+        "de":  "Ohne dich hätte ich es nicht geschafft."
+    },
+    {
+        "id":  "main/text/drama/202201403.txt",
+        "de":  "Also dann, los geht\u0027s."
+    },
+    {
+        "id":  "main/text/drama/202201404.txt",
+        "de":  "Trotz allem hat sie sich entschieden, ihrem\nTraum zu folgen. Diese Stärke hat den\nSamen des Lichts in ihr gepflanzt."
+    },
+    {
+        "id":  "main/text/drama/202201405.txt",
+        "de":  "Ich hoffe, sie hat eine zauberhafte Nacht!"
+    },
+    {
+        "id":  "main/text/drama/202201406.txt",
+        "de":  "Bereit, Feierabend zu machen?"
+    },
+    {
+        "id":  "main/text/drama/202201501.txt",
+        "de":  "Wer ist sie, Mutter?"
+    },
+    {
+        "id":  "main/text/drama/202201502.txt",
+        "de":  "Kennen wir sie?"
+    },
+    {
+        "id":  "main/text/drama/202201503.txt",
+        "de":  "Nun, der Prinz scheint sie\njedenfalls zu kennen."
+    },
+    {
+        "id":  "main/text/drama/202201504.txt",
+        "de":  "Ich habe sie bestimmt noch\nnie gesehen."
+    },
+    {
+        "id":  "main/text/drama/202201505.txt",
+        "de":  "Ich auch nicht. Aber sie ist wirklich ..."
+    },
+    {
+        "id":  "main/text/drama/202201506.txt",
+        "de":  "Moment."
+    },
+    {
+        "id":  "main/text/drama/202201507.txt",
+        "de":  "Irgendetwas an ihr kommt\nmir bekannt vor."
+    },
+    {
+        "id":  "main/text/drama/202201601.txt",
+        "de":  "Oh, du meine Güte!"
+    },
+    {
+        "id":  "main/text/drama/202201602.txt",
+        "de":  "Was ist denn?"
+    },
+    {
+        "id":  "main/text/drama/202201603.txt",
+        "de":  "Es ist Mitternacht."
+    },
+    {
+        "id":  "main/text/drama/202201604.txt",
+        "de":  "Ja, das stimmt. Aber warum –"
+    },
+    {
+        "id":  "main/text/drama/202201605.txt",
+        "de":  "Lebt wohl."
+    },
+    {
+        "id":  "main/text/drama/202201606.txt",
+        "de":  "Nein, nein, warte! Du kannst jetzt\nnicht gehen. Es ist doch erst –"
+    },
+    {
+        "id":  "main/text/drama/202201607.txt",
+        "de":  "Oh, ich muss. Bitte!\nBitte, ich muss."
+    },
+    {
+        "id":  "main/text/drama/202201608.txt",
+        "de":  "Aber warum?"
+    },
+    {
+        "id":  "main/text/drama/202201609.txt",
+        "de":  "Nun, ich ..."
+    },
+    {
+        "id":  "main/text/drama/202201610.txt",
+        "de":  "Oh, der Prinz. Ich habe den\nPrinzen noch nicht getroffen."
+    },
+    {
+        "id":  "main/text/drama/202201611.txt",
+        "de":  "Den Prinzen? Aber wusstest\ndu denn nicht –"
+    },
+    {
+        "id":  "main/text/drama/202201612.txt",
+        "de":  "Lebt wohl!"
+    },
+    {
+        "id":  "main/text/drama/202201613.txt",
+        "de":  "Nein! Warte! Komm zurück.\nOh, bitte komm zurück!"
+    },
+    {
+        "id":  "main/text/drama/202201614.txt",
+        "de":  "Ich kenne nicht einmal deinen Namen.\nWie soll ich dich finden?"
+    },
+    {
+        "id":  "main/text/drama/202201701.txt",
+        "de":  "Lebt wohl!"
+    },
+    {
+        "id":  "main/text/drama/202201702.txt",
+        "de":  "Wartet!"
+    },
+    {
+        "id":  "main/text/drama/202201703.txt",
+        "de":  "Junge Dame! Mademoiselle! Señorita!"
+    },
+    {
+        "id":  "main/text/drama/202201704.txt",
+        "de":  "Wartet doch einen Augenblick!"
+    },
+    {
+        "id":  "main/text/drama/202201801.txt",
+        "de":  "Es tut mir leid."
+    },
+    {
+        "id":  "main/text/drama/202201802.txt",
+        "de":  "Ich habe wohl alles um mich\nherum vergessen."
+    },
+    {
+        "id":  "main/text/drama/202201803.txt",
+        "de":  "Sogar die Zeit."
+    },
+    {
+        "id":  "main/text/drama/202201804.txt",
+        "de":  "Aber es war so wundervoll!"
+    },
+    {
+        "id":  "main/text/drama/202201805.txt",
+        "de":  "Und er sah so gut aus, und\nals wir tanzten ..."
+    },
+    {
+        "id":  "main/text/drama/202201806.txt",
+        "de":  "Oh, ich bin sicher, nicht einmal\nder Prinz selbst hätte\nnoch ... sein können."
+    },
+    {
+        "id":  "main/text/drama/202201807.txt",
+        "de":  "Na ja."
+    },
+    {
+        "id":  "main/text/drama/202201808.txt",
+        "de":  "Es ist vorbei und –"
+    },
+    {
+        "id":  "main/text/drama/202201809.txt",
+        "de":  "Cinderelli! Sieh mal!"
+    },
+    {
+        "id":  "main/text/drama/202201810.txt",
+        "de":  "Ein Schuh!"
+    },
+    {
+        "id":  "main/text/drama/202201811.txt",
+        "de":  "Oh, danke."
+    },
+    {
+        "id":  "main/text/drama/202201812.txt",
+        "de":  "Vielen, vielen Dank\nfür alles."
+    },
+    {
+        "id":  "main/text/drama/202210101.txt",
+        "de":  "Da bist du ja endlich!"
+    },
+    {
+        "id":  "main/text/drama/202210102.txt",
+        "de":  "Sieh dir dieses Chaos an, Kupo!"
+    },
+    {
+        "id":  "main/text/drama/202210103.txt",
+        "de":  "Wasserschäden sind eine ernste\nSache, Kupo!"
+    },
+    {
+        "id":  "main/text/drama/202210104.txt",
+        "de":  "Meine Stammkunden sind sauer,\nwenn ich den Laden schließen muss!"
+    },
+    {
+        "id":  "main/text/drama/202210105.txt",
+        "de":  "Mach, dass es aufhört, Kupo!"
+    },
+    {
+        "id":  "main/text/drama/202210106.txt",
+        "de":  "Ist das unser Glückstag oder\nwas? Eine neue Art!"
+    },
+    {
+        "id":  "main/text/drama/202210107.txt",
+        "de":  "Konzentrier dich. Es sieht gefährlich aus."
+    },
+    {
+        "id":  "main/text/drama/202210108.txt",
+        "de":  "Das heißt jede Menge Lux\nfür uns alle!"
+    },
+    {
+        "id":  "main/text/drama/202210109.txt",
+        "de":  "Schluss mit dem Nickerchen. Hilf\nuns mal, ja, Kupo?"
+    },
+    {
+        "id":  "main/text/drama/202210110.txt",
+        "de":  "Nicht so schnell!"
+    },
+    {
+        "id":  "main/text/drama/202210111.txt",
+        "de":  "Bin direkt hinter dir!"
+    },
+    {
+        "id":  "main/text/drama/202210112.txt",
+        "de":  "Ich glaube nicht, dass das\neine gute Idee ist."
+    },
+    {
+        "id":  "main/text/drama/202210113.txt",
+        "de":  "H-hey! Wartet auf mich!"
+    },
+    {
+        "id":  "main/text/drama/202210114.txt",
+        "de":  "Na? Worauf wartest du,\nKupo?"
+    },
+    {
+        "id":  "main/text/drama/202210115.txt",
+        "de":  "Dieses Monster ist schuld an\ndiesem – diesem Chaos."
+    },
+    {
+        "id":  "main/text/drama/202210116.txt",
+        "de":  "Lässt du es damit etwa\ndavonkommen, Kupo!?"
+    },
+    {
+        "id":  "main/text/drama/202210117.txt",
+        "de":  "Weh mir, Kupo ..."
+    },
+    {
+        "id":  "main/text/drama/202210201.txt",
+        "de":  "Puh! Wie neu, Kupo."
+    },
+    {
+        "id":  "main/text/drama/202210202.txt",
+        "de":  "Du bist zurück!"
+    },
+    {
+        "id":  "main/text/drama/202210203.txt",
+        "de":  "Das Wasser ist weg!"
+    },
+    {
+        "id":  "main/text/drama/202210204.txt",
+        "de":  "Alles nur, weil du die Herzlosen\nvertrieben hast, Kupo."
+    },
+    {
+        "id":  "main/text/drama/202210205.txt",
+        "de":  "Jetzt muss ich den Laden nicht schließen.\nFühlt es sich nicht gut an, anderen zu\nhelfen, Kupo?"
+    },
+    {
+        "id":  "main/text/drama/202210206.txt",
+        "de":  "Willkommen in meinem Laden, Kupo!\nGefällt dir die neue Einrichtung?"
+    },
+    {
+        "id":  "main/text/drama/202210207.txt",
+        "de":  "Fühlt es sich nicht wie ein\nganz neuer Laden an?"
+    },
+    {
+        "id":  "main/text/drama/202210208.txt",
+        "de":  "Erzähl es all deinen Freunden,\nKupo!"
+    },
+    {
+        "id":  "main/text/drama/202210209.txt",
+        "de":  "Warte! Du hast vergessen,\nwas zu kaufen, Kupo!"
+    },
+    {
+        "id":  "main/text/drama/202210210.txt",
+        "de":  "Seltsam, Kupo."
+    },
+    {
+        "id":  "main/text/drama/202210211.txt",
+        "de":  "Ich habe gehört, ein bisschen\nRenovieren bringt\ngroße Geschäfte ..."
+    },
+    {
+        "id":  "main/text/drama/202210301.txt",
+        "de":  "Wo brennt\u0027s denn?"
+    },
+    {
+        "id":  "main/text/drama/202210302.txt",
+        "de":  "Das ist der Mogry, wie wir ihn kennen und lieben!"
+    },
+    {
+        "id":  "main/text/drama/202210303.txt",
+        "de":  "Es ist seine heilige Pflicht, Munny zu sammeln,\nso wie es unsere Pflicht ist, Lux zu sammeln."
+    },
+    {
+        "id":  "main/text/drama/202210304.txt",
+        "de":  "Munny hält die Welten am\nLaufen, Kupo."
+    },
+    {
+        "id":  "main/text/drama/202210305.txt",
+        "de":  "Na, ich mach mich vom Acker. Bis dann!"
+    },
+    {
+        "id":  "main/text/drama/202210306.txt",
+        "de":  "Sag Bescheid, wenn du was\nSpannendes hörst!"
+    },
+    {
+        "id":  "main/text/drama/202210307.txt",
+        "de":  "Am Ende geht es doch nur um\nTeamwork, oder?"
+    },
+    {
+        "id":  "main/text/drama/202210308.txt",
+        "de":  "Ein Hoch auf Freunde, Kupo!"
+    },
+    {
+        "id":  "main/text/drama/202210309.txt",
+        "de":  "Sie haben recht, weißt du.\nEs geht um Teamwork und\nFreunde. Denn diese\nFreunde ..."
+    },
+    {
+        "id":  "main/text/drama/202210310.txt",
+        "de":  "werden eines Tages deine Kraft sein."
+    },
+    {
+        "id":  "main/text/drama/202220101.txt",
+        "de":  "Im Namen des Königs\n\nEine Bekanntmachung\fAllen treuen Untertanen Seiner\nKaiserlichen Majestät wird hiermit\nkundgetan, dass in Bezug auf\n \feinen gewissen gläsernen Schuh\nam heutigen Tage verfügt wird,\neine Suche einzuleiten, und zwar\n \fin der ganzen Länge und Breite\nunseres Reiches."
+    },
+    {
+        "id":  "main/text/drama/202220102.txt",
+        "de":  "Der alleinige und ausdrückliche Zweck\ndieser Suche lautet wie folgt:"
+    },
+    {
+        "id":  "main/text/drama/202220103.txt",
+        "de":  "Jedes einzelne Mädchen in unserem\ngeliebten Königreich soll den\nobengenannten gläsernen Schuh\n \fan ihrem Fuß anprobieren, und\nsollte eine gefunden werden,\nderen Fuß genau in besagten\n \fSchuh passt, so wird diese\nMaid als Ziel dieser Suche\nausgerufen und als die einzig\n"
+    },
+    {
+        "id":  "main/text/drama/202220104.txt",
+        "de":  "wahre Liebe Seiner Königlichen\nHoheit, unseres edlen Prinzen."
+    },
+    {
+        "id":  "main/text/drama/202220105.txt",
+        "de":  "Und besagte Königliche Hoheit wird\ndemütig um die Hand besagter\nMaid anhalten, auf dass sie mit\fihm über das ganze Land herrsche,\nals Königliche Prinzessin und\nkünftige Königin."
+    },
+    {
+        "id":  "main/text/drama/202220106.txt",
+        "de":  "Ein gläserner Schuh? Wir wissen,\nwem der gehört."
+    },
+    {
+        "id":  "main/text/drama/202220107.txt",
+        "de":  "Sehen wir nach, wie es ihr geht!"
+    },
+    {
+        "id":  "main/text/drama/202220201.txt",
+        "de":  "Oh, das ist schrecklich!"
+    },
+    {
+        "id":  "main/text/drama/202220202.txt",
+        "de":  "Wie soll ich nur die Befehle\ndes Königs ausführen?"
+    },
+    {
+        "id":  "main/text/drama/202220301.txt",
+        "de":  "Na so was, du bist doch der\nHeld von vorhin."
+    },
+    {
+        "id":  "main/text/drama/202220302.txt",
+        "de":  "Erneut hast du meinen tiefsten\nDank."
+    },
+    {
+        "id":  "main/text/drama/202220303.txt",
+        "de":  "Würde dieser Schuh zerbrechen, würde\nder Prinz seine wahre Liebe niemals\nfinden."
+    },
+    {
+        "id":  "main/text/drama/202220304.txt",
+        "de":  "Nun, ich muss weiter.\nGuten Tag."
+    },
+    {
+        "id":  "main/text/drama/202220305.txt",
+        "de":  "Oh, du meine Güte! Was denke ich mir nur!?"
+    },
+    {
+        "id":  "main/text/drama/202220306.txt",
+        "de":  "Der König war unmissverständlich: Jedes\nMädchen soll den Schuh anprobieren."
+    },
+    {
+        "id":  "main/text/drama/202220307.txt",
+        "de":  "Verzeihung, junge Dame."
+    },
+    {
+        "id":  "main/text/drama/202220308.txt",
+        "de":  "Ja, du."
+    },
+    {
+        "id":  "main/text/drama/202220309.txt",
+        "de":  "Würdest du diesen Schuh anprobieren?"
+    },
+    {
+        "id":  "main/text/drama/202220310.txt",
+        "de":  "Ich fürchte, du musst erst\nausziehen, was du gerade\nträgst."
+    },
+    {
+        "id":  "main/text/drama/202220311.txt",
+        "de":  "Ich habe keine Zeit für solche\nTrödelei!"
+    },
+    {
+        "id":  "main/text/drama/202220312.txt",
+        "de":  "Wenn du nicht helfen\nmöchtest,"
+    },
+    {
+        "id":  "main/text/drama/202220313.txt",
+        "de":  "gehe ich meines Weges."
+    },
+    {
+        "id":  "main/text/drama/202220314.txt",
+        "de":  "Guten Tag."
+    },
+    {
+        "id":  "main/text/drama/202220315.txt",
+        "de":  "Warum siehst du so\nenttäuscht aus?"
+    },
+    {
+        "id":  "main/text/drama/202220316.txt",
+        "de":  "Wir wissen doch, wem der Schuh\ngehört, schon vergessen?"
+    },
+    {
+        "id":  "main/text/drama/202220317.txt",
+        "de":  "Also hör auf zu träumen und\nlass uns verschwinden!"
+    },
+    {
+        "id":  "main/text/drama/202220401.txt",
+        "de":  "Drizella, Anastasia! Aufstehen.\nSchnell, sofort!"
+    },
+    {
+        "id":  "main/text/drama/202220402.txt",
+        "de":  "Was ist denn, Mutter?"
+    },
+    {
+        "id":  "main/text/drama/202220403.txt",
+        "de":  "Wozu? Warum?"
+    },
+    {
+        "id":  "main/text/drama/202220404.txt",
+        "de":  "Beeilt euch. Er kann jeden Moment hier sein!"
+    },
+    {
+        "id":  "main/text/drama/202220405.txt",
+        "de":  "Wer denn?"
+    },
+    {
+        "id":  "main/text/drama/202220406.txt",
+        "de":  "Der Großherzog. Er war die\nganze Nacht auf der Jagd."
+    },
+    {
+        "id":  "main/text/drama/202220407.txt",
+        "de":  "Auf der Jagd?"
+    },
+    {
+        "id":  "main/text/drama/202220408.txt",
+        "de":  "Nach diesem Mädchen."
+    },
+    {
+        "id":  "main/text/drama/202220409.txt",
+        "de":  "Der, die gestern Abend auf dem\nBall ihren Schuh verloren hat."
+    },
+    {
+        "id":  "main/text/drama/202220410.txt",
+        "de":  "Man sagt, er sei unsterblich in\nsie verliebt."
+    },
+    {
+        "id":  "main/text/drama/202220411.txt",
+        "de":  "Der Herzog?"
+    },
+    {
+        "id":  "main/text/drama/202220412.txt",
+        "de":  "Nein, nein, nein! Der Prinz!"
+    },
+    {
+        "id":  "main/text/drama/202220413.txt",
+        "de":  "Der Prinz!"
+    },
+    {
+        "id":  "main/text/drama/202220414.txt",
+        "de":  "Was stehst du da herum?\nHilf meinen Töchtern sofort\nbeim Ankleiden."
+    },
+    {
+        "id":  "main/text/drama/202220415.txt",
+        "de":  "Wozu denn?"
+    },
+    {
+        "id":  "main/text/drama/202220416.txt",
+        "de":  "Wenn er in dieses Mädchen\nverliebt ist, warum sollten wir"
+    },
+    {
+        "id":  "main/text/drama/202220417.txt",
+        "de":  "uns überhaupt die Mühe machen?"
+    },
+    {
+        "id":  "main/text/drama/202220418.txt",
+        "de":  "Nun hört mir mal zu, ihr beiden."
+    },
+    {
+        "id":  "main/text/drama/202220419.txt",
+        "de":  "Es besteht noch eine Chance, dass\neine von euch ihn bekommt."
+    },
+    {
+        "id":  "main/text/drama/202220420.txt",
+        "de":  "Eine von uns?"
+    },
+    {
+        "id":  "main/text/drama/202220421.txt",
+        "de":  "Aber Mutter, was meinst\ndu damit?"
+    },
+    {
+        "id":  "main/text/drama/202220422.txt",
+        "de":  "Eine von uns?"
+    },
+    {
+        "id":  "main/text/drama/202220423.txt",
+        "de":  "Aber Mutter, was meinst\ndu damit?"
+    },
+    {
+        "id":  "main/text/drama/202220424.txt",
+        "de":  "Nur so viel ... Niemand, nicht\neinmal der Prinz, weiß, wer\ndieses Mädchen ist."
+    },
+    {
+        "id":  "main/text/drama/202220425.txt",
+        "de":  "Der gläserne Schuh ist ihr\neinziger Hinweis."
+    },
+    {
+        "id":  "main/text/drama/202220426.txt",
+        "de":  "Der Herzog soll ihn jedem\nMädchen im Königreich\nanprobieren lassen."
+    },
+    {
+        "id":  "main/text/drama/202220427.txt",
+        "de":  "Und findet sich eine, der der\nSchuh passt, dann wird dieses\nMädchen auf Befehl des Königs"
+    },
+    {
+        "id":  "main/text/drama/202220428.txt",
+        "de":  "die Braut des Prinzen."
+    },
+    {
+        "id":  "main/text/drama/202220429.txt",
+        "de":  "Seine Braut!"
+    },
+    {
+        "id":  "main/text/drama/202220430.txt",
+        "de":  "Cinderella, leg meine Sachen\nbereit."
+    },
+    {
+        "id":  "main/text/drama/202220431.txt",
+        "de":  "Was ist denn mit ihr los?"
+    },
+    {
+        "id":  "main/text/drama/202220432.txt",
+        "de":  "Wach auf, Dummerchen."
+    },
+    {
+        "id":  "main/text/drama/202220433.txt",
+        "de":  "Wir müssen uns anziehen."
+    },
+    {
+        "id":  "main/text/drama/202220434.txt",
+        "de":  "Anziehen. Oh ja."
+    },
+    {
+        "id":  "main/text/drama/202220435.txt",
+        "de":  "Oh, wir müssen uns anziehen."
+    },
+    {
+        "id":  "main/text/drama/202220436.txt",
+        "de":  "Es ginge nicht an, dass der\nHerzog mich so sieht."
+    },
+    {
+        "id":  "main/text/drama/202220501.txt",
+        "de":  "Was?"
+    },
+    {
+        "id":  "main/text/drama/202220502.txt",
+        "de":  "Oh nein! Nein, bitte!"
+    },
+    {
+        "id":  "main/text/drama/202220503.txt",
+        "de":  "Oh, das dürft Ihr nicht, das dürft Ihr nicht!"
+    },
+    {
+        "id":  "main/text/drama/202220601.txt",
+        "de":  "Lasst mich raus! Ihr müsst\nmich rauslassen!"
+    },
+    {
+        "id":  "main/text/drama/202220602.txt",
+        "de":  "Ihr könnt mich hier nicht einsperren!"
+    },
+    {
+        "id":  "main/text/drama/202220603.txt",
+        "de":  "Oh, bitte!"
+    },
+    {
+        "id":  "main/text/drama/202220604.txt",
+        "de":  "Wir müssen den Schlüssel holen."
+    },
+    {
+        "id":  "main/text/drama/202220701.txt",
+        "de":  "Du bist es!"
+    },
+    {
+        "id":  "main/text/drama/202220702.txt",
+        "de":  "Komm! Komm!"
+    },
+    {
+        "id":  "main/text/drama/202220703.txt",
+        "de":  "Schnell!"
+    },
+    {
+        "id":  "main/text/drama/202220801.txt",
+        "de":  "Nun, heute ist er vielleicht etwas eng.\nIhr wisst ja, wie das ist, wenn man\ndie ganze Nacht tanzt."
+    },
+    {
+        "id":  "main/text/drama/202220802.txt",
+        "de":  "Ich verstehe nicht, warum er so eng ist.\nBisher hat er immer perfekt gepasst."
+    },
+    {
+        "id":  "main/text/drama/202220803.txt",
+        "de":  "Ich bringe ihn schon zum Passen!"
+    },
+    {
+        "id":  "main/text/drama/202220804.txt",
+        "de":  "So."
+    },
+    {
+        "id":  "main/text/drama/202220805.txt",
+        "de":  "Er passt!"
+    },
+    {
+        "id":  "main/text/drama/202220806.txt",
+        "de":  "Er passt!"
+    },
+    {
+        "id":  "main/text/drama/202220901.txt",
+        "de":  "Sieh nur! Überall Monster!\nWas machen wir?"
+    },
+    {
+        "id":  "main/text/drama/202220902.txt",
+        "de":  "Cinderelli braucht unsere Hilfe!"
+    },
+    {
+        "id":  "main/text/drama/202220903.txt",
+        "de":  "Arme Cinderelli. Sie ist auf dem\nDachboden eingesperrt."
+    },
+    {
+        "id":  "main/text/drama/202220904.txt",
+        "de":  "Sie muss raus und den Schuh\nanprobieren!"
+    },
+    {
+        "id":  "main/text/drama/202220905.txt",
+        "de":  "Ich hab den Schlüssel, aber Monster\nim Weg ..."
+    },
+    {
+        "id":  "main/text/drama/202220906.txt",
+        "de":  "Du sie verjagen, ja?"
+    },
+    {
+        "id":  "main/text/drama/202221001.txt",
+        "de":  "Nein!"
+    },
+    {
+        "id":  "main/text/drama/202221002.txt",
+        "de":  "Cinderelli!"
+    },
+    {
+        "id":  "main/text/drama/202221003.txt",
+        "de":  "Los geht\u0027s!"
+    },
+    {
+        "id":  "main/text/drama/202221004.txt",
+        "de":  "Danke, Freund!"
+    },
+    {
+        "id":  "main/text/drama/202221101.txt",
+        "de":  "Ihr seid die einzigen Damen im Haus, hoffe ich ...\fnehme ich an."
+    },
+    {
+        "id":  "main/text/drama/202221102.txt",
+        "de":  "Sonst ist niemand hier,\nEuer Gnaden."
+    },
+    {
+        "id":  "main/text/drama/202221103.txt",
+        "de":  "Sehr wohl. Guten Tag."
+    },
+    {
+        "id":  "main/text/drama/202221104.txt",
+        "de":  "Euer Gnaden?"
+    },
+    {
+        "id":  "main/text/drama/202221105.txt",
+        "de":  "Euer Gnaden! Bitte, wartet."
+    },
+    {
+        "id":  "main/text/drama/202221106.txt",
+        "de":  "Darf ich ihn anprobieren?"
+    },
+    {
+        "id":  "main/text/drama/202221107.txt",
+        "de":  "Beachtet sie nicht."
+    },
+    {
+        "id":  "main/text/drama/202221108.txt",
+        "de":  "Sie ist nur ein fantasievolles Kind."
+    },
+    {
+        "id":  "main/text/drama/202221109.txt",
+        "de":  "Madam, mein Befehl lautete „jedes\nMädchen“. Komm, mein Kind."
+    },
+    {
+        "id":  "main/text/drama/202221110.txt",
+        "de":  "Oh nein! Nein, nein, nein!\nOh, das ist schrecklich!"
+    },
+    {
+        "id":  "main/text/drama/202221111.txt",
+        "de":  "Der König, was wird er sagen!?"
+    },
+    {
+        "id":  "main/text/drama/202221112.txt",
+        "de":  "Was wird er tun!?"
+    },
+    {
+        "id":  "main/text/drama/202221113.txt",
+        "de":  "Vielleicht, falls es hilft ..."
+    },
+    {
+        "id":  "main/text/drama/202221114.txt",
+        "de":  "Nein, nein. Jetzt hilft nichts\nmehr. Gar nichts."
+    },
+    {
+        "id":  "main/text/drama/202221115.txt",
+        "de":  "Aber seht Ihr, ich habe den\nanderen Schuh."
+    },
+    {
+        "id":  "main/text/drama/202221201.txt",
+        "de":  "Träume können wirklich wahr werden,\nwenn man an sie glaubt."
+    },
+    {
+        "id":  "main/text/drama/202221202.txt",
+        "de":  "Ich wünschte, ich könnte dir\nTräume zeigen, die du dir\nherbeiwünschen würdest ..."
+    },
+    {
+        "id":  "main/text/drama/202221203.txt",
+        "de":  "Oh, ähm, nichts."
+    },
+    {
+        "id":  "main/text/drama/202221204.txt",
+        "de":  "Lass uns glauben, damit auch unsere\nTräume wahr werden!"
+    },
+    {
+        "id":  "main/text/drama/202230101.txt",
+        "de":  "Dieses Geheimnis muss unter euch fünf\nbleiben."
+    },
+    {
+        "id":  "main/text/drama/202230102.txt",
+        "de":  "Wenn alles vorbei ist, müsst ihr ins\nLand der Bestimmung kommen."
+    },
+    {
+        "id":  "main/text/drama/202230103.txt",
+        "de":  "Vier andere werden zu dir stoßen."
+    },
+    {
+        "id":  "main/text/drama/202230104.txt",
+        "de":  "Bin ich als Zweiter angekommen?"
+    },
+    {
+        "id":  "main/text/drama/202230105.txt",
+        "de":  "Skuld? Na, das ist ja eine\nÜberraschung!"
+    },
+    {
+        "id":  "main/text/drama/202230106.txt",
+        "de":  "Enttäuscht?"
+    },
+    {
+        "id":  "main/text/drama/202230107.txt",
+        "de":  "Ich hingegen hatte so ein\nGefühl, dass du hier sein könntest."
+    },
+    {
+        "id":  "main/text/drama/202230108.txt",
+        "de":  "Natürlich nicht! Wir waren direkt nach\ndem Krieg einmal hier, weißt du noch?"
+    },
+    {
+        "id":  "main/text/drama/202230109.txt",
+        "de":  "Ich hätte nur nie gedacht, dich hier\nwiederzusehen."
+    },
+    {
+        "id":  "main/text/drama/202230110.txt",
+        "de":  "Das Ganze ist ein großes Geheimnis.\nWir durften es niemandem sagen."
+    },
+    {
+        "id":  "main/text/drama/202230111.txt",
+        "de":  "Da hast du wohl recht."
+    },
+    {
+        "id":  "main/text/drama/202230112.txt",
+        "de":  "Ich frage mich, wer die anderen sind."
+    },
+    {
+        "id":  "main/text/drama/202230113.txt",
+        "de":  "Keine Ahnung."
+    },
+    {
+        "id":  "main/text/drama/202230114.txt",
+        "de":  "Ich war mir nicht sicher, ob ich Meisterin Ava\nglauben sollte, als sie sagte, andere kämen."
+    },
+    {
+        "id":  "main/text/drama/202230115.txt",
+        "de":  "Aber jetzt, wo du hier bist ..."
+    },
+    {
+        "id":  "main/text/drama/202230116.txt",
+        "de":  "Sieh mal! Da kommt jemand."
+    }
+]
